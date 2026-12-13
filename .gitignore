@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.key
+*.pem
+*.pt
+*.pth
+logs/
+runs/
+tests/
+exported/
+/anonymous.pdf
