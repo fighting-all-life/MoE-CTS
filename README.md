@@ -27,6 +27,19 @@ CUDA_VISIBLE_DEVICES=0 bash train.sh --resume --checkpoint "$PWD/models/model_41
 
 ### RoboGauge 对比
 
+[评测源码与安装说明](RoboGauge-lab/README_zh.md) · [命令示例](RoboGauge-lab/CMD.md) · [许可证](RoboGauge-lab/LICENSE)
+
+在独立的 RoboGauge 环境安装依赖后，从项目根目录执行以下命令复测 31K。将 `go2_31k` 两处替换为 `go2_41k` 即可复测 41K。
+
+```bash
+cd RoboGauge-lab
+bash robogauge.sh --task-name go2_lab_1.3.1 --experiment-name go2_31k \
+  --model-path "$PWD/../models/go2_31k.pt" --stress-benchmark \
+  --stress-terrain-names flat wave slope_fd slope_bd stairs_fd stairs_bd obstacle \
+  --seeds 0 1 2 --search-seeds 0 1 2 3 4 --num-processes 32 \
+  --frictions 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 --compress-logs --headless
+```
+
 使用 [RoboGauge 1.1.9](https://github.com/wty-yy/RoboGauge/tree/add2c7ee0185ea8fd93d242f86e1c8cac6e9913b) 的 `go2_lab_1.3.1`，7 个地形方向 × 9 档摩擦。评分不是通过率。41K 的平地得分上升，但正向阶梯从 0.7982 降至 0.6587。
 
 [63 组对比 CSV](figures/RoboGauge/eval_41000/results.csv) · [31K 评分](figures/RoboGauge/stress_benchmark_results.yaml) · [41K 评分](figures/RoboGauge/eval_41000/stress_benchmark_results.yaml)
