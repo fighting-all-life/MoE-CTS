@@ -7,6 +7,10 @@ __pycache__/
 *.key
 *.pem
 *.pt
+!/models/model_31000.pt
+!/models/model_41000.pt
+!/models/go2_31k.pt
+!/models/go2_41k.pt
 *.pth
 logs/
 runs/

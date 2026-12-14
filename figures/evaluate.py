@@ -28,6 +28,8 @@ for t in ['flat'] + terrains:
     models[t] = m
 
 def load(step):
+    if step in (31000, 41000):
+        return torch.jit.load(str(OUT.parent / 'models' / f'go2_{step//1000}k.pt'), map_location='cpu').eval()
     p = torch.jit.load(str(ref),map_location='cpu').eval()
     if step != 'ref':
         ck = torch.load(RUN/f'model_{step}.pt',map_location='cpu',weights_only=True)
@@ -41,7 +43,7 @@ def load(step):
     p.reset()
     return p
 
-def trial(p, case, offset):
+def trial(p, case, offset, *, poses=None):
     m = models[case if case in terrains else 'flat']
     d = mj.MjData(m)
     joints = cfg['mujoco_joint_names']
@@ -66,6 +68,8 @@ def trial(p, case, offset):
             tau = u.pd_control(target,d.qpos[qi],kp,v,kd)
             d.ctrl[ai] = u.clip_torque_speed(tau,v,cfg['motor'])
             mj.mj_step(m,d)
+        if poses is not None:
+            poses.append(d.qpos.copy())
         q = d.qpos[3:7]
         obs = np.concatenate((d.qvel[3:6]*cfg['ang_vel_scale'],u.get_gravity_orientation(q),
             cmd*cfg['command_scale'],(d.qpos[qi]-q0)*cfg['dof_pos_scale'],
@@ -88,16 +92,19 @@ def trial(p, case, offset):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--steps', nargs='+', type=int, default=[5000,10000,15000,18500])
-    parser.add_argument('--out', type=Path, default=OUT)
+    parser.add_argument('--steps', nargs='+', type=int, default=[31000,41000])
+    parser.add_argument('--with-ref', action='store_true', help='Also run the separately downloaded author checkpoint.')
+    parser.add_argument('--out', type=Path, default=OUT.parent / 'runs' / 'mujoco')
     args = parser.parse_args()
-    OUT = args.out
-    OUT.mkdir(parents=True,exist_ok=True)
-    with torch.inference_mode(), (OUT/'trials.csv').open('w') as f:
+    args.out.mkdir(parents=True,exist_ok=True)
+    with torch.inference_mode(), (args.out/'trials.csv').open('w') as f:
         w = csv.writer(f)
         w.writerow('step case offset upright passed seconds vx vy wz rmse_x rmse_y rmse_wz x y z tilt_max'.split())
         traces = {}
-        for step in [*sorted(set(args.steps),reverse=True),'ref']:
+        steps = sorted(set(args.steps),reverse=True)
+        if args.with_ref:
+            steps.append('ref')
+        for step in steps:
             policy = load(step)
             for case in commands:
                 values = []
@@ -108,4 +115,4 @@ if __name__ == '__main__':
                     values.append(row[1] if case in terrains else row[0])
                 f.flush()
                 print(step,case,sum(values),flush=True)
-            np.savez_compressed(OUT/'traces.npz',**traces)
+            np.savez_compressed(args.out/'traces.npz',**traces)
