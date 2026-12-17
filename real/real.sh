@@ -16,11 +16,12 @@ check(){
 import sys, yaml
 from pathlib import Path
 cfg=yaml.safe_load(Path(sys.argv[1]).read_text())['FSM']['Velocity']
-if cfg['policy_dir_up'] not in ('../../../models/31K','../../../models/75K'):
-    sys.exit('Unknown policy')
-if any(cfg['policy_dir_'+key] is not None for key in ('down','left','right')) or cfg['fixed_command']['enabled'] is not False:
-    sys.exit('Disable fixed commands and other policy slots first')
-print('Active policy:',cfg['policy_dir_up'])
+for key, model in [('up', '31K'), ('down', '75K')]:
+    if cfg['policy_dir_'+key] != '../../../models/'+model:
+        sys.exit(f'Expected {key} + Start to select {model}')
+    print(f'{key} + Start -> {model}')
+if any(cfg['policy_dir_'+key] is not None for key in ('left','right')) or cfg['fixed_command']['enabled'] is not False:
+    sys.exit('Disable fixed commands and left/right policy slots first')
 PY
 }
 network(){

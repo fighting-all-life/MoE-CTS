@@ -21,6 +21,7 @@ exported/
 build/
 *.bin
 *.tar.gz
+!/real/go2-real.tar.gz
 *.tar.xz
 !/models/*K/model_*.pt
 !/models/*K/exported/

@@ -13,7 +13,7 @@ FSM:
     ]
   Velocity:
     policy_dir_up: ../../../models/31K
-    policy_dir_down: null
+    policy_dir_down: ../../../models/75K
     policy_dir_left: null
     policy_dir_right: null
     logging: false
