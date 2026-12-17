@@ -1,0 +1,5096 @@
+model_path: ./figures/RoboGauge/eval_75000/go2_75k.pt
+summary:
+  ang_vel_err:
+    mean: 0.6886 ± 0.2182
+    mean@25: 0.5946 ± 0.2350
+    mean@50: 0.6275 ± 0.2216
+  dof_limits:
+    mean: 0.8240 ± 0.2338
+    mean@25: 0.8131 ± 0.2316
+    mean@50: 0.8175 ± 0.2325
+  dof_power:
+    mean: 0.7890 ± 0.2279
+    mean@25: 0.7368 ± 0.2229
+    mean@50: 0.7616 ± 0.2249
+  friction_margin:
+    mean: 0.6864 ± 0.2480
+    mean@25: 0.5963 ± 0.2689
+    mean@50: 0.6271 ± 0.2623
+  lin_vel_err:
+    mean: 0.7586 ± 0.2282
+    mean@25: 0.6734 ± 0.2285
+    mean@50: 0.7151 ± 0.2265
+  orientation_stability:
+    mean: 0.8201 ± 0.2323
+    mean@25: 0.7986 ± 0.2269
+    mean@50: 0.8084 ± 0.2293
+  torque_smoothness:
+    mean: 0.7697 ± 0.2256
+    mean@25: 0.7316 ± 0.2255
+    mean@50: 0.7472 ± 0.2252
+  zmp_margin:
+    mean: 0.8032 ± 0.2315
+    mean@25: 0.7487 ± 0.2299
+    mean@50: 0.7763 ± 0.2294
+robust_score:
+  flat:
+    mean: 0.7430 ± 0.0041
+    mean@25: 0.5361 ± 0.0135
+    mean@50: 0.6442 ± 0.0084
+  obstacle:
+    mean: 0.8789 ± 0.0010
+    mean@25: 0.8016 ± 0.0008
+    mean@50: 0.8232 ± 0.0009
+  slope_bd:
+    mean: 0.6473 ± 0.0890
+    mean@25: 0.5784 ± 0.0882
+    mean@50: 0.6118 ± 0.0898
+  slope_fd:
+    mean: 0.5968 ± 0.1036
+    mean@25: 0.5312 ± 0.0931
+    mean@50: 0.5623 ± 0.0976
+  stairs_bd:
+    mean: 0.6071 ± 0.0258
+    mean@25: 0.5251 ± 0.0247
+    mean@50: 0.5564 ± 0.0254
+  stairs_fd:
+    mean: 0.8434 ± 0.0140
+    mean@25: 0.7716 ± 0.0128
+    mean@50: 0.7900 ± 0.0136
+  wave:
+    mean: 0.6912 ± 0.0392
+    mean@25: 0.6171 ± 0.0389
+    mean@50: 0.6477 ± 0.0391
+benchmark_score: 0.6622238095238095
+scores:
+  flat: 0.6441666666666667
+  obstacle: 0.8232333333333334
+  slope_bd: 0.6117777777777778
+  slope_fd: 0.5623
+  stairs_bd: 0.5564
+  stairs_fd: 0.789988888888889
+  wave: 0.6476999999999999
+  benchmark: 0.6622238095238095
+flat_None_baseMass0_friction0.2:
+  success:
+    Seed_0_BaseMass_0_Friction_0.2: true
+    Seed_1_BaseMass_0_Friction_0.2: true
+    Seed_2_BaseMass_0_Friction_0.2: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.5922 ± 0.0074
+      mean@25: 0.2766 ± 0.0197
+      mean@50: 0.4326 ± 0.0106
+    terrain_quality_score:
+      mean: 0.5922 ± 0.0074
+      mean@25: 0.2766 ± 0.0197
+      mean@50: 0.4326 ± 0.0106
+    ang_vel_err:
+      mean: 0.5762 ± 0.0027
+      mean@25: 0.2330 ± 0.0112
+      mean@50: 0.3830 ± 0.0060
+    dof_limits:
+      mean: 0.9667 ± 0.0014
+      mean@25: 0.9349 ± 0.0021
+      mean@50: 0.9494 ± 0.0019
+    dof_power:
+      mean: 0.8309 ± 0.0049
+      mean@25: 0.6685 ± 0.0180
+      mean@50: 0.7460 ± 0.0099
+    friction_margin:
+      mean: 0.2746 ± 0.0054
+      mean@25: 0.0229 ± 0.0008
+      mean@50: 0.0626 ± 0.0025
+    lin_vel_err:
+      mean: 0.7227 ± 0.0016
+      mean@25: 0.3936 ± 0.0000
+      mean@50: 0.5590 ± 0.0025
+    orientation_stability:
+      mean: 0.9584 ± 0.0008
+      mean@25: 0.9074 ± 0.0029
+      mean@50: 0.9317 ± 0.0020
+    torque_smoothness:
+      mean: 0.7562 ± 0.0024
+      mean@25: 0.6315 ± 0.0086
+      mean@50: 0.6805 ± 0.0056
+    zmp_margin:
+      mean: 0.8637 ± 0.0024
+      mean@25: 0.6421 ± 0.0069
+      mean@50: 0.7585 ± 0.0045
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.5762 ± 0.0027
+      mean@25: 0.2330 ± 0.0112
+      mean@50: 0.3830 ± 0.0060
+    dof_limits:
+      mean: 0.9667 ± 0.0014
+      mean@25: 0.9349 ± 0.0021
+      mean@50: 0.9494 ± 0.0019
+    dof_power:
+      mean: 0.8309 ± 0.0049
+      mean@25: 0.6685 ± 0.0180
+      mean@50: 0.7460 ± 0.0099
+    friction_margin:
+      mean: 0.2746 ± 0.0054
+      mean@25: 0.0229 ± 0.0008
+      mean@50: 0.0626 ± 0.0025
+    lin_vel_err:
+      mean: 0.7227 ± 0.0016
+      mean@25: 0.3936 ± 0.0000
+      mean@50: 0.5590 ± 0.0025
+    orientation_stability:
+      mean: 0.9584 ± 0.0008
+      mean@25: 0.9074 ± 0.0029
+      mean@50: 0.9317 ± 0.0020
+    torque_smoothness:
+      mean: 0.7562 ± 0.0024
+      mean@25: 0.6315 ± 0.0086
+      mean@50: 0.6805 ± 0.0056
+    zmp_margin:
+      mean: 0.8637 ± 0.0024
+      mean@25: 0.6421 ± 0.0069
+      mean@50: 0.7585 ± 0.0045
+flat_None_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: true
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.6781 ± 0.0009
+      mean@25: 0.4025 ± 0.0083
+      mean@50: 0.5460 ± 0.0035
+    terrain_quality_score:
+      mean: 0.6781 ± 0.0009
+      mean@25: 0.4025 ± 0.0083
+      mean@50: 0.5460 ± 0.0035
+    ang_vel_err:
+      mean: 0.6321 ± 0.0031
+      mean@25: 0.3322 ± 0.0106
+      mean@50: 0.4668 ± 0.0055
+    dof_limits:
+      mean: 0.9720 ± 0.0002
+      mean@25: 0.9449 ± 0.0007
+      mean@50: 0.9574 ± 0.0004
+    dof_power:
+      mean: 0.8620 ± 0.0032
+      mean@25: 0.7323 ± 0.0093
+      mean@50: 0.7928 ± 0.0064
+    friction_margin:
+      mean: 0.3871 ± 0.0052
+      mean@25: 0.0640 ± 0.0035
+      mean@50: 0.1611 ± 0.0062
+    lin_vel_err:
+      mean: 0.7813 ± 0.0038
+      mean@25: 0.4931 ± 0.0055
+      mean@50: 0.6514 ± 0.0051
+    orientation_stability:
+      mean: 0.9574 ± 0.0006
+      mean@25: 0.9076 ± 0.0006
+      mean@50: 0.9305 ± 0.0009
+    torque_smoothness:
+      mean: 0.7762 ± 0.0005
+      mean@25: 0.6616 ± 0.0016
+      mean@50: 0.7075 ± 0.0015
+    zmp_margin:
+      mean: 0.8842 ± 0.0007
+      mean@25: 0.6947 ± 0.0002
+      mean@50: 0.7947 ± 0.0012
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6321 ± 0.0031
+      mean@25: 0.3322 ± 0.0106
+      mean@50: 0.4668 ± 0.0055
+    dof_limits:
+      mean: 0.9720 ± 0.0002
+      mean@25: 0.9449 ± 0.0007
+      mean@50: 0.9574 ± 0.0004
+    dof_power:
+      mean: 0.8620 ± 0.0032
+      mean@25: 0.7323 ± 0.0093
+      mean@50: 0.7928 ± 0.0064
+    friction_margin:
+      mean: 0.3871 ± 0.0052
+      mean@25: 0.0640 ± 0.0035
+      mean@50: 0.1611 ± 0.0062
+    lin_vel_err:
+      mean: 0.7813 ± 0.0038
+      mean@25: 0.4931 ± 0.0055
+      mean@50: 0.6514 ± 0.0051
+    orientation_stability:
+      mean: 0.9574 ± 0.0006
+      mean@25: 0.9076 ± 0.0006
+      mean@50: 0.9305 ± 0.0009
+    torque_smoothness:
+      mean: 0.7762 ± 0.0005
+      mean@25: 0.6616 ± 0.0016
+      mean@50: 0.7075 ± 0.0015
+    zmp_margin:
+      mean: 0.8842 ± 0.0007
+      mean@25: 0.6947 ± 0.0002
+      mean@50: 0.7947 ± 0.0012
+flat_None_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: true
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7300 ± 0.0032
+      mean@25: 0.5008 ± 0.0087
+      mean@50: 0.6229 ± 0.0051
+    terrain_quality_score:
+      mean: 0.7300 ± 0.0032
+      mean@25: 0.5008 ± 0.0087
+      mean@50: 0.6229 ± 0.0051
+    ang_vel_err:
+      mean: 0.6522 ± 0.0065
+      mean@25: 0.3743 ± 0.0115
+      mean@50: 0.4996 ± 0.0095
+    dof_limits:
+      mean: 0.9745 ± 0.0004
+      mean@25: 0.9508 ± 0.0003
+      mean@50: 0.9614 ± 0.0004
+    dof_power:
+      mean: 0.8752 ± 0.0006
+      mean@25: 0.7643 ± 0.0029
+      mean@50: 0.8148 ± 0.0015
+    friction_margin:
+      mean: 0.4853 ± 0.0124
+      mean@25: 0.1532 ± 0.0130
+      mean@50: 0.2810 ± 0.0144
+    lin_vel_err:
+      mean: 0.8090 ± 0.0020
+      mean@25: 0.5631 ± 0.0072
+      mean@50: 0.7002 ± 0.0029
+    orientation_stability:
+      mean: 0.9571 ± 0.0011
+      mean@25: 0.9091 ± 0.0021
+      mean@50: 0.9306 ± 0.0018
+    torque_smoothness:
+      mean: 0.7831 ± 0.0017
+      mean@25: 0.6749 ± 0.0008
+      mean@50: 0.7178 ± 0.0013
+    zmp_margin:
+      mean: 0.9025 ± 0.0011
+      mean@25: 0.7513 ± 0.0021
+      mean@50: 0.8298 ± 0.0017
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6522 ± 0.0065
+      mean@25: 0.3743 ± 0.0115
+      mean@50: 0.4996 ± 0.0095
+    dof_limits:
+      mean: 0.9745 ± 0.0004
+      mean@25: 0.9508 ± 0.0003
+      mean@50: 0.9614 ± 0.0004
+    dof_power:
+      mean: 0.8752 ± 0.0006
+      mean@25: 0.7643 ± 0.0029
+      mean@50: 0.8148 ± 0.0015
+    friction_margin:
+      mean: 0.4853 ± 0.0124
+      mean@25: 0.1532 ± 0.0130
+      mean@50: 0.2810 ± 0.0144
+    lin_vel_err:
+      mean: 0.8090 ± 0.0020
+      mean@25: 0.5631 ± 0.0072
+      mean@50: 0.7002 ± 0.0029
+    orientation_stability:
+      mean: 0.9571 ± 0.0011
+      mean@25: 0.9091 ± 0.0021
+      mean@50: 0.9306 ± 0.0018
+    torque_smoothness:
+      mean: 0.7831 ± 0.0017
+      mean@25: 0.6749 ± 0.0008
+      mean@50: 0.7178 ± 0.0013
+    zmp_margin:
+      mean: 0.9025 ± 0.0011
+      mean@25: 0.7513 ± 0.0021
+      mean@50: 0.8298 ± 0.0017
+flat_None_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7556 ± 0.0013
+      mean@25: 0.5559 ± 0.0034
+      mean@50: 0.6620 ± 0.0017
+    terrain_quality_score:
+      mean: 0.7556 ± 0.0013
+      mean@25: 0.5559 ± 0.0034
+      mean@50: 0.6620 ± 0.0017
+    ang_vel_err:
+      mean: 0.6678 ± 0.0016
+      mean@25: 0.4100 ± 0.0085
+      mean@50: 0.5257 ± 0.0037
+    dof_limits:
+      mean: 0.9750 ± 0.0005
+      mean@25: 0.9532 ± 0.0006
+      mean@50: 0.9627 ± 0.0005
+    dof_power:
+      mean: 0.8775 ± 0.0013
+      mean@25: 0.7691 ± 0.0048
+      mean@50: 0.8176 ± 0.0030
+    friction_margin:
+      mean: 0.5576 ± 0.0054
+      mean@25: 0.2333 ± 0.0048
+      mean@50: 0.3704 ± 0.0026
+    lin_vel_err:
+      mean: 0.8216 ± 0.0022
+      mean@25: 0.6033 ± 0.0039
+      mean@50: 0.7233 ± 0.0026
+    orientation_stability:
+      mean: 0.9579 ± 0.0011
+      mean@25: 0.9115 ± 0.0019
+      mean@50: 0.9323 ± 0.0016
+    torque_smoothness:
+      mean: 0.7872 ± 0.0001
+      mean@25: 0.6849 ± 0.0013
+      mean@50: 0.7248 ± 0.0005
+    zmp_margin:
+      mean: 0.8992 ± 0.0013
+      mean@25: 0.7451 ± 0.0018
+      mean@50: 0.8254 ± 0.0014
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6678 ± 0.0016
+      mean@25: 0.4100 ± 0.0085
+      mean@50: 0.5257 ± 0.0037
+    dof_limits:
+      mean: 0.9750 ± 0.0005
+      mean@25: 0.9532 ± 0.0006
+      mean@50: 0.9627 ± 0.0005
+    dof_power:
+      mean: 0.8775 ± 0.0013
+      mean@25: 0.7691 ± 0.0048
+      mean@50: 0.8176 ± 0.0030
+    friction_margin:
+      mean: 0.5576 ± 0.0054
+      mean@25: 0.2333 ± 0.0048
+      mean@50: 0.3704 ± 0.0026
+    lin_vel_err:
+      mean: 0.8216 ± 0.0022
+      mean@25: 0.6033 ± 0.0039
+      mean@50: 0.7233 ± 0.0026
+    orientation_stability:
+      mean: 0.9579 ± 0.0011
+      mean@25: 0.9115 ± 0.0019
+      mean@50: 0.9323 ± 0.0016
+    torque_smoothness:
+      mean: 0.7872 ± 0.0001
+      mean@25: 0.6849 ± 0.0013
+      mean@50: 0.7248 ± 0.0005
+    zmp_margin:
+      mean: 0.8992 ± 0.0013
+      mean@25: 0.7451 ± 0.0018
+      mean@50: 0.8254 ± 0.0014
+flat_None_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7741 ± 0.0020
+      mean@25: 0.5963 ± 0.0044
+      mean@50: 0.6900 ± 0.0027
+    terrain_quality_score:
+      mean: 0.7741 ± 0.0020
+      mean@25: 0.5963 ± 0.0044
+      mean@50: 0.6900 ± 0.0027
+    ang_vel_err:
+      mean: 0.6717 ± 0.0038
+      mean@25: 0.4167 ± 0.0057
+      mean@50: 0.5302 ± 0.0070
+    dof_limits:
+      mean: 0.9754 ± 0.0005
+      mean@25: 0.9536 ± 0.0009
+      mean@50: 0.9631 ± 0.0007
+    dof_power:
+      mean: 0.8825 ± 0.0020
+      mean@25: 0.7813 ± 0.0044
+      mean@50: 0.8258 ± 0.0038
+    friction_margin:
+      mean: 0.6210 ± 0.0021
+      mean@25: 0.3192 ± 0.0042
+      mean@50: 0.4532 ± 0.0031
+    lin_vel_err:
+      mean: 0.8299 ± 0.0012
+      mean@25: 0.6282 ± 0.0059
+      mean@50: 0.7386 ± 0.0038
+    orientation_stability:
+      mean: 0.9576 ± 0.0011
+      mean@25: 0.9109 ± 0.0018
+      mean@50: 0.9315 ± 0.0016
+    torque_smoothness:
+      mean: 0.7886 ± 0.0019
+      mean@25: 0.6896 ± 0.0026
+      mean@50: 0.7274 ± 0.0029
+    zmp_margin:
+      mean: 0.9064 ± 0.0013
+      mean@25: 0.7690 ± 0.0070
+      mean@50: 0.8393 ± 0.0031
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6717 ± 0.0038
+      mean@25: 0.4167 ± 0.0057
+      mean@50: 0.5302 ± 0.0070
+    dof_limits:
+      mean: 0.9754 ± 0.0005
+      mean@25: 0.9536 ± 0.0009
+      mean@50: 0.9631 ± 0.0007
+    dof_power:
+      mean: 0.8825 ± 0.0020
+      mean@25: 0.7813 ± 0.0044
+      mean@50: 0.8258 ± 0.0038
+    friction_margin:
+      mean: 0.6210 ± 0.0021
+      mean@25: 0.3192 ± 0.0042
+      mean@50: 0.4532 ± 0.0031
+    lin_vel_err:
+      mean: 0.8299 ± 0.0012
+      mean@25: 0.6282 ± 0.0059
+      mean@50: 0.7386 ± 0.0038
+    orientation_stability:
+      mean: 0.9576 ± 0.0011
+      mean@25: 0.9109 ± 0.0018
+      mean@50: 0.9315 ± 0.0016
+    torque_smoothness:
+      mean: 0.7886 ± 0.0019
+      mean@25: 0.6896 ± 0.0026
+      mean@50: 0.7274 ± 0.0029
+    zmp_margin:
+      mean: 0.9064 ± 0.0013
+      mean@25: 0.7690 ± 0.0070
+      mean@50: 0.8393 ± 0.0031
+flat_None_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7805 ± 0.0030
+      mean@25: 0.6058 ± 0.0098
+      mean@50: 0.6981 ± 0.0057
+    terrain_quality_score:
+      mean: 0.7805 ± 0.0030
+      mean@25: 0.6058 ± 0.0098
+      mean@50: 0.6981 ± 0.0057
+    ang_vel_err:
+      mean: 0.6707 ± 0.0043
+      mean@25: 0.4166 ± 0.0139
+      mean@50: 0.5292 ± 0.0075
+    dof_limits:
+      mean: 0.9754 ± 0.0004
+      mean@25: 0.9553 ± 0.0006
+      mean@50: 0.9637 ± 0.0005
+    dof_power:
+      mean: 0.8836 ± 0.0007
+      mean@25: 0.7858 ± 0.0021
+      mean@50: 0.8285 ± 0.0008
+    friction_margin:
+      mean: 0.6591 ± 0.0022
+      mean@25: 0.3787 ± 0.0082
+      mean@50: 0.5067 ± 0.0050
+    lin_vel_err:
+      mean: 0.8316 ± 0.0015
+      mean@25: 0.6365 ± 0.0029
+      mean@50: 0.7429 ± 0.0025
+    orientation_stability:
+      mean: 0.9577 ± 0.0016
+      mean@25: 0.9114 ± 0.0021
+      mean@50: 0.9319 ± 0.0022
+    torque_smoothness:
+      mean: 0.7902 ± 0.0013
+      mean@25: 0.6952 ± 0.0026
+      mean@50: 0.7315 ± 0.0016
+    zmp_margin:
+      mean: 0.9068 ± 0.0014
+      mean@25: 0.7715 ± 0.0073
+      mean@50: 0.8402 ± 0.0027
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6707 ± 0.0043
+      mean@25: 0.4166 ± 0.0139
+      mean@50: 0.5292 ± 0.0075
+    dof_limits:
+      mean: 0.9754 ± 0.0004
+      mean@25: 0.9553 ± 0.0006
+      mean@50: 0.9637 ± 0.0005
+    dof_power:
+      mean: 0.8836 ± 0.0007
+      mean@25: 0.7858 ± 0.0021
+      mean@50: 0.8285 ± 0.0008
+    friction_margin:
+      mean: 0.6591 ± 0.0022
+      mean@25: 0.3787 ± 0.0082
+      mean@50: 0.5067 ± 0.0050
+    lin_vel_err:
+      mean: 0.8316 ± 0.0015
+      mean@25: 0.6365 ± 0.0029
+      mean@50: 0.7429 ± 0.0025
+    orientation_stability:
+      mean: 0.9577 ± 0.0016
+      mean@25: 0.9114 ± 0.0021
+      mean@50: 0.9319 ± 0.0022
+    torque_smoothness:
+      mean: 0.7902 ± 0.0013
+      mean@25: 0.6952 ± 0.0026
+      mean@50: 0.7315 ± 0.0016
+    zmp_margin:
+      mean: 0.9068 ± 0.0014
+      mean@25: 0.7715 ± 0.0073
+      mean@50: 0.8402 ± 0.0027
+flat_None_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: true
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7896 ± 0.0029
+      mean@25: 0.6258 ± 0.0080
+      mean@50: 0.7128 ± 0.0044
+    terrain_quality_score:
+      mean: 0.7896 ± 0.0029
+      mean@25: 0.6258 ± 0.0080
+      mean@50: 0.7128 ± 0.0044
+    ang_vel_err:
+      mean: 0.6740 ± 0.0042
+      mean@25: 0.4247 ± 0.0101
+      mean@50: 0.5362 ± 0.0069
+    dof_limits:
+      mean: 0.9759 ± 0.0004
+      mean@25: 0.9557 ± 0.0008
+      mean@50: 0.9642 ± 0.0008
+    dof_power:
+      mean: 0.8844 ± 0.0006
+      mean@25: 0.7878 ± 0.0002
+      mean@50: 0.8296 ± 0.0008
+    friction_margin:
+      mean: 0.6979 ± 0.0051
+      mean@25: 0.4378 ± 0.0103
+      mean@50: 0.5610 ± 0.0075
+    lin_vel_err:
+      mean: 0.8352 ± 0.0016
+      mean@25: 0.6505 ± 0.0049
+      mean@50: 0.7505 ± 0.0028
+    orientation_stability:
+      mean: 0.9575 ± 0.0015
+      mean@25: 0.9113 ± 0.0018
+      mean@50: 0.9317 ± 0.0020
+    torque_smoothness:
+      mean: 0.7911 ± 0.0014
+      mean@25: 0.6951 ± 0.0017
+      mean@50: 0.7316 ± 0.0019
+    zmp_margin:
+      mean: 0.9069 ± 0.0025
+      mean@25: 0.7728 ± 0.0060
+      mean@50: 0.8415 ± 0.0041
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6740 ± 0.0042
+      mean@25: 0.4247 ± 0.0101
+      mean@50: 0.5362 ± 0.0069
+    dof_limits:
+      mean: 0.9759 ± 0.0004
+      mean@25: 0.9557 ± 0.0008
+      mean@50: 0.9642 ± 0.0008
+    dof_power:
+      mean: 0.8844 ± 0.0006
+      mean@25: 0.7878 ± 0.0002
+      mean@50: 0.8296 ± 0.0008
+    friction_margin:
+      mean: 0.6979 ± 0.0051
+      mean@25: 0.4378 ± 0.0103
+      mean@50: 0.5610 ± 0.0075
+    lin_vel_err:
+      mean: 0.8352 ± 0.0016
+      mean@25: 0.6505 ± 0.0049
+      mean@50: 0.7505 ± 0.0028
+    orientation_stability:
+      mean: 0.9575 ± 0.0015
+      mean@25: 0.9113 ± 0.0018
+      mean@50: 0.9317 ± 0.0020
+    torque_smoothness:
+      mean: 0.7911 ± 0.0014
+      mean@25: 0.6951 ± 0.0017
+      mean@50: 0.7316 ± 0.0019
+    zmp_margin:
+      mean: 0.9069 ± 0.0025
+      mean@25: 0.7728 ± 0.0060
+      mean@50: 0.8415 ± 0.0041
+flat_None_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: true
+    Seed_1_BaseMass_0_Friction_0.9: true
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7901 ± 0.0012
+      mean@25: 0.6225 ± 0.0081
+      mean@50: 0.7117 ± 0.0039
+    terrain_quality_score:
+      mean: 0.7901 ± 0.0012
+      mean@25: 0.6225 ± 0.0081
+      mean@50: 0.7117 ± 0.0039
+    ang_vel_err:
+      mean: 0.6689 ± 0.0029
+      mean@25: 0.4091 ± 0.0077
+      mean@50: 0.5263 ± 0.0040
+    dof_limits:
+      mean: 0.9751 ± 0.0006
+      mean@25: 0.9551 ± 0.0008
+      mean@50: 0.9635 ± 0.0006
+    dof_power:
+      mean: 0.8833 ± 0.0023
+      mean@25: 0.7851 ± 0.0043
+      mean@50: 0.8275 ± 0.0033
+    friction_margin:
+      mean: 0.7243 ± 0.0080
+      mean@25: 0.4795 ± 0.0179
+      mean@50: 0.5965 ± 0.0121
+    lin_vel_err:
+      mean: 0.8342 ± 0.0018
+      mean@25: 0.6470 ± 0.0095
+      mean@50: 0.7490 ± 0.0043
+    orientation_stability:
+      mean: 0.9577 ± 0.0010
+      mean@25: 0.9110 ± 0.0016
+      mean@50: 0.9322 ± 0.0015
+    torque_smoothness:
+      mean: 0.7907 ± 0.0027
+      mean@25: 0.6959 ± 0.0028
+      mean@50: 0.7317 ± 0.0027
+    zmp_margin:
+      mean: 0.9081 ± 0.0029
+      mean@25: 0.7758 ± 0.0097
+      mean@50: 0.8432 ± 0.0051
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6689 ± 0.0029
+      mean@25: 0.4091 ± 0.0077
+      mean@50: 0.5263 ± 0.0040
+    dof_limits:
+      mean: 0.9751 ± 0.0006
+      mean@25: 0.9551 ± 0.0008
+      mean@50: 0.9635 ± 0.0006
+    dof_power:
+      mean: 0.8833 ± 0.0023
+      mean@25: 0.7851 ± 0.0043
+      mean@50: 0.8275 ± 0.0033
+    friction_margin:
+      mean: 0.7243 ± 0.0080
+      mean@25: 0.4795 ± 0.0179
+      mean@50: 0.5965 ± 0.0121
+    lin_vel_err:
+      mean: 0.8342 ± 0.0018
+      mean@25: 0.6470 ± 0.0095
+      mean@50: 0.7490 ± 0.0043
+    orientation_stability:
+      mean: 0.9577 ± 0.0010
+      mean@25: 0.9110 ± 0.0016
+      mean@50: 0.9322 ± 0.0015
+    torque_smoothness:
+      mean: 0.7907 ± 0.0027
+      mean@25: 0.6959 ± 0.0028
+      mean@50: 0.7317 ± 0.0027
+    zmp_margin:
+      mean: 0.9081 ± 0.0029
+      mean@25: 0.7758 ± 0.0097
+      mean@50: 0.8432 ± 0.0051
+flat_None_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: true
+  terrain_name: flat
+  terrain_level: 0
+  summary:
+    quality_score:
+      mean: 0.7966 ± 0.0032
+      mean@25: 0.6388 ± 0.0130
+      mean@50: 0.7214 ± 0.0068
+    terrain_quality_score:
+      mean: 0.7966 ± 0.0032
+      mean@25: 0.6388 ± 0.0130
+      mean@50: 0.7214 ± 0.0068
+    ang_vel_err:
+      mean: 0.6749 ± 0.0055
+      mean@25: 0.4190 ± 0.0162
+      mean@50: 0.5342 ± 0.0095
+    dof_limits:
+      mean: 0.9752 ± 0.0002
+      mean@25: 0.9546 ± 0.0013
+      mean@50: 0.9633 ± 0.0006
+    dof_power:
+      mean: 0.8837 ± 0.0010
+      mean@25: 0.7877 ± 0.0019
+      mean@50: 0.8285 ± 0.0016
+    friction_margin:
+      mean: 0.7482 ± 0.0091
+      mean@25: 0.5207 ± 0.0212
+      mean@50: 0.6320 ± 0.0121
+    lin_vel_err:
+      mean: 0.8356 ± 0.0017
+      mean@25: 0.6536 ± 0.0059
+      mean@50: 0.7524 ± 0.0033
+    orientation_stability:
+      mean: 0.9577 ± 0.0012
+      mean@25: 0.9114 ± 0.0015
+      mean@50: 0.9321 ± 0.0015
+    torque_smoothness:
+      mean: 0.7913 ± 0.0012
+      mean@25: 0.6955 ± 0.0017
+      mean@50: 0.7321 ± 0.0013
+    zmp_margin:
+      mean: 0.9072 ± 0.0018
+      mean@25: 0.7776 ± 0.0042
+      mean@50: 0.8425 ± 0.0030
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6749 ± 0.0055
+      mean@25: 0.4190 ± 0.0162
+      mean@50: 0.5342 ± 0.0095
+    dof_limits:
+      mean: 0.9752 ± 0.0002
+      mean@25: 0.9546 ± 0.0013
+      mean@50: 0.9633 ± 0.0006
+    dof_power:
+      mean: 0.8837 ± 0.0010
+      mean@25: 0.7877 ± 0.0019
+      mean@50: 0.8285 ± 0.0016
+    friction_margin:
+      mean: 0.7482 ± 0.0091
+      mean@25: 0.5207 ± 0.0212
+      mean@50: 0.6320 ± 0.0121
+    lin_vel_err:
+      mean: 0.8356 ± 0.0017
+      mean@25: 0.6536 ± 0.0059
+      mean@50: 0.7524 ± 0.0033
+    orientation_stability:
+      mean: 0.9577 ± 0.0012
+      mean@25: 0.9114 ± 0.0015
+      mean@50: 0.9321 ± 0.0015
+    torque_smoothness:
+      mean: 0.7913 ± 0.0012
+      mean@25: 0.6955 ± 0.0017
+      mean@50: 0.7321 ± 0.0013
+    zmp_margin:
+      mean: 0.9072 ± 0.0018
+      mean@25: 0.7776 ± 0.0042
+      mean@50: 0.8425 ± 0.0030
+obstacle_9_baseMass0_friction0.2:
+  success:
+    Seed_0_BaseMass_0_Friction_0.2: true
+    Seed_1_BaseMass_0_Friction_0.2: true
+    Seed_2_BaseMass_0_Friction_0.2: true
+  terrain_name: obstacle
+  terrain_level: 9
+  summary:
+    quality_score:
+      mean: 0.3561 ± 0.0147
+      mean@25: 0.0064 ± 0.0003
+      mean@50: 0.0949 ± 0.0170
+    terrain_quality_score:
+      mean: 0.7877 ± 0.0028
+      mean@25: 0.7212 ± 0.0001
+      mean@50: 0.7380 ± 0.0032
+    ang_vel_err:
+      mean: 0.2996 ± 0.0131
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0460 ± 0.0109
+    dof_limits:
+      mean: 0.9303 ± 0.0019
+      mean@25: 0.8725 ± 0.0020
+      mean@50: 0.8937 ± 0.0023
+    dof_power:
+      mean: 0.7636 ± 0.0082
+      mean@25: 0.4941 ± 0.0245
+      mean@50: 0.6243 ± 0.0151
+    friction_margin:
+      mean: 0.2850 ± 0.0035
+      mean@25: 0.0173 ± 0.0013
+      mean@50: 0.0470 ± 0.0018
+    lin_vel_err:
+      mean: 0.5635 ± 0.0104
+      mean@25: 0.1881 ± 0.0141
+      mean@50: 0.3375 ± 0.0143
+    orientation_stability:
+      mean: 0.9261 ± 0.0018
+      mean@25: 0.8163 ± 0.0032
+      mean@50: 0.8735 ± 0.0031
+    torque_smoothness:
+      mean: 0.7342 ± 0.0036
+      mean@25: 0.5777 ± 0.0100
+      mean@50: 0.6403 ± 0.0071
+    zmp_margin:
+      mean: 0.8567 ± 0.0041
+      mean@25: 0.6166 ± 0.0102
+      mean@50: 0.7417 ± 0.0070
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7769 ± 0.0131
+      mean@25: 0.7200 ± 0.0000
+      mean@50: 0.7287 ± 0.0109
+    dof_limits:
+      mean: 0.8968 ± 0.0019
+      mean@25: 0.8858 ± 0.0020
+      mean@50: 0.8898 ± 0.0023
+    dof_power:
+      mean: 0.8651 ± 0.0082
+      mean@25: 0.8139 ± 0.0245
+      mean@50: 0.8386 ± 0.0151
+    friction_margin:
+      mean: 0.7742 ± 0.0035
+      mean@25: 0.7233 ± 0.0013
+      mean@50: 0.7289 ± 0.0018
+    lin_vel_err:
+      mean: 0.8271 ± 0.0104
+      mean@25: 0.7557 ± 0.0141
+      mean@50: 0.7841 ± 0.0143
+    orientation_stability:
+      mean: 0.8960 ± 0.0018
+      mean@25: 0.8751 ± 0.0032
+      mean@50: 0.8860 ± 0.0031
+    torque_smoothness:
+      mean: 0.8595 ± 0.0036
+      mean@25: 0.8298 ± 0.0100
+      mean@50: 0.8417 ± 0.0071
+    zmp_margin:
+      mean: 0.8828 ± 0.0041
+      mean@25: 0.8371 ± 0.0102
+      mean@50: 0.8609 ± 0.0070
+obstacle_10_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: true
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.3877 ± 0.0083
+      mean@25: 0.0074 ± 0.0000
+      mean@50: 0.1041 ± 0.0074
+    terrain_quality_score:
+      mean: 0.8836 ± 0.0016
+      mean@25: 0.8114 ± 0.0000
+      mean@50: 0.8298 ± 0.0014
+    ang_vel_err:
+      mean: 0.3159 ± 0.0047
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0480 ± 0.0029
+    dof_limits:
+      mean: 0.9287 ± 0.0036
+      mean@25: 0.8727 ± 0.0052
+      mean@50: 0.8935 ± 0.0047
+    dof_power:
+      mean: 0.7820 ± 0.0045
+      mean@25: 0.5165 ± 0.0053
+      mean@50: 0.6490 ± 0.0067
+    friction_margin:
+      mean: 0.3627 ± 0.0090
+      mean@25: 0.0302 ± 0.0008
+      mean@50: 0.1088 ± 0.0072
+    lin_vel_err:
+      mean: 0.6019 ± 0.0142
+      mean@25: 0.2190 ± 0.0200
+      mean@50: 0.3761 ± 0.0189
+    orientation_stability:
+      mean: 0.9129 ± 0.0057
+      mean@25: 0.7914 ± 0.0083
+      mean@50: 0.8510 ± 0.0094
+    torque_smoothness:
+      mean: 0.7473 ± 0.0054
+      mean@25: 0.5917 ± 0.0021
+      mean@50: 0.6550 ± 0.0044
+    zmp_margin:
+      mean: 0.8678 ± 0.0062
+      mean@25: 0.6567 ± 0.0177
+      mean@50: 0.7639 ± 0.0102
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8700 ± 0.0047
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8191 ± 0.0029
+    dof_limits:
+      mean: 0.9865 ± 0.0036
+      mean@25: 0.9758 ± 0.0052
+      mean@50: 0.9798 ± 0.0047
+    dof_power:
+      mean: 0.9586 ± 0.0045
+      mean@25: 0.9081 ± 0.0053
+      mean@50: 0.9333 ± 0.0067
+    friction_margin:
+      mean: 0.8789 ± 0.0090
+      mean@25: 0.8157 ± 0.0008
+      mean@50: 0.8307 ± 0.0072
+    lin_vel_err:
+      mean: 0.9244 ± 0.0142
+      mean@25: 0.8516 ± 0.0200
+      mean@50: 0.8815 ± 0.0189
+    orientation_stability:
+      mean: 0.9835 ± 0.0057
+      mean@25: 0.9604 ± 0.0083
+      mean@50: 0.9717 ± 0.0094
+    torque_smoothness:
+      mean: 0.9520 ± 0.0054
+      mean@25: 0.9224 ± 0.0021
+      mean@50: 0.9345 ± 0.0044
+    zmp_margin:
+      mean: 0.9749 ± 0.0062
+      mean@25: 0.9348 ± 0.0177
+      mean@50: 0.9551 ± 0.0102
+obstacle_10_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: false
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4190 ± 0.0355
+      mean@25: 0.0081 ± 0.0011
+      mean@50: 0.1322 ± 0.0265
+    terrain_quality_score:
+      mean: 0.8896 ± 0.0067
+      mean@25: 0.8115 ± 0.0002
+      mean@50: 0.8351 ± 0.0050
+    ang_vel_err:
+      mean: 0.3221 ± 0.0310
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0542 ± 0.0147
+    dof_limits:
+      mean: 0.9304 ± 0.0059
+      mean@25: 0.8717 ± 0.0066
+      mean@50: 0.8938 ± 0.0062
+    dof_power:
+      mean: 0.7894 ± 0.0193
+      mean@25: 0.5385 ± 0.0453
+      mean@50: 0.6635 ± 0.0318
+    friction_margin:
+      mean: 0.4526 ± 0.0095
+      mean@25: 0.0878 ± 0.0059
+      mean@50: 0.2054 ± 0.0089
+    lin_vel_err:
+      mean: 0.6391 ± 0.0326
+      mean@25: 0.2541 ± 0.0355
+      mean@50: 0.4275 ± 0.0413
+    orientation_stability:
+      mean: 0.9143 ± 0.0105
+      mean@25: 0.7945 ± 0.0299
+      mean@50: 0.8541 ± 0.0191
+    torque_smoothness:
+      mean: 0.7508 ± 0.0065
+      mean@25: 0.5989 ± 0.0158
+      mean@50: 0.6624 ± 0.0106
+    zmp_margin:
+      mean: 0.8768 ± 0.0061
+      mean@25: 0.6821 ± 0.0229
+      mean@50: 0.7810 ± 0.0126
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8712 ± 0.0310
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8203 ± 0.0147
+    dof_limits:
+      mean: 0.9868 ± 0.0059
+      mean@25: 0.9756 ± 0.0066
+      mean@50: 0.9798 ± 0.0062
+    dof_power:
+      mean: 0.9600 ± 0.0193
+      mean@25: 0.9123 ± 0.0453
+      mean@50: 0.9361 ± 0.0318
+    friction_margin:
+      mean: 0.8960 ± 0.0095
+      mean@25: 0.8267 ± 0.0059
+      mean@50: 0.8490 ± 0.0089
+    lin_vel_err:
+      mean: 0.9314 ± 0.0326
+      mean@25: 0.8583 ± 0.0355
+      mean@50: 0.8912 ± 0.0413
+    orientation_stability:
+      mean: 0.9837 ± 0.0105
+      mean@25: 0.9609 ± 0.0299
+      mean@50: 0.9723 ± 0.0191
+    torque_smoothness:
+      mean: 0.9526 ± 0.0065
+      mean@25: 0.9238 ± 0.0158
+      mean@50: 0.9358 ± 0.0106
+    zmp_margin:
+      mean: 0.9766 ± 0.0061
+      mean@25: 0.9396 ± 0.0229
+      mean@50: 0.9584 ± 0.0126
+obstacle_10_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4257 ± 0.0141
+      mean@25: 0.0087 ± 0.0001
+      mean@50: 0.1233 ± 0.0199
+    terrain_quality_score:
+      mean: 0.8909 ± 0.0027
+      mean@25: 0.8117 ± 0.0000
+      mean@50: 0.8334 ± 0.0038
+    ang_vel_err:
+      mean: 0.3151 ± 0.0110
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0442 ± 0.0098
+    dof_limits:
+      mean: 0.9261 ± 0.0017
+      mean@25: 0.8653 ± 0.0010
+      mean@50: 0.8877 ± 0.0011
+    dof_power:
+      mean: 0.8030 ± 0.0087
+      mean@25: 0.5601 ± 0.0170
+      mean@50: 0.6841 ± 0.0136
+    friction_margin:
+      mean: 0.5053 ± 0.0056
+      mean@25: 0.1470 ± 0.0066
+      mean@50: 0.2804 ± 0.0069
+    lin_vel_err:
+      mean: 0.6608 ± 0.0090
+      mean@25: 0.2809 ± 0.0052
+      mean@50: 0.4556 ± 0.0101
+    orientation_stability:
+      mean: 0.9051 ± 0.0017
+      mean@25: 0.7831 ± 0.0014
+      mean@50: 0.8400 ± 0.0025
+    torque_smoothness:
+      mean: 0.7588 ± 0.0062
+      mean@25: 0.6088 ± 0.0124
+      mean@50: 0.6721 ± 0.0096
+    zmp_margin:
+      mean: 0.8745 ± 0.0053
+      mean@25: 0.6777 ± 0.0196
+      mean@50: 0.7782 ± 0.0106
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8699 ± 0.0110
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8184 ± 0.0098
+    dof_limits:
+      mean: 0.9860 ± 0.0017
+      mean@25: 0.9744 ± 0.0010
+      mean@50: 0.9787 ± 0.0011
+    dof_power:
+      mean: 0.9626 ± 0.0087
+      mean@25: 0.9164 ± 0.0170
+      mean@50: 0.9400 ± 0.0136
+    friction_margin:
+      mean: 0.9060 ± 0.0056
+      mean@25: 0.8379 ± 0.0066
+      mean@50: 0.8633 ± 0.0069
+    lin_vel_err:
+      mean: 0.9356 ± 0.0090
+      mean@25: 0.8634 ± 0.0052
+      mean@50: 0.8966 ± 0.0101
+    orientation_stability:
+      mean: 0.9820 ± 0.0017
+      mean@25: 0.9588 ± 0.0014
+      mean@50: 0.9696 ± 0.0025
+    torque_smoothness:
+      mean: 0.9542 ± 0.0062
+      mean@25: 0.9257 ± 0.0124
+      mean@50: 0.9377 ± 0.0096
+    zmp_margin:
+      mean: 0.9762 ± 0.0053
+      mean@25: 0.9388 ± 0.0196
+      mean@50: 0.9579 ± 0.0106
+obstacle_10_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4104 ± 0.0066
+      mean@25: 0.0085 ± 0.0003
+      mean@50: 0.1107 ± 0.0145
+    terrain_quality_score:
+      mean: 0.8880 ± 0.0013
+      mean@25: 0.8116 ± 0.0001
+      mean@50: 0.8310 ± 0.0027
+    ang_vel_err:
+      mean: 0.2965 ± 0.0076
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0379 ± 0.0091
+    dof_limits:
+      mean: 0.9262 ± 0.0033
+      mean@25: 0.8678 ± 0.0039
+      mean@50: 0.8892 ± 0.0043
+    dof_power:
+      mean: 0.7932 ± 0.0054
+      mean@25: 0.5430 ± 0.0117
+      mean@50: 0.6697 ± 0.0076
+    friction_margin:
+      mean: 0.5459 ± 0.0035
+      mean@25: 0.1818 ± 0.0103
+      mean@50: 0.3289 ± 0.0083
+    lin_vel_err:
+      mean: 0.6483 ± 0.0038
+      mean@25: 0.2855 ± 0.0040
+      mean@50: 0.4460 ± 0.0053
+    orientation_stability:
+      mean: 0.9062 ± 0.0050
+      mean@25: 0.7792 ± 0.0081
+      mean@50: 0.8409 ± 0.0078
+    torque_smoothness:
+      mean: 0.7564 ± 0.0048
+      mean@25: 0.6070 ± 0.0128
+      mean@50: 0.6696 ± 0.0081
+    zmp_margin:
+      mean: 0.8733 ± 0.0047
+      mean@25: 0.6788 ± 0.0179
+      mean@50: 0.7766 ± 0.0097
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8663 ± 0.0076
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8172 ± 0.0091
+    dof_limits:
+      mean: 0.9860 ± 0.0033
+      mean@25: 0.9749 ± 0.0039
+      mean@50: 0.9789 ± 0.0043
+    dof_power:
+      mean: 0.9607 ± 0.0054
+      mean@25: 0.9132 ± 0.0117
+      mean@50: 0.9372 ± 0.0076
+    friction_margin:
+      mean: 0.9137 ± 0.0035
+      mean@25: 0.8445 ± 0.0103
+      mean@50: 0.8725 ± 0.0083
+    lin_vel_err:
+      mean: 0.9332 ± 0.0038
+      mean@25: 0.8642 ± 0.0040
+      mean@50: 0.8947 ± 0.0053
+    orientation_stability:
+      mean: 0.9822 ± 0.0050
+      mean@25: 0.9580 ± 0.0081
+      mean@50: 0.9698 ± 0.0078
+    torque_smoothness:
+      mean: 0.9537 ± 0.0048
+      mean@25: 0.9253 ± 0.0128
+      mean@50: 0.9372 ± 0.0081
+    zmp_margin:
+      mean: 0.9759 ± 0.0047
+      mean@25: 0.9390 ± 0.0179
+      mean@50: 0.9576 ± 0.0097
+obstacle_10_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4284 ± 0.0042
+      mean@25: 0.0090 ± 0.0005
+      mean@50: 0.1252 ± 0.0018
+    terrain_quality_score:
+      mean: 0.8914 ± 0.0008
+      mean@25: 0.8117 ± 0.0001
+      mean@50: 0.8338 ± 0.0003
+    ang_vel_err:
+      mean: 0.3086 ± 0.0086
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0432 ± 0.0015
+    dof_limits:
+      mean: 0.9265 ± 0.0025
+      mean@25: 0.8676 ± 0.0036
+      mean@50: 0.8892 ± 0.0036
+    dof_power:
+      mean: 0.8083 ± 0.0112
+      mean@25: 0.5761 ± 0.0234
+      mean@50: 0.6932 ± 0.0170
+    friction_margin:
+      mean: 0.5843 ± 0.0103
+      mean@25: 0.2409 ± 0.0144
+      mean@50: 0.3858 ± 0.0139
+    lin_vel_err:
+      mean: 0.6582 ± 0.0072
+      mean@25: 0.2839 ± 0.0263
+      mean@50: 0.4546 ± 0.0145
+    orientation_stability:
+      mean: 0.9072 ± 0.0048
+      mean@25: 0.7835 ± 0.0124
+      mean@50: 0.8432 ± 0.0089
+    torque_smoothness:
+      mean: 0.7611 ± 0.0063
+      mean@25: 0.6173 ± 0.0110
+      mean@50: 0.6779 ± 0.0083
+    zmp_margin:
+      mean: 0.8736 ± 0.0035
+      mean@25: 0.6892 ± 0.0105
+      mean@50: 0.7803 ± 0.0056
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8686 ± 0.0086
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8182 ± 0.0015
+    dof_limits:
+      mean: 0.9860 ± 0.0025
+      mean@25: 0.9748 ± 0.0036
+      mean@50: 0.9790 ± 0.0036
+    dof_power:
+      mean: 0.9636 ± 0.0112
+      mean@25: 0.9195 ± 0.0234
+      mean@50: 0.9417 ± 0.0170
+    friction_margin:
+      mean: 0.9210 ± 0.0103
+      mean@25: 0.8558 ± 0.0144
+      mean@50: 0.8833 ± 0.0139
+    lin_vel_err:
+      mean: 0.9351 ± 0.0072
+      mean@25: 0.8639 ± 0.0263
+      mean@50: 0.8964 ± 0.0145
+    orientation_stability:
+      mean: 0.9824 ± 0.0048
+      mean@25: 0.9589 ± 0.0124
+      mean@50: 0.9702 ± 0.0089
+    torque_smoothness:
+      mean: 0.9546 ± 0.0063
+      mean@25: 0.9273 ± 0.0110
+      mean@50: 0.9388 ± 0.0083
+    zmp_margin:
+      mean: 0.9760 ± 0.0035
+      mean@25: 0.9409 ± 0.0105
+      mean@50: 0.9583 ± 0.0056
+obstacle_10_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: true
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4410 ± 0.0064
+      mean@25: 0.0092 ± 0.0002
+      mean@50: 0.1328 ± 0.0039
+    terrain_quality_score:
+      mean: 0.8938 ± 0.0012
+      mean@25: 0.8117 ± 0.0000
+      mean@50: 0.8352 ± 0.0007
+    ang_vel_err:
+      mean: 0.3170 ± 0.0054
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0477 ± 0.0004
+    dof_limits:
+      mean: 0.9265 ± 0.0005
+      mean@25: 0.8663 ± 0.0014
+      mean@50: 0.8877 ± 0.0013
+    dof_power:
+      mean: 0.8116 ± 0.0066
+      mean@25: 0.5864 ± 0.0155
+      mean@50: 0.6994 ± 0.0108
+    friction_margin:
+      mean: 0.6324 ± 0.0077
+      mean@25: 0.3109 ± 0.0133
+      mean@50: 0.4515 ± 0.0124
+    lin_vel_err:
+      mean: 0.6605 ± 0.0122
+      mean@25: 0.2853 ± 0.0203
+      mean@50: 0.4558 ± 0.0184
+    orientation_stability:
+      mean: 0.9068 ± 0.0051
+      mean@25: 0.7837 ± 0.0118
+      mean@50: 0.8430 ± 0.0093
+    torque_smoothness:
+      mean: 0.7643 ± 0.0041
+      mean@25: 0.6209 ± 0.0038
+      mean@50: 0.6809 ± 0.0038
+    zmp_margin:
+      mean: 0.8764 ± 0.0040
+      mean@25: 0.6973 ± 0.0054
+      mean@50: 0.7857 ± 0.0056
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8702 ± 0.0054
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8191 ± 0.0004
+    dof_limits:
+      mean: 0.9860 ± 0.0005
+      mean@25: 0.9746 ± 0.0014
+      mean@50: 0.9787 ± 0.0013
+    dof_power:
+      mean: 0.9642 ± 0.0066
+      mean@25: 0.9214 ± 0.0155
+      mean@50: 0.9429 ± 0.0108
+    friction_margin:
+      mean: 0.9302 ± 0.0077
+      mean@25: 0.8691 ± 0.0133
+      mean@50: 0.8958 ± 0.0124
+    lin_vel_err:
+      mean: 0.9355 ± 0.0122
+      mean@25: 0.8642 ± 0.0203
+      mean@50: 0.8966 ± 0.0184
+    orientation_stability:
+      mean: 0.9823 ± 0.0051
+      mean@25: 0.9589 ± 0.0118
+      mean@50: 0.9702 ± 0.0093
+    torque_smoothness:
+      mean: 0.9552 ± 0.0041
+      mean@25: 0.9280 ± 0.0038
+      mean@50: 0.9394 ± 0.0038
+    zmp_margin:
+      mean: 0.9765 ± 0.0040
+      mean@25: 0.9425 ± 0.0054
+      mean@50: 0.9593 ± 0.0056
+obstacle_10_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: true
+    Seed_1_BaseMass_0_Friction_0.9: false
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4241 ± 0.0206
+      mean@25: 0.0083 ± 0.0012
+      mean@50: 0.1232 ± 0.0130
+    terrain_quality_score:
+      mean: 0.8906 ± 0.0039
+      mean@25: 0.8116 ± 0.0002
+      mean@50: 0.8334 ± 0.0024
+    ang_vel_err:
+      mean: 0.3084 ± 0.0111
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0420 ± 0.0051
+    dof_limits:
+      mean: 0.9246 ± 0.0018
+      mean@25: 0.8636 ± 0.0059
+      mean@50: 0.8863 ± 0.0029
+    dof_power:
+      mean: 0.7994 ± 0.0193
+      mean@25: 0.5559 ± 0.0449
+      mean@50: 0.6786 ± 0.0313
+    friction_margin:
+      mean: 0.6504 ± 0.0073
+      mean@25: 0.3209 ± 0.0186
+      mean@50: 0.4678 ± 0.0146
+    lin_vel_err:
+      mean: 0.6423 ± 0.0283
+      mean@25: 0.2523 ± 0.0324
+      mean@50: 0.4247 ± 0.0438
+    orientation_stability:
+      mean: 0.8891 ± 0.0146
+      mean@25: 0.7383 ± 0.0546
+      mean@50: 0.8124 ± 0.0276
+    torque_smoothness:
+      mean: 0.7571 ± 0.0132
+      mean@25: 0.5965 ± 0.0326
+      mean@50: 0.6675 ± 0.0210
+    zmp_margin:
+      mean: 0.8731 ± 0.0041
+      mean@25: 0.7007 ± 0.0101
+      mean@50: 0.7830 ± 0.0078
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8686 ± 0.0111
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8180 ± 0.0051
+    dof_limits:
+      mean: 0.9857 ± 0.0018
+      mean@25: 0.9741 ± 0.0059
+      mean@50: 0.9784 ± 0.0029
+    dof_power:
+      mean: 0.9619 ± 0.0193
+      mean@25: 0.9156 ± 0.0449
+      mean@50: 0.9389 ± 0.0313
+    friction_margin:
+      mean: 0.9336 ± 0.0073
+      mean@25: 0.8710 ± 0.0186
+      mean@50: 0.8989 ± 0.0146
+    lin_vel_err:
+      mean: 0.9320 ± 0.0283
+      mean@25: 0.8579 ± 0.0324
+      mean@50: 0.8907 ± 0.0438
+    orientation_stability:
+      mean: 0.9789 ± 0.0146
+      mean@25: 0.9503 ± 0.0546
+      mean@50: 0.9644 ± 0.0276
+    torque_smoothness:
+      mean: 0.9538 ± 0.0132
+      mean@25: 0.9233 ± 0.0326
+      mean@50: 0.9368 ± 0.0210
+    zmp_margin:
+      mean: 0.9759 ± 0.0041
+      mean@25: 0.9431 ± 0.0101
+      mean@50: 0.9588 ± 0.0078
+obstacle_10_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: true
+  terrain_name: obstacle
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4461 ± 0.0062
+      mean@25: 0.0124 ± 0.0027
+      mean@50: 0.1546 ± 0.0061
+    terrain_quality_score:
+      mean: 0.8948 ± 0.0012
+      mean@25: 0.8124 ± 0.0005
+      mean@50: 0.8394 ± 0.0012
+    ang_vel_err:
+      mean: 0.3212 ± 0.0070
+      mean@25: 0.0004 ± 0.0004
+      mean@50: 0.0594 ± 0.0051
+    dof_limits:
+      mean: 0.9293 ± 0.0008
+      mean@25: 0.8717 ± 0.0018
+      mean@50: 0.8927 ± 0.0010
+    dof_power:
+      mean: 0.8089 ± 0.0041
+      mean@25: 0.5843 ± 0.0133
+      mean@50: 0.6959 ± 0.0082
+    friction_margin:
+      mean: 0.6811 ± 0.0068
+      mean@25: 0.3814 ± 0.0130
+      mean@50: 0.5187 ± 0.0101
+    lin_vel_err:
+      mean: 0.6502 ± 0.0039
+      mean@25: 0.2764 ± 0.0195
+      mean@50: 0.4460 ± 0.0103
+    orientation_stability:
+      mean: 0.9077 ± 0.0046
+      mean@25: 0.7912 ± 0.0108
+      mean@50: 0.8456 ± 0.0077
+    torque_smoothness:
+      mean: 0.7616 ± 0.0020
+      mean@25: 0.6175 ± 0.0040
+      mean@50: 0.6780 ± 0.0025
+    zmp_margin:
+      mean: 0.8727 ± 0.0048
+      mean@25: 0.6917 ± 0.0099
+      mean@50: 0.7793 ± 0.0072
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8710 ± 0.0070
+      mean@25: 0.8101 ± 0.0004
+      mean@50: 0.8213 ± 0.0051
+    dof_limits:
+      mean: 0.9866 ± 0.0008
+      mean@25: 0.9756 ± 0.0018
+      mean@50: 0.9796 ± 0.0010
+    dof_power:
+      mean: 0.9637 ± 0.0041
+      mean@25: 0.9210 ± 0.0133
+      mean@50: 0.9422 ± 0.0082
+    friction_margin:
+      mean: 0.9394 ± 0.0068
+      mean@25: 0.8825 ± 0.0130
+      mean@50: 0.9085 ± 0.0101
+    lin_vel_err:
+      mean: 0.9335 ± 0.0039
+      mean@25: 0.8625 ± 0.0195
+      mean@50: 0.8947 ± 0.0103
+    orientation_stability:
+      mean: 0.9825 ± 0.0046
+      mean@25: 0.9603 ± 0.0108
+      mean@50: 0.9707 ± 0.0077
+    torque_smoothness:
+      mean: 0.9547 ± 0.0020
+      mean@25: 0.9273 ± 0.0040
+      mean@50: 0.9388 ± 0.0025
+    zmp_margin:
+      mean: 0.9758 ± 0.0048
+      mean@25: 0.9414 ± 0.0099
+      mean@50: 0.9581 ± 0.0072
+slope_bd_1_baseMass0_friction0.2:
+  success:
+    Seed_0_BaseMass_0_Friction_0.2: true
+    Seed_1_BaseMass_0_Friction_0.2: true
+    Seed_2_BaseMass_0_Friction_0.2: true
+  terrain_name: slope_bd
+  terrain_level: 1
+  summary:
+    quality_score:
+      mean: 0.4439 ± 0.0023
+      mean@25: 0.0833 ± 0.0071
+      mean@50: 0.2468 ± 0.0075
+    terrain_quality_score:
+      mean: 0.0843 ± 0.0004
+      mean@25: 0.0158 ± 0.0013
+      mean@50: 0.0469 ± 0.0014
+    ang_vel_err:
+      mean: 0.4612 ± 0.0012
+      mean@25: 0.0442 ± 0.0037
+      mean@50: 0.2068 ± 0.0051
+    dof_limits:
+      mean: 0.9687 ± 0.0008
+      mean@25: 0.9292 ± 0.0016
+      mean@50: 0.9458 ± 0.0013
+    dof_power:
+      mean: 0.8266 ± 0.0014
+      mean@25: 0.5981 ± 0.0041
+      mean@50: 0.7073 ± 0.0020
+    friction_margin:
+      mean: 0.1641 ± 0.0043
+      mean@25: 0.0065 ± 0.0001
+      mean@50: 0.0140 ± 0.0000
+    lin_vel_err:
+      mean: 0.5595 ± 0.0045
+      mean@25: 0.1997 ± 0.0143
+      mean@50: 0.3464 ± 0.0102
+    orientation_stability:
+      mean: 0.9616 ± 0.0010
+      mean@25: 0.9108 ± 0.0027
+      mean@50: 0.9359 ± 0.0016
+    torque_smoothness:
+      mean: 0.7705 ± 0.0015
+      mean@25: 0.6047 ± 0.0027
+      mean@50: 0.6718 ± 0.0027
+    zmp_margin:
+      mean: 0.8429 ± 0.0041
+      mean@25: 0.5989 ± 0.0146
+      mean@50: 0.7256 ± 0.0079
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.0876 ± 0.0012
+      mean@25: 0.0084 ± 0.0037
+      mean@50: 0.0393 ± 0.0051
+    dof_limits:
+      mean: 0.1841 ± 0.0008
+      mean@25: 0.1766 ± 0.0016
+      mean@50: 0.1797 ± 0.0013
+    dof_power:
+      mean: 0.1571 ± 0.0014
+      mean@25: 0.1136 ± 0.0041
+      mean@50: 0.1344 ± 0.0020
+    friction_margin:
+      mean: 0.0312 ± 0.0043
+      mean@25: 0.0012 ± 0.0001
+      mean@50: 0.0027 ± 0.0000
+    lin_vel_err:
+      mean: 0.1063 ± 0.0045
+      mean@25: 0.0379 ± 0.0143
+      mean@50: 0.0658 ± 0.0102
+    orientation_stability:
+      mean: 0.1827 ± 0.0010
+      mean@25: 0.1731 ± 0.0027
+      mean@50: 0.1778 ± 0.0016
+    torque_smoothness:
+      mean: 0.1464 ± 0.0015
+      mean@25: 0.1149 ± 0.0027
+      mean@50: 0.1276 ± 0.0027
+    zmp_margin:
+      mean: 0.1602 ± 0.0041
+      mean@25: 0.1138 ± 0.0146
+      mean@50: 0.1379 ± 0.0079
+slope_bd_3_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: true
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: true
+  terrain_name: slope_bd
+  terrain_level: 3
+  summary:
+    quality_score:
+      mean: 0.4535 ± 0.0123
+      mean@25: 0.1004 ± 0.0174
+      mean@50: 0.2593 ± 0.0164
+    terrain_quality_score:
+      mean: 0.2662 ± 0.0024
+      mean@25: 0.1991 ± 0.0033
+      mean@50: 0.2293 ± 0.0031
+    ang_vel_err:
+      mean: 0.4685 ± 0.0118
+      mean@25: 0.0586 ± 0.0118
+      mean@50: 0.2223 ± 0.0167
+    dof_limits:
+      mean: 0.9693 ± 0.0009
+      mean@25: 0.9315 ± 0.0015
+      mean@50: 0.9473 ± 0.0014
+    dof_power:
+      mean: 0.8315 ± 0.0064
+      mean@25: 0.6051 ± 0.0217
+      mean@50: 0.7156 ± 0.0119
+    friction_margin:
+      mean: 0.1876 ± 0.0069
+      mean@25: 0.0038 ± 0.0003
+      mean@50: 0.0106 ± 0.0011
+    lin_vel_err:
+      mean: 0.5868 ± 0.0048
+      mean@25: 0.2455 ± 0.0120
+      mean@50: 0.3869 ± 0.0053
+    orientation_stability:
+      mean: 0.9609 ± 0.0010
+      mean@25: 0.9111 ± 0.0017
+      mean@50: 0.9351 ± 0.0014
+    torque_smoothness:
+      mean: 0.7778 ± 0.0023
+      mean@25: 0.6176 ± 0.0049
+      mean@50: 0.6833 ± 0.0036
+    zmp_margin:
+      mean: 0.8374 ± 0.0030
+      mean@25: 0.5797 ± 0.0082
+      mean@50: 0.7125 ± 0.0057
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.2690 ± 0.0118
+      mean@25: 0.1911 ± 0.0118
+      mean@50: 0.2222 ± 0.0167
+    dof_limits:
+      mean: 0.3642 ± 0.0009
+      mean@25: 0.3570 ± 0.0015
+      mean@50: 0.3600 ± 0.0014
+    dof_power:
+      mean: 0.3380 ± 0.0064
+      mean@25: 0.2950 ± 0.0217
+      mean@50: 0.3160 ± 0.0119
+    friction_margin:
+      mean: 0.2156 ± 0.0069
+      mean@25: 0.1807 ± 0.0003
+      mean@50: 0.1820 ± 0.0011
+    lin_vel_err:
+      mean: 0.2915 ± 0.0048
+      mean@25: 0.2267 ± 0.0120
+      mean@50: 0.2535 ± 0.0053
+    orientation_stability:
+      mean: 0.3626 ± 0.0010
+      mean@25: 0.3531 ± 0.0017
+      mean@50: 0.3577 ± 0.0014
+    torque_smoothness:
+      mean: 0.3278 ± 0.0023
+      mean@25: 0.2974 ± 0.0049
+      mean@50: 0.3098 ± 0.0036
+    zmp_margin:
+      mean: 0.3391 ± 0.0030
+      mean@25: 0.2901 ± 0.0082
+      mean@50: 0.3154 ± 0.0057
+slope_bd_5_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: true
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: slope_bd
+  terrain_level: 5
+  summary:
+    quality_score:
+      mean: 0.4638 ± 0.0033
+      mean@25: 0.1135 ± 0.0099
+      mean@50: 0.2696 ± 0.0072
+    terrain_quality_score:
+      mean: 0.4481 ± 0.0006
+      mean@25: 0.3816 ± 0.0019
+      mean@50: 0.4112 ± 0.0014
+    ang_vel_err:
+      mean: 0.4723 ± 0.0069
+      mean@25: 0.0655 ± 0.0080
+      mean@50: 0.2306 ± 0.0079
+    dof_limits:
+      mean: 0.9689 ± 0.0002
+      mean@25: 0.9303 ± 0.0002
+      mean@50: 0.9466 ± 0.0004
+    dof_power:
+      mean: 0.8289 ± 0.0028
+      mean@25: 0.6067 ± 0.0085
+      mean@50: 0.7144 ± 0.0055
+    friction_margin:
+      mean: 0.2087 ± 0.0005
+      mean@25: 0.0028 ± 0.0001
+      mean@50: 0.0123 ± 0.0009
+    lin_vel_err:
+      mean: 0.6144 ± 0.0053
+      mean@25: 0.2872 ± 0.0196
+      mean@50: 0.4287 ± 0.0104
+    orientation_stability:
+      mean: 0.9608 ± 0.0005
+      mean@25: 0.9124 ± 0.0012
+      mean@50: 0.9356 ± 0.0007
+    torque_smoothness:
+      mean: 0.7775 ± 0.0005
+      mean@25: 0.6199 ± 0.0017
+      mean@50: 0.6862 ± 0.0012
+    zmp_margin:
+      mean: 0.8335 ± 0.0056
+      mean@25: 0.5693 ± 0.0125
+      mean@50: 0.7047 ± 0.0084
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.4497 ± 0.0069
+      mean@25: 0.3724 ± 0.0080
+      mean@50: 0.4038 ± 0.0079
+    dof_limits:
+      mean: 0.5441 ± 0.0002
+      mean@25: 0.5368 ± 0.0002
+      mean@50: 0.5399 ± 0.0004
+    dof_power:
+      mean: 0.5175 ± 0.0028
+      mean@25: 0.4753 ± 0.0085
+      mean@50: 0.4957 ± 0.0055
+    friction_margin:
+      mean: 0.3997 ± 0.0005
+      mean@25: 0.3605 ± 0.0001
+      mean@50: 0.3623 ± 0.0009
+    lin_vel_err:
+      mean: 0.4767 ± 0.0053
+      mean@25: 0.4146 ± 0.0196
+      mean@50: 0.4414 ± 0.0104
+    orientation_stability:
+      mean: 0.5426 ± 0.0005
+      mean@25: 0.5334 ± 0.0012
+      mean@50: 0.5378 ± 0.0007
+    torque_smoothness:
+      mean: 0.5077 ± 0.0005
+      mean@25: 0.4778 ± 0.0017
+      mean@50: 0.4904 ± 0.0012
+    zmp_margin:
+      mean: 0.5184 ± 0.0056
+      mean@25: 0.4682 ± 0.0125
+      mean@50: 0.4939 ± 0.0084
+slope_bd_7_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: slope_bd
+  terrain_level: 7
+  summary:
+    quality_score:
+      mean: 0.4653 ± 0.0038
+      mean@25: 0.1122 ± 0.0085
+      mean@50: 0.2700 ± 0.0053
+    terrain_quality_score:
+      mean: 0.6284 ± 0.0007
+      mean@25: 0.5613 ± 0.0016
+      mean@50: 0.5913 ± 0.0010
+    ang_vel_err:
+      mean: 0.4627 ± 0.0025
+      mean@25: 0.0636 ± 0.0046
+      mean@50: 0.2252 ± 0.0056
+    dof_limits:
+      mean: 0.9691 ± 0.0006
+      mean@25: 0.9280 ± 0.0011
+      mean@50: 0.9462 ± 0.0012
+    dof_power:
+      mean: 0.8257 ± 0.0016
+      mean@25: 0.5965 ± 0.0070
+      mean@50: 0.7102 ± 0.0029
+    friction_margin:
+      mean: 0.2358 ± 0.0095
+      mean@25: 0.0028 ± 0.0002
+      mean@50: 0.0164 ± 0.0030
+    lin_vel_err:
+      mean: 0.6230 ± 0.0012
+      mean@25: 0.3059 ± 0.0183
+      mean@50: 0.4397 ± 0.0066
+    orientation_stability:
+      mean: 0.9590 ± 0.0004
+      mean@25: 0.9086 ± 0.0017
+      mean@50: 0.9325 ± 0.0009
+    torque_smoothness:
+      mean: 0.7792 ± 0.0015
+      mean@25: 0.6231 ± 0.0011
+      mean@50: 0.6906 ± 0.0014
+    zmp_margin:
+      mean: 0.8317 ± 0.0051
+      mean@25: 0.5558 ± 0.0116
+      mean@50: 0.6972 ± 0.0088
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6279 ± 0.0025
+      mean@25: 0.5521 ± 0.0046
+      mean@50: 0.5828 ± 0.0056
+    dof_limits:
+      mean: 0.7241 ± 0.0006
+      mean@25: 0.7163 ± 0.0011
+      mean@50: 0.7198 ± 0.0012
+    dof_power:
+      mean: 0.6969 ± 0.0016
+      mean@25: 0.6533 ± 0.0070
+      mean@50: 0.6749 ± 0.0029
+    friction_margin:
+      mean: 0.5848 ± 0.0095
+      mean@25: 0.5405 ± 0.0002
+      mean@50: 0.5431 ± 0.0030
+    lin_vel_err:
+      mean: 0.6584 ± 0.0012
+      mean@25: 0.5981 ± 0.0183
+      mean@50: 0.6235 ± 0.0066
+    orientation_stability:
+      mean: 0.7222 ± 0.0004
+      mean@25: 0.7126 ± 0.0017
+      mean@50: 0.7172 ± 0.0009
+    torque_smoothness:
+      mean: 0.6880 ± 0.0015
+      mean@25: 0.6584 ± 0.0011
+      mean@50: 0.6712 ± 0.0014
+    zmp_margin:
+      mean: 0.6980 ± 0.0051
+      mean@25: 0.6456 ± 0.0116
+      mean@50: 0.6725 ± 0.0088
+slope_bd_8_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: slope_bd
+  terrain_level: 8
+  summary:
+    quality_score:
+      mean: 0.5247 ± 0.0074
+      mean@25: 0.1657 ± 0.0098
+      mean@50: 0.3393 ± 0.0091
+    terrain_quality_score:
+      mean: 0.7297 ± 0.0014
+      mean@25: 0.6615 ± 0.0018
+      mean@50: 0.6945 ± 0.0017
+    ang_vel_err:
+      mean: 0.4798 ± 0.0018
+      mean@25: 0.0934 ± 0.0024
+      mean@50: 0.2573 ± 0.0014
+    dof_limits:
+      mean: 0.9693 ± 0.0002
+      mean@25: 0.9287 ± 0.0009
+      mean@50: 0.9471 ± 0.0004
+    dof_power:
+      mean: 0.8341 ± 0.0046
+      mean@25: 0.6349 ± 0.0037
+      mean@50: 0.7305 ± 0.0047
+    friction_margin:
+      mean: 0.2746 ± 0.0046
+      mean@25: 0.0075 ± 0.0011
+      mean@50: 0.0451 ± 0.0039
+    lin_vel_err:
+      mean: 0.7000 ± 0.0069
+      mean@25: 0.4236 ± 0.0167
+      mean@50: 0.5525 ± 0.0121
+    orientation_stability:
+      mean: 0.9543 ± 0.0016
+      mean@25: 0.8995 ± 0.0033
+      mean@50: 0.9256 ± 0.0023
+    torque_smoothness:
+      mean: 0.7830 ± 0.0029
+      mean@25: 0.6389 ± 0.0025
+      mean@50: 0.6998 ± 0.0016
+    zmp_margin:
+      mean: 0.8538 ± 0.0065
+      mean@25: 0.6203 ± 0.0190
+      mean@50: 0.7357 ± 0.0117
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7212 ± 0.0018
+      mean@25: 0.6478 ± 0.0024
+      mean@50: 0.6789 ± 0.0014
+    dof_limits:
+      mean: 0.8142 ± 0.0002
+      mean@25: 0.8065 ± 0.0009
+      mean@50: 0.8099 ± 0.0004
+    dof_power:
+      mean: 0.7885 ± 0.0046
+      mean@25: 0.7506 ± 0.0037
+      mean@50: 0.7688 ± 0.0047
+    friction_margin:
+      mean: 0.6822 ± 0.0046
+      mean@25: 0.6314 ± 0.0011
+      mean@50: 0.6386 ± 0.0039
+    lin_vel_err:
+      mean: 0.7630 ± 0.0069
+      mean@25: 0.7105 ± 0.0167
+      mean@50: 0.7350 ± 0.0121
+    orientation_stability:
+      mean: 0.8113 ± 0.0016
+      mean@25: 0.8009 ± 0.0033
+      mean@50: 0.8059 ± 0.0023
+    torque_smoothness:
+      mean: 0.7788 ± 0.0029
+      mean@25: 0.7514 ± 0.0025
+      mean@50: 0.7630 ± 0.0016
+    zmp_margin:
+      mean: 0.7922 ± 0.0065
+      mean@25: 0.7479 ± 0.0190
+      mean@50: 0.7698 ± 0.0117
+slope_bd_10_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: slope_bd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5140 ± 0.0070
+      mean@25: 0.1543 ± 0.0181
+      mean@50: 0.3279 ± 0.0135
+    terrain_quality_score:
+      mean: 0.9076 ± 0.0013
+      mean@25: 0.8393 ± 0.0035
+      mean@50: 0.8723 ± 0.0026
+    ang_vel_err:
+      mean: 0.4594 ± 0.0074
+      mean@25: 0.0745 ± 0.0135
+      mean@50: 0.2303 ± 0.0140
+    dof_limits:
+      mean: 0.9689 ± 0.0013
+      mean@25: 0.9251 ± 0.0022
+      mean@50: 0.9460 ± 0.0019
+    dof_power:
+      mean: 0.8345 ± 0.0042
+      mean@25: 0.6315 ± 0.0066
+      mean@50: 0.7308 ± 0.0060
+    friction_margin:
+      mean: 0.2805 ± 0.0051
+      mean@25: 0.0098 ± 0.0002
+      mean@50: 0.0468 ± 0.0017
+    lin_vel_err:
+      mean: 0.6799 ± 0.0030
+      mean@25: 0.3808 ± 0.0028
+      mean@50: 0.5170 ± 0.0023
+    orientation_stability:
+      mean: 0.9517 ± 0.0014
+      mean@25: 0.8920 ± 0.0035
+      mean@50: 0.9208 ± 0.0026
+    torque_smoothness:
+      mean: 0.7875 ± 0.0021
+      mean@25: 0.6463 ± 0.0025
+      mean@50: 0.7066 ± 0.0012
+    zmp_margin:
+      mean: 0.8430 ± 0.0050
+      mean@25: 0.5992 ± 0.0218
+      mean@50: 0.7184 ± 0.0118
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8973 ± 0.0074
+      mean@25: 0.8242 ± 0.0135
+      mean@50: 0.8538 ± 0.0140
+    dof_limits:
+      mean: 0.9941 ± 0.0013
+      mean@25: 0.9858 ± 0.0022
+      mean@50: 0.9897 ± 0.0019
+    dof_power:
+      mean: 0.9685 ± 0.0042
+      mean@25: 0.9300 ± 0.0066
+      mean@50: 0.9489 ± 0.0060
+    friction_margin:
+      mean: 0.8633 ± 0.0051
+      mean@25: 0.8119 ± 0.0002
+      mean@50: 0.8189 ± 0.0017
+    lin_vel_err:
+      mean: 0.9392 ± 0.0030
+      mean@25: 0.8824 ± 0.0028
+      mean@50: 0.9082 ± 0.0023
+    orientation_stability:
+      mean: 0.9908 ± 0.0014
+      mean@25: 0.9795 ± 0.0035
+      mean@50: 0.9849 ± 0.0026
+    torque_smoothness:
+      mean: 0.9596 ± 0.0021
+      mean@25: 0.9328 ± 0.0025
+      mean@50: 0.9442 ± 0.0012
+    zmp_margin:
+      mean: 0.9702 ± 0.0050
+      mean@25: 0.9238 ± 0.0218
+      mean@50: 0.9465 ± 0.0118
+slope_bd_10_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: true
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: slope_bd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5560 ± 0.0055
+      mean@25: 0.1734 ± 0.0125
+      mean@50: 0.3716 ± 0.0088
+    terrain_quality_score:
+      mean: 0.9156 ± 0.0010
+      mean@25: 0.8429 ± 0.0024
+      mean@50: 0.8806 ± 0.0017
+    ang_vel_err:
+      mean: 0.4585 ± 0.0044
+      mean@25: 0.0866 ± 0.0059
+      mean@50: 0.2368 ± 0.0053
+    dof_limits:
+      mean: 0.9730 ± 0.0014
+      mean@25: 0.9328 ± 0.0027
+      mean@50: 0.9518 ± 0.0022
+    dof_power:
+      mean: 0.8300 ± 0.0047
+      mean@25: 0.6476 ± 0.0031
+      mean@50: 0.7331 ± 0.0051
+    friction_margin:
+      mean: 0.3404 ± 0.0097
+      mean@25: 0.0456 ± 0.0063
+      mean@50: 0.1138 ± 0.0062
+    lin_vel_err:
+      mean: 0.7418 ± 0.0033
+      mean@25: 0.4569 ± 0.0102
+      mean@50: 0.5997 ± 0.0053
+    orientation_stability:
+      mean: 0.9545 ± 0.0032
+      mean@25: 0.8986 ± 0.0078
+      mean@50: 0.9255 ± 0.0052
+    torque_smoothness:
+      mean: 0.7849 ± 0.0041
+      mean@25: 0.6597 ± 0.0065
+      mean@50: 0.7126 ± 0.0046
+    zmp_margin:
+      mean: 0.8711 ± 0.0005
+      mean@25: 0.6810 ± 0.0016
+      mean@50: 0.7689 ± 0.0011
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8971 ± 0.0044
+      mean@25: 0.8264 ± 0.0059
+      mean@50: 0.8550 ± 0.0053
+    dof_limits:
+      mean: 0.9949 ± 0.0014
+      mean@25: 0.9872 ± 0.0027
+      mean@50: 0.9908 ± 0.0022
+    dof_power:
+      mean: 0.9677 ± 0.0047
+      mean@25: 0.9330 ± 0.0031
+      mean@50: 0.9493 ± 0.0051
+    friction_margin:
+      mean: 0.8747 ± 0.0097
+      mean@25: 0.8187 ± 0.0063
+      mean@50: 0.8316 ± 0.0062
+    lin_vel_err:
+      mean: 0.9509 ± 0.0033
+      mean@25: 0.8968 ± 0.0102
+      mean@50: 0.9239 ± 0.0053
+    orientation_stability:
+      mean: 0.9913 ± 0.0032
+      mean@25: 0.9807 ± 0.0078
+      mean@50: 0.9858 ± 0.0052
+    torque_smoothness:
+      mean: 0.9591 ± 0.0041
+      mean@25: 0.9353 ± 0.0065
+      mean@50: 0.9454 ± 0.0046
+    zmp_margin:
+      mean: 0.9755 ± 0.0005
+      mean@25: 0.9394 ± 0.0016
+      mean@50: 0.9561 ± 0.0011
+slope_bd_10_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: true
+    Seed_1_BaseMass_0_Friction_0.9: true
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: slope_bd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5824 ± 0.0087
+      mean@25: 0.2037 ± 0.0220
+      mean@50: 0.4034 ± 0.0154
+    terrain_quality_score:
+      mean: 0.9207 ± 0.0017
+      mean@25: 0.8487 ± 0.0042
+      mean@50: 0.8866 ± 0.0029
+    ang_vel_err:
+      mean: 0.4624 ± 0.0076
+      mean@25: 0.0903 ± 0.0083
+      mean@50: 0.2404 ± 0.0103
+    dof_limits:
+      mean: 0.9752 ± 0.0015
+      mean@25: 0.9360 ± 0.0029
+      mean@50: 0.9551 ± 0.0023
+    dof_power:
+      mean: 0.8360 ± 0.0020
+      mean@25: 0.6677 ± 0.0045
+      mean@50: 0.7462 ± 0.0030
+    friction_margin:
+      mean: 0.3848 ± 0.0059
+      mean@25: 0.0919 ± 0.0067
+      mean@50: 0.1778 ± 0.0053
+    lin_vel_err:
+      mean: 0.7635 ± 0.0061
+      mean@25: 0.4799 ± 0.0123
+      mean@50: 0.6289 ± 0.0101
+    orientation_stability:
+      mean: 0.9514 ± 0.0027
+      mean@25: 0.8904 ± 0.0083
+      mean@50: 0.9202 ± 0.0051
+    torque_smoothness:
+      mean: 0.7863 ± 0.0010
+      mean@25: 0.6672 ± 0.0020
+      mean@50: 0.7170 ± 0.0017
+    zmp_margin:
+      mean: 0.8739 ± 0.0073
+      mean@25: 0.6985 ± 0.0223
+      mean@50: 0.7779 ± 0.0139
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8979 ± 0.0076
+      mean@25: 0.8272 ± 0.0083
+      mean@50: 0.8557 ± 0.0103
+    dof_limits:
+      mean: 0.9953 ± 0.0015
+      mean@25: 0.9878 ± 0.0029
+      mean@50: 0.9915 ± 0.0023
+    dof_power:
+      mean: 0.9688 ± 0.0020
+      mean@25: 0.9369 ± 0.0045
+      mean@50: 0.9518 ± 0.0030
+    friction_margin:
+      mean: 0.8831 ± 0.0059
+      mean@25: 0.8275 ± 0.0067
+      mean@50: 0.8438 ± 0.0053
+    lin_vel_err:
+      mean: 0.9551 ± 0.0061
+      mean@25: 0.9012 ± 0.0123
+      mean@50: 0.9295 ± 0.0101
+    orientation_stability:
+      mean: 0.9908 ± 0.0027
+      mean@25: 0.9792 ± 0.0083
+      mean@50: 0.9848 ± 0.0051
+    torque_smoothness:
+      mean: 0.9594 ± 0.0010
+      mean@25: 0.9368 ± 0.0020
+      mean@50: 0.9462 ± 0.0017
+    zmp_margin:
+      mean: 0.9760 ± 0.0073
+      mean@25: 0.9427 ± 0.0223
+      mean@50: 0.9578 ± 0.0139
+slope_bd_10_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: true
+  terrain_name: slope_bd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.6073 ± 0.0067
+      mean@25: 0.2370 ± 0.0228
+      mean@50: 0.4384 ± 0.0136
+    terrain_quality_score:
+      mean: 0.9254 ± 0.0013
+      mean@25: 0.8550 ± 0.0043
+      mean@50: 0.8933 ± 0.0026
+    ang_vel_err:
+      mean: 0.4640 ± 0.0075
+      mean@25: 0.0871 ± 0.0115
+      mean@50: 0.2406 ± 0.0095
+    dof_limits:
+      mean: 0.9754 ± 0.0006
+      mean@25: 0.9369 ± 0.0024
+      mean@50: 0.9557 ± 0.0013
+    dof_power:
+      mean: 0.8381 ± 0.0022
+      mean@25: 0.6730 ± 0.0043
+      mean@50: 0.7481 ± 0.0027
+    friction_margin:
+      mean: 0.4353 ± 0.0058
+      mean@25: 0.1549 ± 0.0016
+      mean@50: 0.2435 ± 0.0023
+    lin_vel_err:
+      mean: 0.7818 ± 0.0022
+      mean@25: 0.5233 ± 0.0085
+      mean@50: 0.6592 ± 0.0062
+    orientation_stability:
+      mean: 0.9515 ± 0.0012
+      mean@25: 0.8913 ± 0.0032
+      mean@50: 0.9202 ± 0.0019
+    torque_smoothness:
+      mean: 0.7894 ± 0.0006
+      mean@25: 0.6729 ± 0.0019
+      mean@50: 0.7211 ± 0.0012
+    zmp_margin:
+      mean: 0.8788 ± 0.0035
+      mean@25: 0.7226 ± 0.0048
+      mean@50: 0.7900 ± 0.0044
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8982 ± 0.0075
+      mean@25: 0.8266 ± 0.0115
+      mean@50: 0.8557 ± 0.0095
+    dof_limits:
+      mean: 0.9953 ± 0.0006
+      mean@25: 0.9880 ± 0.0024
+      mean@50: 0.9916 ± 0.0013
+    dof_power:
+      mean: 0.9692 ± 0.0022
+      mean@25: 0.9379 ± 0.0043
+      mean@50: 0.9521 ± 0.0027
+    friction_margin:
+      mean: 0.8927 ± 0.0058
+      mean@25: 0.8394 ± 0.0016
+      mean@50: 0.8563 ± 0.0023
+    lin_vel_err:
+      mean: 0.9585 ± 0.0022
+      mean@25: 0.9094 ± 0.0085
+      mean@50: 0.9352 ± 0.0062
+    orientation_stability:
+      mean: 0.9908 ± 0.0012
+      mean@25: 0.9794 ± 0.0032
+      mean@50: 0.9848 ± 0.0019
+    torque_smoothness:
+      mean: 0.9600 ± 0.0006
+      mean@25: 0.9378 ± 0.0019
+      mean@50: 0.9470 ± 0.0012
+    zmp_margin:
+      mean: 0.9770 ± 0.0035
+      mean@25: 0.9473 ± 0.0048
+      mean@50: 0.9601 ± 0.0044
+slope_fd_0_baseMass0_friction0.2: null
+slope_fd_2_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: true
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: true
+  terrain_name: slope_fd
+  terrain_level: 2
+  summary:
+    quality_score:
+      mean: 0.5228 ± 0.0039
+      mean@25: 0.1593 ± 0.0043
+      mean@50: 0.3354 ± 0.0069
+    terrain_quality_score:
+      mean: 0.1893 ± 0.0007
+      mean@25: 0.1203 ± 0.0008
+      mean@50: 0.1537 ± 0.0013
+    ang_vel_err:
+      mean: 0.4833 ± 0.0071
+      mean@25: 0.0930 ± 0.0127
+      mean@50: 0.2542 ± 0.0102
+    dof_limits:
+      mean: 0.9446 ± 0.0010
+      mean@25: 0.9136 ± 0.0029
+      mean@50: 0.9268 ± 0.0020
+    dof_power:
+      mean: 0.8381 ± 0.0054
+      mean@25: 0.6384 ± 0.0119
+      mean@50: 0.7358 ± 0.0077
+    friction_margin:
+      mean: 0.2442 ± 0.0064
+      mean@25: 0.0103 ± 0.0005
+      mean@50: 0.0401 ± 0.0003
+    lin_vel_err:
+      mean: 0.6922 ± 0.0079
+      mean@25: 0.3743 ± 0.0087
+      mean@50: 0.5270 ± 0.0095
+    orientation_stability:
+      mean: 0.9608 ± 0.0008
+      mean@25: 0.9117 ± 0.0022
+      mean@50: 0.9355 ± 0.0013
+    torque_smoothness:
+      mean: 0.7676 ± 0.0019
+      mean@25: 0.6139 ± 0.0034
+      mean@50: 0.6801 ± 0.0028
+    zmp_margin:
+      mean: 0.8796 ± 0.0039
+      mean@25: 0.6715 ± 0.0094
+      mean@50: 0.7840 ± 0.0067
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.1818 ± 0.0071
+      mean@25: 0.1077 ± 0.0127
+      mean@50: 0.1383 ± 0.0102
+    dof_limits:
+      mean: 0.2695 ± 0.0010
+      mean@25: 0.2636 ± 0.0029
+      mean@50: 0.2661 ± 0.0020
+    dof_power:
+      mean: 0.2492 ± 0.0054
+      mean@25: 0.2113 ± 0.0119
+      mean@50: 0.2298 ± 0.0077
+    friction_margin:
+      mean: 0.1364 ± 0.0064
+      mean@25: 0.0920 ± 0.0005
+      mean@50: 0.0976 ± 0.0003
+    lin_vel_err:
+      mean: 0.2215 ± 0.0079
+      mean@25: 0.1611 ± 0.0087
+      mean@50: 0.1901 ± 0.0095
+    orientation_stability:
+      mean: 0.2726 ± 0.0008
+      mean@25: 0.2632 ± 0.0022
+      mean@50: 0.2677 ± 0.0013
+    torque_smoothness:
+      mean: 0.2358 ± 0.0019
+      mean@25: 0.2066 ± 0.0034
+      mean@50: 0.2192 ± 0.0028
+    zmp_margin:
+      mean: 0.2571 ± 0.0039
+      mean@25: 0.2176 ± 0.0094
+      mean@50: 0.2390 ± 0.0067
+slope_fd_4_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: true
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: slope_fd
+  terrain_level: 4
+  summary:
+    quality_score:
+      mean: 0.5235 ± 0.0035
+      mean@25: 0.1554 ± 0.0084
+      mean@50: 0.3370 ± 0.0051
+    terrain_quality_score:
+      mean: 0.3695 ± 0.0007
+      mean@25: 0.2995 ± 0.0016
+      mean@50: 0.3340 ± 0.0009
+    ang_vel_err:
+      mean: 0.4795 ± 0.0007
+      mean@25: 0.0862 ± 0.0030
+      mean@50: 0.2479 ± 0.0011
+    dof_limits:
+      mean: 0.9319 ± 0.0003
+      mean@25: 0.9021 ± 0.0004
+      mean@50: 0.9139 ± 0.0004
+    dof_power:
+      mean: 0.8305 ± 0.0062
+      mean@25: 0.6184 ± 0.0134
+      mean@50: 0.7220 ± 0.0091
+    friction_margin:
+      mean: 0.2508 ± 0.0106
+      mean@25: 0.0105 ± 0.0002
+      mean@50: 0.0473 ± 0.0032
+    lin_vel_err:
+      mean: 0.7073 ± 0.0040
+      mean@25: 0.3975 ± 0.0066
+      mean@50: 0.5463 ± 0.0062
+    orientation_stability:
+      mean: 0.9589 ± 0.0003
+      mean@25: 0.9067 ± 0.0007
+      mean@50: 0.9322 ± 0.0008
+    torque_smoothness:
+      mean: 0.7651 ± 0.0028
+      mean@25: 0.6049 ± 0.0064
+      mean@50: 0.6749 ± 0.0044
+    zmp_margin:
+      mean: 0.8792 ± 0.0008
+      mean@25: 0.6652 ± 0.0047
+      mean@50: 0.7811 ± 0.0022
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.3611 ± 0.0007
+      mean@25: 0.2864 ± 0.0030
+      mean@50: 0.3171 ± 0.0011
+    dof_limits:
+      mean: 0.4471 ± 0.0003
+      mean@25: 0.4414 ± 0.0004
+      mean@50: 0.4436 ± 0.0004
+    dof_power:
+      mean: 0.4278 ± 0.0062
+      mean@25: 0.3875 ± 0.0134
+      mean@50: 0.4072 ± 0.0091
+    friction_margin:
+      mean: 0.3177 ± 0.0106
+      mean@25: 0.2720 ± 0.0002
+      mean@50: 0.2790 ± 0.0032
+    lin_vel_err:
+      mean: 0.4044 ± 0.0040
+      mean@25: 0.3455 ± 0.0066
+      mean@50: 0.3738 ± 0.0062
+    orientation_stability:
+      mean: 0.4522 ± 0.0003
+      mean@25: 0.4423 ± 0.0007
+      mean@50: 0.4471 ± 0.0008
+    torque_smoothness:
+      mean: 0.4154 ± 0.0028
+      mean@25: 0.3849 ± 0.0064
+      mean@50: 0.3982 ± 0.0044
+    zmp_margin:
+      mean: 0.4370 ± 0.0008
+      mean@25: 0.3964 ± 0.0047
+      mean@50: 0.4184 ± 0.0022
+slope_fd_6_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: slope_fd
+  terrain_level: 6
+  summary:
+    quality_score:
+      mean: 0.5126 ± 0.0012
+      mean@25: 0.1347 ± 0.0012
+      mean@50: 0.3194 ± 0.0017
+    terrain_quality_score:
+      mean: 0.5474 ± 0.0002
+      mean@25: 0.4756 ± 0.0002
+      mean@50: 0.5107 ± 0.0003
+    ang_vel_err:
+      mean: 0.4649 ± 0.0024
+      mean@25: 0.0686 ± 0.0034
+      mean@50: 0.2321 ± 0.0033
+    dof_limits:
+      mean: 0.9210 ± 0.0008
+      mean@25: 0.8888 ± 0.0013
+      mean@50: 0.9016 ± 0.0010
+    dof_power:
+      mean: 0.8175 ± 0.0036
+      mean@25: 0.5847 ± 0.0066
+      mean@50: 0.7005 ± 0.0040
+    friction_margin:
+      mean: 0.2515 ± 0.0023
+      mean@25: 0.0107 ± 0.0012
+      mean@50: 0.0495 ± 0.0017
+    lin_vel_err:
+      mean: 0.6995 ± 0.0029
+      mean@25: 0.3893 ± 0.0033
+      mean@50: 0.5364 ± 0.0014
+    orientation_stability:
+      mean: 0.9572 ± 0.0010
+      mean@25: 0.9029 ± 0.0029
+      mean@50: 0.9292 ± 0.0021
+    torque_smoothness:
+      mean: 0.7632 ± 0.0038
+      mean@25: 0.5955 ± 0.0063
+      mean@50: 0.6691 ± 0.0047
+    zmp_margin:
+      mean: 0.8827 ± 0.0029
+      mean@25: 0.6788 ± 0.0106
+      mean@50: 0.7882 ± 0.0059
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.5383 ± 0.0024
+      mean@25: 0.4630 ± 0.0034
+      mean@50: 0.4941 ± 0.0033
+    dof_limits:
+      mean: 0.6250 ± 0.0008
+      mean@25: 0.6189 ± 0.0013
+      mean@50: 0.6213 ± 0.0010
+    dof_power:
+      mean: 0.6053 ± 0.0036
+      mean@25: 0.5611 ± 0.0066
+      mean@50: 0.5831 ± 0.0040
+    friction_margin:
+      mean: 0.4978 ± 0.0023
+      mean@25: 0.4520 ± 0.0012
+      mean@50: 0.4594 ± 0.0017
+    lin_vel_err:
+      mean: 0.5829 ± 0.0029
+      mean@25: 0.5240 ± 0.0033
+      mean@50: 0.5519 ± 0.0014
+    orientation_stability:
+      mean: 0.6319 ± 0.0010
+      mean@25: 0.6216 ± 0.0029
+      mean@50: 0.6266 ± 0.0021
+    torque_smoothness:
+      mean: 0.5950 ± 0.0038
+      mean@25: 0.5631 ± 0.0063
+      mean@50: 0.5771 ± 0.0047
+    zmp_margin:
+      mean: 0.6177 ± 0.0029
+      mean@25: 0.5790 ± 0.0106
+      mean@50: 0.5998 ± 0.0059
+slope_fd_8_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: slope_fd
+  terrain_level: 8
+  summary:
+    quality_score:
+      mean: 0.4891 ± 0.0023
+      mean@25: 0.0850 ± 0.0022
+      mean@50: 0.2779 ± 0.0036
+    terrain_quality_score:
+      mean: 0.7229 ± 0.0004
+      mean@25: 0.6462 ± 0.0004
+      mean@50: 0.6828 ± 0.0007
+    ang_vel_err:
+      mean: 0.4400 ± 0.0066
+      mean@25: 0.0370 ± 0.0021
+      mean@50: 0.1950 ± 0.0034
+    dof_limits:
+      mean: 0.9138 ± 0.0011
+      mean@25: 0.8805 ± 0.0012
+      mean@50: 0.8930 ± 0.0010
+    dof_power:
+      mean: 0.8143 ± 0.0056
+      mean@25: 0.5748 ± 0.0146
+      mean@50: 0.6933 ± 0.0102
+    friction_margin:
+      mean: 0.2599 ± 0.0093
+      mean@25: 0.0115 ± 0.0011
+      mean@50: 0.0533 ± 0.0030
+    lin_vel_err:
+      mean: 0.6827 ± 0.0015
+      mean@25: 0.3541 ± 0.0113
+      mean@50: 0.5102 ± 0.0039
+    orientation_stability:
+      mean: 0.9566 ± 0.0016
+      mean@25: 0.9025 ± 0.0030
+      mean@50: 0.9286 ± 0.0023
+    torque_smoothness:
+      mean: 0.7658 ± 0.0012
+      mean@25: 0.5952 ± 0.0032
+      mean@50: 0.6704 ± 0.0021
+    zmp_margin:
+      mean: 0.8798 ± 0.0013
+      mean@25: 0.6724 ± 0.0078
+      mean@50: 0.7826 ± 0.0035
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7136 ± 0.0066
+      mean@25: 0.6370 ± 0.0021
+      mean@50: 0.6671 ± 0.0034
+    dof_limits:
+      mean: 0.8036 ± 0.0011
+      mean@25: 0.7973 ± 0.0012
+      mean@50: 0.7997 ± 0.0010
+    dof_power:
+      mean: 0.7847 ± 0.0056
+      mean@25: 0.7392 ± 0.0146
+      mean@50: 0.7617 ± 0.0102
+    friction_margin:
+      mean: 0.6794 ± 0.0093
+      mean@25: 0.6322 ± 0.0011
+      mean@50: 0.6401 ± 0.0030
+    lin_vel_err:
+      mean: 0.7597 ± 0.0015
+      mean@25: 0.6973 ± 0.0113
+      mean@50: 0.7269 ± 0.0039
+    orientation_stability:
+      mean: 0.8118 ± 0.0016
+      mean@25: 0.8015 ± 0.0030
+      mean@50: 0.8064 ± 0.0023
+    torque_smoothness:
+      mean: 0.7755 ± 0.0012
+      mean@25: 0.7431 ± 0.0032
+      mean@50: 0.7574 ± 0.0021
+    zmp_margin:
+      mean: 0.7972 ± 0.0013
+      mean@25: 0.7578 ± 0.0078
+      mean@50: 0.7787 ± 0.0035
+slope_fd_9_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: slope_fd
+  terrain_level: 9
+  summary:
+    quality_score:
+      mean: 0.4950 ± 0.0105
+      mean@25: 0.0950 ± 0.0105
+      mean@50: 0.2791 ± 0.0135
+    terrain_quality_score:
+      mean: 0.8141 ± 0.0020
+      mean@25: 0.7380 ± 0.0020
+      mean@50: 0.7730 ± 0.0026
+    ang_vel_err:
+      mean: 0.4181 ± 0.0133
+      mean@25: 0.0349 ± 0.0062
+      mean@50: 0.1673 ± 0.0146
+    dof_limits:
+      mean: 0.9106 ± 0.0004
+      mean@25: 0.8770 ± 0.0009
+      mean@50: 0.8900 ± 0.0007
+    dof_power:
+      mean: 0.8050 ± 0.0038
+      mean@25: 0.5669 ± 0.0058
+      mean@50: 0.6836 ± 0.0039
+    friction_margin:
+      mean: 0.2981 ± 0.0030
+      mean@25: 0.0315 ± 0.0029
+      mean@50: 0.0875 ± 0.0045
+    lin_vel_err:
+      mean: 0.6825 ± 0.0025
+      mean@25: 0.3510 ± 0.0122
+      mean@50: 0.5101 ± 0.0065
+    orientation_stability:
+      mean: 0.9540 ± 0.0015
+      mean@25: 0.8961 ± 0.0034
+      mean@50: 0.9238 ± 0.0025
+    torque_smoothness:
+      mean: 0.7568 ± 0.0017
+      mean@25: 0.5837 ± 0.0025
+      mean@50: 0.6597 ± 0.0015
+    zmp_margin:
+      mean: 0.8874 ± 0.0018
+      mean@25: 0.6995 ± 0.0067
+      mean@50: 0.7978 ± 0.0037
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7994 ± 0.0133
+      mean@25: 0.7266 ± 0.0062
+      mean@50: 0.7518 ± 0.0146
+    dof_limits:
+      mean: 0.8930 ± 0.0004
+      mean@25: 0.8866 ± 0.0009
+      mean@50: 0.8891 ± 0.0007
+    dof_power:
+      mean: 0.8730 ± 0.0038
+      mean@25: 0.8277 ± 0.0058
+      mean@50: 0.8499 ± 0.0039
+    friction_margin:
+      mean: 0.7766 ± 0.0030
+      mean@25: 0.7260 ± 0.0029
+      mean@50: 0.7366 ± 0.0045
+    lin_vel_err:
+      mean: 0.8497 ± 0.0025
+      mean@25: 0.7867 ± 0.0122
+      mean@50: 0.8169 ± 0.0065
+    orientation_stability:
+      mean: 0.9013 ± 0.0015
+      mean@25: 0.8903 ± 0.0034
+      mean@50: 0.8955 ± 0.0025
+    torque_smoothness:
+      mean: 0.8638 ± 0.0017
+      mean@25: 0.8309 ± 0.0025
+      mean@50: 0.8453 ± 0.0015
+    zmp_margin:
+      mean: 0.8886 ± 0.0018
+      mean@25: 0.8529 ± 0.0067
+      mean@50: 0.8716 ± 0.0037
+slope_fd_10_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: true
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: slope_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5049 ± 0.0092
+      mean@25: 0.1015 ± 0.0136
+      mean@50: 0.2911 ± 0.0134
+    terrain_quality_score:
+      mean: 0.9059 ± 0.0017
+      mean@25: 0.8293 ± 0.0026
+      mean@50: 0.8653 ± 0.0025
+    ang_vel_err:
+      mean: 0.4140 ± 0.0088
+      mean@25: 0.0351 ± 0.0060
+      mean@50: 0.1696 ± 0.0103
+    dof_limits:
+      mean: 0.9079 ± 0.0004
+      mean@25: 0.8749 ± 0.0002
+      mean@50: 0.8880 ± 0.0004
+    dof_power:
+      mean: 0.8008 ± 0.0044
+      mean@25: 0.5550 ± 0.0049
+      mean@50: 0.6769 ± 0.0051
+    friction_margin:
+      mean: 0.3170 ± 0.0027
+      mean@25: 0.0540 ± 0.0045
+      mean@50: 0.1203 ± 0.0053
+    lin_vel_err:
+      mean: 0.6974 ± 0.0090
+      mean@25: 0.3768 ± 0.0140
+      mean@50: 0.5281 ± 0.0125
+    orientation_stability:
+      mean: 0.9544 ± 0.0014
+      mean@25: 0.8981 ± 0.0040
+      mean@50: 0.9253 ± 0.0024
+    torque_smoothness:
+      mean: 0.7593 ± 0.0034
+      mean@25: 0.5946 ± 0.0070
+      mean@50: 0.6662 ± 0.0061
+    zmp_margin:
+      mean: 0.8903 ± 0.0007
+      mean@25: 0.7148 ± 0.0040
+      mean@50: 0.8045 ± 0.0017
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8887 ± 0.0088
+      mean@25: 0.8167 ± 0.0060
+      mean@50: 0.8422 ± 0.0103
+    dof_limits:
+      mean: 0.9825 ± 0.0004
+      mean@25: 0.9762 ± 0.0002
+      mean@50: 0.9787 ± 0.0004
+    dof_power:
+      mean: 0.9621 ± 0.0044
+      mean@25: 0.9155 ± 0.0049
+      mean@50: 0.9386 ± 0.0051
+    friction_margin:
+      mean: 0.8702 ± 0.0027
+      mean@25: 0.8203 ± 0.0045
+      mean@50: 0.8329 ± 0.0053
+    lin_vel_err:
+      mean: 0.9425 ± 0.0090
+      mean@25: 0.8816 ± 0.0140
+      mean@50: 0.9103 ± 0.0125
+    orientation_stability:
+      mean: 0.9913 ± 0.0014
+      mean@25: 0.9806 ± 0.0040
+      mean@50: 0.9858 ± 0.0024
+    torque_smoothness:
+      mean: 0.9543 ± 0.0034
+      mean@25: 0.9230 ± 0.0070
+      mean@50: 0.9366 ± 0.0061
+    zmp_margin:
+      mean: 0.9792 ± 0.0007
+      mean@25: 0.9458 ± 0.0040
+      mean@50: 0.9629 ± 0.0017
+slope_fd_10_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: true
+    Seed_1_BaseMass_0_Friction_0.9: true
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: slope_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5323 ± 0.0065
+      mean@25: 0.1275 ± 0.0117
+      mean@50: 0.3234 ± 0.0126
+    terrain_quality_score:
+      mean: 0.9111 ± 0.0013
+      mean@25: 0.8342 ± 0.0022
+      mean@50: 0.8714 ± 0.0024
+    ang_vel_err:
+      mean: 0.4199 ± 0.0041
+      mean@25: 0.0388 ± 0.0066
+      mean@50: 0.1776 ± 0.0088
+    dof_limits:
+      mean: 0.9124 ± 0.0010
+      mean@25: 0.8806 ± 0.0014
+      mean@50: 0.8931 ± 0.0012
+    dof_power:
+      mean: 0.7970 ± 0.0009
+      mean@25: 0.5712 ± 0.0011
+      mean@50: 0.6802 ± 0.0006
+    friction_margin:
+      mean: 0.3888 ± 0.0049
+      mean@25: 0.1143 ± 0.0028
+      mean@50: 0.1936 ± 0.0020
+    lin_vel_err:
+      mean: 0.7233 ± 0.0029
+      mean@25: 0.4428 ± 0.0066
+      mean@50: 0.5757 ± 0.0041
+    orientation_stability:
+      mean: 0.9509 ± 0.0011
+      mean@25: 0.8910 ± 0.0022
+      mean@50: 0.9194 ± 0.0015
+    torque_smoothness:
+      mean: 0.7525 ± 0.0010
+      mean@25: 0.5976 ± 0.0034
+      mean@50: 0.6641 ± 0.0023
+    zmp_margin:
+      mean: 0.8961 ± 0.0032
+      mean@25: 0.7382 ± 0.0067
+      mean@50: 0.8166 ± 0.0057
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8898 ± 0.0041
+      mean@25: 0.8174 ± 0.0066
+      mean@50: 0.8438 ± 0.0088
+    dof_limits:
+      mean: 0.9834 ± 0.0010
+      mean@25: 0.9773 ± 0.0014
+      mean@50: 0.9797 ± 0.0012
+    dof_power:
+      mean: 0.9614 ± 0.0009
+      mean@25: 0.9185 ± 0.0011
+      mean@50: 0.9392 ± 0.0006
+    friction_margin:
+      mean: 0.8839 ± 0.0049
+      mean@25: 0.8317 ± 0.0028
+      mean@50: 0.8468 ± 0.0020
+    lin_vel_err:
+      mean: 0.9474 ± 0.0029
+      mean@25: 0.8941 ± 0.0066
+      mean@50: 0.9194 ± 0.0041
+    orientation_stability:
+      mean: 0.9907 ± 0.0011
+      mean@25: 0.9793 ± 0.0022
+      mean@50: 0.9847 ± 0.0015
+    torque_smoothness:
+      mean: 0.9530 ± 0.0010
+      mean@25: 0.9235 ± 0.0034
+      mean@50: 0.9362 ± 0.0023
+    zmp_margin:
+      mean: 0.9803 ± 0.0032
+      mean@25: 0.9503 ± 0.0067
+      mean@50: 0.9652 ± 0.0057
+slope_fd_10_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: false
+  terrain_name: slope_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5299 ± 0.0359
+      mean@25: 0.1435 ± 0.0174
+      mean@50: 0.3147 ± 0.0543
+    terrain_quality_score:
+      mean: 0.9107 ± 0.0068
+      mean@25: 0.8373 ± 0.0033
+      mean@50: 0.8698 ± 0.0103
+    ang_vel_err:
+      mean: 0.4060 ± 0.0223
+      mean@25: 0.0434 ± 0.0064
+      mean@50: 0.1645 ± 0.0232
+    dof_limits:
+      mean: 0.9130 ± 0.0025
+      mean@25: 0.8799 ± 0.0071
+      mean@50: 0.8930 ± 0.0043
+    dof_power:
+      mean: 0.7938 ± 0.0098
+      mean@25: 0.5742 ± 0.0190
+      mean@50: 0.6790 ± 0.0140
+    friction_margin:
+      mean: 0.4374 ± 0.0030
+      mean@25: 0.1617 ± 0.0103
+      mean@50: 0.2526 ± 0.0085
+    lin_vel_err:
+      mean: 0.7170 ± 0.0379
+      mean@25: 0.4199 ± 0.0696
+      mean@50: 0.5658 ± 0.0568
+    orientation_stability:
+      mean: 0.9482 ± 0.0064
+      mean@25: 0.8787 ± 0.0227
+      mean@50: 0.9139 ± 0.0121
+    torque_smoothness:
+      mean: 0.7476 ± 0.0068
+      mean@25: 0.5936 ± 0.0121
+      mean@50: 0.6596 ± 0.0083
+    zmp_margin:
+      mean: 0.8971 ± 0.0048
+      mean@25: 0.7415 ± 0.0180
+      mean@50: 0.8190 ± 0.0103
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8871 ± 0.0223
+      mean@25: 0.8182 ± 0.0064
+      mean@50: 0.8412 ± 0.0232
+    dof_limits:
+      mean: 0.9835 ± 0.0025
+      mean@25: 0.9772 ± 0.0071
+      mean@50: 0.9797 ± 0.0043
+    dof_power:
+      mean: 0.9608 ± 0.0098
+      mean@25: 0.9191 ± 0.0190
+      mean@50: 0.9390 ± 0.0140
+    friction_margin:
+      mean: 0.8931 ± 0.0030
+      mean@25: 0.8407 ± 0.0103
+      mean@50: 0.8580 ± 0.0085
+    lin_vel_err:
+      mean: 0.9462 ± 0.0379
+      mean@25: 0.8898 ± 0.0696
+      mean@50: 0.9175 ± 0.0568
+    orientation_stability:
+      mean: 0.9902 ± 0.0064
+      mean@25: 0.9770 ± 0.0227
+      mean@50: 0.9836 ± 0.0121
+    torque_smoothness:
+      mean: 0.9520 ± 0.0068
+      mean@25: 0.9228 ± 0.0121
+      mean@50: 0.9353 ± 0.0083
+    zmp_margin:
+      mean: 0.9804 ± 0.0048
+      mean@25: 0.9509 ± 0.0180
+      mean@50: 0.9656 ± 0.0103
+stairs_bd_3_baseMass0_friction0.2:
+  success:
+    Seed_0_BaseMass_0_Friction_0.2: true
+    Seed_1_BaseMass_0_Friction_0.2: true
+    Seed_2_BaseMass_0_Friction_0.2: true
+  terrain_name: stairs_bd
+  terrain_level: 3
+  summary:
+    quality_score:
+      mean: 0.4129 ± 0.0089
+      mean@25: 0.0255 ± 0.0183
+      mean@50: 0.1598 ± 0.0158
+    terrain_quality_score:
+      mean: 0.2585 ± 0.0017
+      mean@25: 0.1849 ± 0.0035
+      mean@50: 0.2103 ± 0.0030
+    ang_vel_err:
+      mean: 0.3484 ± 0.0087
+      mean@25: 0.0046 ± 0.0039
+      mean@50: 0.0917 ± 0.0103
+    dof_limits:
+      mean: 0.9578 ± 0.0017
+      mean@25: 0.9101 ± 0.0028
+      mean@50: 0.9295 ± 0.0027
+    dof_power:
+      mean: 0.7939 ± 0.0050
+      mean@25: 0.5680 ± 0.0153
+      mean@50: 0.6792 ± 0.0097
+    friction_margin:
+      mean: 0.3149 ± 0.0102
+      mean@25: 0.0181 ± 0.0017
+      mean@50: 0.0545 ± 0.0026
+    lin_vel_err:
+      mean: 0.6287 ± 0.0074
+      mean@25: 0.2674 ± 0.0242
+      mean@50: 0.4219 ± 0.0123
+    orientation_stability:
+      mean: 0.9315 ± 0.0040
+      mean@25: 0.8525 ± 0.0091
+      mean@50: 0.8883 ± 0.0065
+    torque_smoothness:
+      mean: 0.7632 ± 0.0023
+      mean@25: 0.6293 ± 0.0034
+      mean@50: 0.6842 ± 0.0028
+    zmp_margin:
+      mean: 0.8515 ± 0.0089
+      mean@25: 0.6213 ± 0.0164
+      mean@50: 0.7342 ± 0.0143
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.2462 ± 0.0087
+      mean@25: 0.1809 ± 0.0039
+      mean@50: 0.1974 ± 0.0103
+    dof_limits:
+      mean: 0.3620 ± 0.0017
+      mean@25: 0.3529 ± 0.0028
+      mean@50: 0.3566 ± 0.0027
+    dof_power:
+      mean: 0.3308 ± 0.0050
+      mean@25: 0.2879 ± 0.0153
+      mean@50: 0.3090 ± 0.0097
+    friction_margin:
+      mean: 0.2398 ± 0.0102
+      mean@25: 0.1834 ± 0.0017
+      mean@50: 0.1904 ± 0.0026
+    lin_vel_err:
+      mean: 0.2995 ± 0.0074
+      mean@25: 0.2308 ± 0.0242
+      mean@50: 0.2602 ± 0.0123
+    orientation_stability:
+      mean: 0.3570 ± 0.0040
+      mean@25: 0.3420 ± 0.0091
+      mean@50: 0.3488 ± 0.0065
+    torque_smoothness:
+      mean: 0.3250 ± 0.0023
+      mean@25: 0.2996 ± 0.0034
+      mean@50: 0.3100 ± 0.0028
+    zmp_margin:
+      mean: 0.3418 ± 0.0089
+      mean@25: 0.2980 ± 0.0164
+      mean@50: 0.3195 ± 0.0143
+stairs_bd_5_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: true
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: true
+  terrain_name: stairs_bd
+  terrain_level: 5
+  summary:
+    quality_score:
+      mean: 0.4295 ± 0.0092
+      mean@25: 0.0196 ± 0.0064
+      mean@50: 0.1652 ± 0.0082
+    terrain_quality_score:
+      mean: 0.4416 ± 0.0018
+      mean@25: 0.3638 ± 0.0012
+      mean@50: 0.3914 ± 0.0016
+    ang_vel_err:
+      mean: 0.3450 ± 0.0081
+      mean@25: 0.0023 ± 0.0001
+      mean@50: 0.0859 ± 0.0101
+    dof_limits:
+      mean: 0.9532 ± 0.0020
+      mean@25: 0.8971 ± 0.0038
+      mean@50: 0.9198 ± 0.0031
+    dof_power:
+      mean: 0.8082 ± 0.0020
+      mean@25: 0.5987 ± 0.0044
+      mean@50: 0.6987 ± 0.0004
+    friction_margin:
+      mean: 0.3914 ± 0.0073
+      mean@25: 0.0370 ± 0.0026
+      mean@50: 0.1250 ± 0.0058
+    lin_vel_err:
+      mean: 0.6545 ± 0.0093
+      mean@25: 0.3072 ± 0.0191
+      mean@50: 0.4622 ± 0.0148
+    orientation_stability:
+      mean: 0.9115 ± 0.0047
+      mean@25: 0.8105 ± 0.0090
+      mean@50: 0.8560 ± 0.0076
+    torque_smoothness:
+      mean: 0.7754 ± 0.0017
+      mean@25: 0.6457 ± 0.0049
+      mean@50: 0.6991 ± 0.0024
+    zmp_margin:
+      mean: 0.8615 ± 0.0045
+      mean@25: 0.6419 ± 0.0179
+      mean@50: 0.7509 ± 0.0096
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.4256 ± 0.0081
+      mean@25: 0.3604 ± 0.0001
+      mean@50: 0.3763 ± 0.0101
+    dof_limits:
+      mean: 0.5411 ± 0.0020
+      mean@25: 0.5305 ± 0.0038
+      mean@50: 0.5348 ± 0.0031
+    dof_power:
+      mean: 0.5136 ± 0.0020
+      mean@25: 0.4738 ± 0.0044
+      mean@50: 0.4928 ± 0.0004
+    friction_margin:
+      mean: 0.4344 ± 0.0073
+      mean@25: 0.3670 ± 0.0026
+      mean@50: 0.3837 ± 0.0058
+    lin_vel_err:
+      mean: 0.4843 ± 0.0093
+      mean@25: 0.4184 ± 0.0191
+      mean@50: 0.4478 ± 0.0148
+    orientation_stability:
+      mean: 0.5332 ± 0.0047
+      mean@25: 0.5140 ± 0.0090
+      mean@50: 0.5226 ± 0.0076
+    torque_smoothness:
+      mean: 0.5073 ± 0.0017
+      mean@25: 0.4827 ± 0.0049
+      mean@50: 0.4928 ± 0.0024
+    zmp_margin:
+      mean: 0.5237 ± 0.0045
+      mean@25: 0.4820 ± 0.0179
+      mean@50: 0.5027 ± 0.0096
+stairs_bd_6_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: true
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: stairs_bd
+  terrain_level: 6
+  summary:
+    quality_score:
+      mean: 0.4676 ± 0.0011
+      mean@25: 0.0376 ± 0.0071
+      mean@50: 0.2116 ± 0.0021
+    terrain_quality_score:
+      mean: 0.5388 ± 0.0002
+      mean@25: 0.4571 ± 0.0013
+      mean@50: 0.4902 ± 0.0004
+    ang_vel_err:
+      mean: 0.3576 ± 0.0034
+      mean@25: 0.0053 ± 0.0032
+      mean@50: 0.1034 ± 0.0070
+    dof_limits:
+      mean: 0.9482 ± 0.0030
+      mean@25: 0.8916 ± 0.0026
+      mean@50: 0.9129 ± 0.0034
+    dof_power:
+      mean: 0.8220 ± 0.0025
+      mean@25: 0.6235 ± 0.0100
+      mean@50: 0.7187 ± 0.0047
+    friction_margin:
+      mean: 0.4724 ± 0.0058
+      mean@25: 0.0938 ± 0.0055
+      mean@50: 0.2216 ± 0.0051
+    lin_vel_err:
+      mean: 0.6736 ± 0.0026
+      mean@25: 0.3485 ± 0.0092
+      mean@50: 0.4954 ± 0.0036
+    orientation_stability:
+      mean: 0.9063 ± 0.0007
+      mean@25: 0.7983 ± 0.0028
+      mean@50: 0.8457 ± 0.0006
+    torque_smoothness:
+      mean: 0.7857 ± 0.0018
+      mean@25: 0.6664 ± 0.0037
+      mean@50: 0.7148 ± 0.0024
+    zmp_margin:
+      mean: 0.8683 ± 0.0006
+      mean@25: 0.6764 ± 0.0093
+      mean@50: 0.7666 ± 0.0037
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.5179 ± 0.0034
+      mean@25: 0.4510 ± 0.0032
+      mean@50: 0.4697 ± 0.0070
+    dof_limits:
+      mean: 0.6302 ± 0.0030
+      mean@25: 0.6194 ± 0.0026
+      mean@50: 0.6234 ± 0.0034
+    dof_power:
+      mean: 0.6062 ± 0.0025
+      mean@25: 0.5685 ± 0.0100
+      mean@50: 0.5866 ± 0.0047
+    friction_margin:
+      mean: 0.5397 ± 0.0058
+      mean@25: 0.4678 ± 0.0055
+      mean@50: 0.4921 ± 0.0051
+    lin_vel_err:
+      mean: 0.5780 ± 0.0026
+      mean@25: 0.5162 ± 0.0092
+      mean@50: 0.5441 ± 0.0036
+    orientation_stability:
+      mean: 0.6222 ± 0.0007
+      mean@25: 0.6017 ± 0.0028
+      mean@50: 0.6107 ± 0.0006
+    torque_smoothness:
+      mean: 0.5993 ± 0.0018
+      mean@25: 0.5766 ± 0.0037
+      mean@50: 0.5858 ± 0.0024
+    zmp_margin:
+      mean: 0.6150 ± 0.0006
+      mean@25: 0.5785 ± 0.0093
+      mean@50: 0.5957 ± 0.0037
+stairs_bd_7_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: stairs_bd
+  terrain_level: 7
+  summary:
+    quality_score:
+      mean: 0.4696 ± 0.0124
+      mean@25: 0.0372 ± 0.0237
+      mean@50: 0.2075 ± 0.0229
+    terrain_quality_score:
+      mean: 0.6292 ± 0.0023
+      mean@25: 0.5471 ± 0.0045
+      mean@50: 0.5794 ± 0.0043
+    ang_vel_err:
+      mean: 0.3488 ± 0.0108
+      mean@25: 0.0051 ± 0.0055
+      mean@50: 0.0935 ± 0.0113
+    dof_limits:
+      mean: 0.9426 ± 0.0012
+      mean@25: 0.8821 ± 0.0017
+      mean@50: 0.9035 ± 0.0016
+    dof_power:
+      mean: 0.8255 ± 0.0074
+      mean@25: 0.6341 ± 0.0092
+      mean@50: 0.7255 ± 0.0085
+    friction_margin:
+      mean: 0.5365 ± 0.0075
+      mean@25: 0.1732 ± 0.0009
+      mean@50: 0.3120 ± 0.0007
+    lin_vel_err:
+      mean: 0.6674 ± 0.0055
+      mean@25: 0.3439 ± 0.0075
+      mean@50: 0.4878 ± 0.0095
+    orientation_stability:
+      mean: 0.8966 ± 0.0020
+      mean@25: 0.7740 ± 0.0069
+      mean@50: 0.8283 ± 0.0042
+    torque_smoothness:
+      mean: 0.7873 ± 0.0052
+      mean@25: 0.6683 ± 0.0079
+      mean@50: 0.7171 ± 0.0060
+    zmp_margin:
+      mean: 0.8716 ± 0.0043
+      mean@25: 0.6889 ± 0.0108
+      mean@50: 0.7745 ± 0.0067
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6063 ± 0.0108
+      mean@25: 0.5410 ± 0.0055
+      mean@50: 0.5578 ± 0.0113
+    dof_limits:
+      mean: 0.7191 ± 0.0012
+      mean@25: 0.7076 ± 0.0017
+      mean@50: 0.7117 ± 0.0016
+    dof_power:
+      mean: 0.6968 ± 0.0074
+      mean@25: 0.6605 ± 0.0092
+      mean@50: 0.6778 ± 0.0085
+    friction_margin:
+      mean: 0.6419 ± 0.0075
+      mean@25: 0.5729 ± 0.0009
+      mean@50: 0.5993 ± 0.0007
+    lin_vel_err:
+      mean: 0.6668 ± 0.0055
+      mean@25: 0.6053 ± 0.0075
+      mean@50: 0.6327 ± 0.0095
+    orientation_stability:
+      mean: 0.7104 ± 0.0020
+      mean@25: 0.6871 ± 0.0069
+      mean@50: 0.6974 ± 0.0042
+    torque_smoothness:
+      mean: 0.6896 ± 0.0052
+      mean@25: 0.6670 ± 0.0079
+      mean@50: 0.6762 ± 0.0060
+    zmp_margin:
+      mean: 0.7056 ± 0.0043
+      mean@25: 0.6709 ± 0.0108
+      mean@50: 0.6872 ± 0.0067
+stairs_bd_7_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: stairs_bd
+  terrain_level: 7
+  summary:
+    quality_score:
+      mean: 0.4779 ± 0.0164
+      mean@25: 0.0325 ± 0.0203
+      mean@50: 0.2137 ± 0.0291
+    terrain_quality_score:
+      mean: 0.6308 ± 0.0031
+      mean@25: 0.5462 ± 0.0039
+      mean@50: 0.5806 ± 0.0055
+    ang_vel_err:
+      mean: 0.3479 ± 0.0099
+      mean@25: 0.0046 ± 0.0052
+      mean@50: 0.0930 ± 0.0144
+    dof_limits:
+      mean: 0.9434 ± 0.0062
+      mean@25: 0.8826 ± 0.0056
+      mean@50: 0.9053 ± 0.0074
+    dof_power:
+      mean: 0.8217 ± 0.0010
+      mean@25: 0.6224 ± 0.0052
+      mean@50: 0.7188 ± 0.0034
+    friction_margin:
+      mean: 0.5886 ± 0.0065
+      mean@25: 0.2274 ± 0.0103
+      mean@50: 0.3752 ± 0.0074
+    lin_vel_err:
+      mean: 0.6865 ± 0.0066
+      mean@25: 0.3662 ± 0.0100
+      mean@50: 0.5144 ± 0.0112
+    orientation_stability:
+      mean: 0.8993 ± 0.0085
+      mean@25: 0.7822 ± 0.0120
+      mean@50: 0.8335 ± 0.0130
+    torque_smoothness:
+      mean: 0.7837 ± 0.0009
+      mean@25: 0.6591 ± 0.0024
+      mean@50: 0.7106 ± 0.0013
+    zmp_margin:
+      mean: 0.8723 ± 0.0045
+      mean@25: 0.6838 ± 0.0148
+      mean@50: 0.7737 ± 0.0089
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6061 ± 0.0099
+      mean@25: 0.5409 ± 0.0052
+      mean@50: 0.5577 ± 0.0144
+    dof_limits:
+      mean: 0.7192 ± 0.0062
+      mean@25: 0.7077 ± 0.0056
+      mean@50: 0.7120 ± 0.0074
+    dof_power:
+      mean: 0.6961 ± 0.0010
+      mean@25: 0.6583 ± 0.0052
+      mean@50: 0.6766 ± 0.0034
+    friction_margin:
+      mean: 0.6518 ± 0.0065
+      mean@25: 0.5832 ± 0.0103
+      mean@50: 0.6113 ± 0.0074
+    lin_vel_err:
+      mean: 0.6704 ± 0.0066
+      mean@25: 0.6096 ± 0.0100
+      mean@50: 0.6377 ± 0.0112
+    orientation_stability:
+      mean: 0.7109 ± 0.0085
+      mean@25: 0.6886 ± 0.0120
+      mean@50: 0.6984 ± 0.0130
+    torque_smoothness:
+      mean: 0.6889 ± 0.0009
+      mean@25: 0.6652 ± 0.0024
+      mean@50: 0.6750 ± 0.0013
+    zmp_margin:
+      mean: 0.7057 ± 0.0045
+      mean@25: 0.6699 ± 0.0148
+      mean@50: 0.6870 ± 0.0089
+stairs_bd_8_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: stairs_bd
+  terrain_level: 8
+  summary:
+    quality_score:
+      mean: 0.4652 ± 0.0078
+      mean@25: 0.0192 ± 0.0061
+      mean@50: 0.1881 ± 0.0090
+    terrain_quality_score:
+      mean: 0.7184 ± 0.0015
+      mean@25: 0.6337 ± 0.0012
+      mean@50: 0.6658 ± 0.0017
+    ang_vel_err:
+      mean: 0.3419 ± 0.0056
+      mean@25: 0.0009 ± 0.0007
+      mean@50: 0.0789 ± 0.0023
+    dof_limits:
+      mean: 0.9404 ± 0.0034
+      mean@25: 0.8792 ± 0.0029
+      mean@50: 0.9007 ± 0.0037
+    dof_power:
+      mean: 0.8193 ± 0.0032
+      mean@25: 0.6021 ± 0.0091
+      mean@50: 0.7097 ± 0.0050
+    friction_margin:
+      mean: 0.6288 ± 0.0011
+      mean@25: 0.2735 ± 0.0039
+      mean@50: 0.4238 ± 0.0020
+    lin_vel_err:
+      mean: 0.6582 ± 0.0080
+      mean@25: 0.3146 ± 0.0194
+      mean@50: 0.4704 ± 0.0125
+    orientation_stability:
+      mean: 0.8958 ± 0.0067
+      mean@25: 0.7744 ± 0.0118
+      mean@50: 0.8275 ± 0.0104
+    torque_smoothness:
+      mean: 0.7836 ± 0.0025
+      mean@25: 0.6550 ± 0.0055
+      mean@50: 0.7085 ± 0.0030
+    zmp_margin:
+      mean: 0.8748 ± 0.0002
+      mean@25: 0.6915 ± 0.0037
+      mean@50: 0.7775 ± 0.0011
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6950 ± 0.0056
+      mean@25: 0.6302 ± 0.0007
+      mean@50: 0.6450 ± 0.0023
+    dof_limits:
+      mean: 0.8087 ± 0.0034
+      mean@25: 0.7970 ± 0.0029
+      mean@50: 0.8011 ± 0.0037
+    dof_power:
+      mean: 0.7857 ± 0.0032
+      mean@25: 0.7444 ± 0.0091
+      mean@50: 0.7648 ± 0.0050
+    friction_margin:
+      mean: 0.7495 ± 0.0011
+      mean@25: 0.6820 ± 0.0039
+      mean@50: 0.7105 ± 0.0020
+    lin_vel_err:
+      mean: 0.7551 ± 0.0080
+      mean@25: 0.6898 ± 0.0194
+      mean@50: 0.7194 ± 0.0125
+    orientation_stability:
+      mean: 0.8002 ± 0.0067
+      mean@25: 0.7771 ± 0.0118
+      mean@50: 0.7872 ± 0.0104
+    torque_smoothness:
+      mean: 0.7789 ± 0.0025
+      mean@25: 0.7544 ± 0.0055
+      mean@50: 0.7646 ± 0.0030
+    zmp_margin:
+      mean: 0.7962 ± 0.0002
+      mean@25: 0.7614 ± 0.0037
+      mean@50: 0.7777 ± 0.0011
+stairs_bd_8_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: false
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: stairs_bd
+  terrain_level: 8
+  summary:
+    quality_score:
+      mean: 0.4580 ± 0.0232
+      mean@25: 0.0168 ± 0.0091
+      mean@50: 0.1811 ± 0.0319
+    terrain_quality_score:
+      mean: 0.7170 ± 0.0044
+      mean@25: 0.6332 ± 0.0017
+      mean@50: 0.6644 ± 0.0060
+    ang_vel_err:
+      mean: 0.3313 ± 0.0189
+      mean@25: 0.0009 ± 0.0011
+      mean@50: 0.0723 ± 0.0174
+    dof_limits:
+      mean: 0.9388 ± 0.0039
+      mean@25: 0.8758 ± 0.0050
+      mean@50: 0.8984 ± 0.0048
+    dof_power:
+      mean: 0.8149 ± 0.0136
+      mean@25: 0.6025 ± 0.0235
+      mean@50: 0.7042 ± 0.0198
+    friction_margin:
+      mean: 0.6466 ± 0.0091
+      mean@25: 0.3042 ± 0.0240
+      mean@50: 0.4554 ± 0.0173
+    lin_vel_err:
+      mean: 0.6563 ± 0.0079
+      mean@25: 0.3004 ± 0.0136
+      mean@50: 0.4649 ± 0.0110
+    orientation_stability:
+      mean: 0.8865 ± 0.0079
+      mean@25: 0.7611 ± 0.0061
+      mean@50: 0.8153 ± 0.0096
+    torque_smoothness:
+      mean: 0.7817 ± 0.0048
+      mean@25: 0.6547 ± 0.0082
+      mean@50: 0.7076 ± 0.0057
+    zmp_margin:
+      mean: 0.8739 ± 0.0055
+      mean@25: 0.6966 ± 0.0114
+      mean@50: 0.7774 ± 0.0092
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6929 ± 0.0189
+      mean@25: 0.6302 ± 0.0011
+      mean@50: 0.6437 ± 0.0174
+    dof_limits:
+      mean: 0.8084 ± 0.0039
+      mean@25: 0.7964 ± 0.0050
+      mean@50: 0.8007 ± 0.0048
+    dof_power:
+      mean: 0.7848 ± 0.0136
+      mean@25: 0.7445 ± 0.0235
+      mean@50: 0.7638 ± 0.0198
+    friction_margin:
+      mean: 0.7529 ± 0.0091
+      mean@25: 0.6878 ± 0.0240
+      mean@50: 0.7165 ± 0.0173
+    lin_vel_err:
+      mean: 0.7547 ± 0.0079
+      mean@25: 0.6871 ± 0.0136
+      mean@50: 0.7183 ± 0.0110
+    orientation_stability:
+      mean: 0.7984 ± 0.0079
+      mean@25: 0.7746 ± 0.0061
+      mean@50: 0.7849 ± 0.0096
+    torque_smoothness:
+      mean: 0.7785 ± 0.0048
+      mean@25: 0.7544 ± 0.0082
+      mean@50: 0.7645 ± 0.0057
+    zmp_margin:
+      mean: 0.7960 ± 0.0055
+      mean@25: 0.7624 ± 0.0114
+      mean@50: 0.7777 ± 0.0092
+stairs_bd_9_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: true
+    Seed_1_BaseMass_0_Friction_0.9: true
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: stairs_bd
+  terrain_level: 9
+  summary:
+    quality_score:
+      mean: 0.4599 ± 0.0030
+      mean@25: 0.0192 ± 0.0083
+      mean@50: 0.1828 ± 0.0066
+    terrain_quality_score:
+      mean: 0.8073 ± 0.0006
+      mean@25: 0.7237 ± 0.0016
+      mean@50: 0.7547 ± 0.0012
+    ang_vel_err:
+      mean: 0.3364 ± 0.0033
+      mean@25: 0.0016 ± 0.0015
+      mean@50: 0.0783 ± 0.0019
+    dof_limits:
+      mean: 0.9369 ± 0.0019
+      mean@25: 0.8754 ± 0.0043
+      mean@50: 0.8965 ± 0.0029
+    dof_power:
+      mean: 0.8154 ± 0.0090
+      mean@25: 0.5969 ± 0.0269
+      mean@50: 0.7036 ± 0.0165
+    friction_margin:
+      mean: 0.6741 ± 0.0071
+      mean@25: 0.3399 ± 0.0124
+      mean@50: 0.4943 ± 0.0092
+    lin_vel_err:
+      mean: 0.6325 ± 0.0036
+      mean@25: 0.2778 ± 0.0160
+      mean@50: 0.4339 ± 0.0088
+    orientation_stability:
+      mean: 0.8864 ± 0.0018
+      mean@25: 0.7550 ± 0.0116
+      mean@50: 0.8112 ± 0.0061
+    torque_smoothness:
+      mean: 0.7815 ± 0.0043
+      mean@25: 0.6509 ± 0.0096
+      mean@50: 0.7046 ± 0.0068
+    zmp_margin:
+      mean: 0.8666 ± 0.0027
+      mean@25: 0.6785 ± 0.0064
+      mean@50: 0.7666 ± 0.0051
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7839 ± 0.0033
+      mean@25: 0.7203 ± 0.0015
+      mean@50: 0.7349 ± 0.0019
+    dof_limits:
+      mean: 0.8980 ± 0.0019
+      mean@25: 0.8863 ± 0.0043
+      mean@50: 0.8903 ± 0.0029
+    dof_power:
+      mean: 0.8749 ± 0.0090
+      mean@25: 0.8334 ± 0.0269
+      mean@50: 0.8537 ± 0.0165
+    friction_margin:
+      mean: 0.8481 ± 0.0071
+      mean@25: 0.7846 ± 0.0124
+      mean@50: 0.8139 ± 0.0092
+    lin_vel_err:
+      mean: 0.8402 ± 0.0036
+      mean@25: 0.7728 ± 0.0160
+      mean@50: 0.8024 ± 0.0088
+    orientation_stability:
+      mean: 0.8884 ± 0.0018
+      mean@25: 0.8634 ± 0.0116
+      mean@50: 0.8741 ± 0.0061
+    torque_smoothness:
+      mean: 0.8685 ± 0.0043
+      mean@25: 0.8437 ± 0.0096
+      mean@50: 0.8539 ± 0.0068
+    zmp_margin:
+      mean: 0.8847 ± 0.0027
+      mean@25: 0.8489 ± 0.0064
+      mean@50: 0.8657 ± 0.0051
+stairs_bd_8_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: true
+  terrain_name: stairs_bd
+  terrain_level: 8
+  summary:
+    quality_score:
+      mean: 0.4852 ± 0.0081
+      mean@25: 0.0338 ± 0.0132
+      mean@50: 0.2145 ± 0.0155
+    terrain_quality_score:
+      mean: 0.7222 ± 0.0015
+      mean@25: 0.6364 ± 0.0025
+      mean@50: 0.6708 ± 0.0029
+    ang_vel_err:
+      mean: 0.3499 ± 0.0109
+      mean@25: 0.0030 ± 0.0024
+      mean@50: 0.0898 ± 0.0132
+    dof_limits:
+      mean: 0.9408 ± 0.0042
+      mean@25: 0.8795 ± 0.0068
+      mean@50: 0.9019 ± 0.0054
+    dof_power:
+      mean: 0.8243 ± 0.0015
+      mean@25: 0.6228 ± 0.0053
+      mean@50: 0.7198 ± 0.0021
+    friction_margin:
+      mean: 0.6984 ± 0.0057
+      mean@25: 0.3779 ± 0.0143
+      mean@50: 0.5288 ± 0.0092
+    lin_vel_err:
+      mean: 0.6608 ± 0.0119
+      mean@25: 0.3111 ± 0.0247
+      mean@50: 0.4718 ± 0.0198
+    orientation_stability:
+      mean: 0.8961 ± 0.0050
+      mean@25: 0.7775 ± 0.0108
+      mean@50: 0.8288 ± 0.0091
+    torque_smoothness:
+      mean: 0.7841 ± 0.0014
+      mean@25: 0.6619 ± 0.0046
+      mean@50: 0.7109 ± 0.0023
+    zmp_margin:
+      mean: 0.8677 ± 0.0033
+      mean@25: 0.6936 ± 0.0065
+      mean@50: 0.7699 ± 0.0053
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6965 ± 0.0109
+      mean@25: 0.6306 ± 0.0024
+      mean@50: 0.6471 ± 0.0132
+    dof_limits:
+      mean: 0.8088 ± 0.0042
+      mean@25: 0.7971 ± 0.0068
+      mean@50: 0.8014 ± 0.0054
+    dof_power:
+      mean: 0.7866 ± 0.0015
+      mean@25: 0.7483 ± 0.0053
+      mean@50: 0.7668 ± 0.0021
+    friction_margin:
+      mean: 0.7627 ± 0.0057
+      mean@25: 0.7018 ± 0.0143
+      mean@50: 0.7305 ± 0.0092
+    lin_vel_err:
+      mean: 0.7555 ± 0.0119
+      mean@25: 0.6891 ± 0.0247
+      mean@50: 0.7196 ± 0.0198
+    orientation_stability:
+      mean: 0.8003 ± 0.0050
+      mean@25: 0.7777 ± 0.0108
+      mean@50: 0.7875 ± 0.0091
+    torque_smoothness:
+      mean: 0.7790 ± 0.0014
+      mean@25: 0.7558 ± 0.0046
+      mean@50: 0.7651 ± 0.0023
+    zmp_margin:
+      mean: 0.7949 ± 0.0033
+      mean@25: 0.7618 ± 0.0065
+      mean@50: 0.7763 ± 0.0053
+stairs_fd_6_baseMass0_friction0.2:
+  success:
+    Seed_0_BaseMass_0_Friction_0.2: true
+    Seed_1_BaseMass_0_Friction_0.2: false
+    Seed_2_BaseMass_0_Friction_0.2: true
+  terrain_name: stairs_fd
+  terrain_level: 6
+  summary:
+    quality_score:
+      mean: 0.3117 ± 0.0119
+      mean@25: 0.0054 ± 0.0005
+      mean@50: 0.0557 ± 0.0146
+    terrain_quality_score:
+      mean: 0.5092 ± 0.0022
+      mean@25: 0.4510 ± 0.0001
+      mean@50: 0.4606 ± 0.0028
+    ang_vel_err:
+      mean: 0.2524 ± 0.0076
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0169 ± 0.0061
+    dof_limits:
+      mean: 0.8961 ± 0.0021
+      mean@25: 0.8541 ± 0.0035
+      mean@50: 0.8690 ± 0.0027
+    dof_power:
+      mean: 0.7683 ± 0.0112
+      mean@25: 0.5030 ± 0.0285
+      mean@50: 0.6327 ± 0.0201
+    friction_margin:
+      mean: 0.2975 ± 0.0091
+      mean@25: 0.0212 ± 0.0019
+      mean@50: 0.0609 ± 0.0011
+    lin_vel_err:
+      mean: 0.6143 ± 0.0077
+      mean@25: 0.2229 ± 0.0103
+      mean@50: 0.3944 ± 0.0135
+    orientation_stability:
+      mean: 0.8981 ± 0.0044
+      mean@25: 0.7762 ± 0.0131
+      mean@50: 0.8324 ± 0.0079
+    torque_smoothness:
+      mean: 0.7422 ± 0.0044
+      mean@25: 0.5859 ± 0.0086
+      mean@50: 0.6536 ± 0.0059
+    zmp_margin:
+      mean: 0.8768 ± 0.0017
+      mean@25: 0.6693 ± 0.0109
+      mean@50: 0.7759 ± 0.0041
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.4979 ± 0.0076
+      mean@25: 0.4500 ± 0.0000
+      mean@50: 0.4532 ± 0.0061
+    dof_limits:
+      mean: 0.6203 ± 0.0021
+      mean@25: 0.6123 ± 0.0035
+      mean@50: 0.6151 ± 0.0027
+    dof_power:
+      mean: 0.5960 ± 0.0112
+      mean@25: 0.5456 ± 0.0285
+      mean@50: 0.5702 ± 0.0201
+    friction_margin:
+      mean: 0.5065 ± 0.0091
+      mean@25: 0.4540 ± 0.0019
+      mean@50: 0.4616 ± 0.0011
+    lin_vel_err:
+      mean: 0.5667 ± 0.0077
+      mean@25: 0.4924 ± 0.0103
+      mean@50: 0.5249 ± 0.0135
+    orientation_stability:
+      mean: 0.6206 ± 0.0044
+      mean@25: 0.5975 ± 0.0131
+      mean@50: 0.6082 ± 0.0079
+    torque_smoothness:
+      mean: 0.5910 ± 0.0044
+      mean@25: 0.5613 ± 0.0086
+      mean@50: 0.5742 ± 0.0059
+    zmp_margin:
+      mean: 0.6166 ± 0.0017
+      mean@25: 0.5772 ± 0.0109
+      mean@50: 0.5974 ± 0.0041
+stairs_fd_10_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: false
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: false
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.3260 ± 0.0134
+      mean@25: 0.0074 ± 0.0006
+      mean@50: 0.0728 ± 0.0036
+    terrain_quality_score:
+      mean: 0.8719 ± 0.0026
+      mean@25: 0.8114 ± 0.0001
+      mean@50: 0.8238 ± 0.0007
+    ang_vel_err:
+      mean: 0.2528 ± 0.0142
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0237 ± 0.0048
+    dof_limits:
+      mean: 0.8875 ± 0.0017
+      mean@25: 0.8432 ± 0.0047
+      mean@50: 0.8594 ± 0.0036
+    dof_power:
+      mean: 0.7726 ± 0.0031
+      mean@25: 0.5081 ± 0.0017
+      mean@50: 0.6394 ± 0.0003
+    friction_margin:
+      mean: 0.4087 ± 0.0150
+      mean@25: 0.0472 ± 0.0055
+      mean@50: 0.1404 ± 0.0075
+    lin_vel_err:
+      mean: 0.6291 ± 0.0246
+      mean@25: 0.2716 ± 0.0413
+      mean@50: 0.4307 ± 0.0339
+    orientation_stability:
+      mean: 0.8896 ± 0.0185
+      mean@25: 0.7574 ± 0.0456
+      mean@50: 0.8187 ± 0.0321
+    torque_smoothness:
+      mean: 0.7505 ± 0.0080
+      mean@25: 0.5929 ± 0.0299
+      mean@50: 0.6624 ± 0.0153
+    zmp_margin:
+      mean: 0.8848 ± 0.0031
+      mean@25: 0.6913 ± 0.0145
+      mean@50: 0.7902 ± 0.0066
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8580 ± 0.0142
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8145 ± 0.0048
+    dof_limits:
+      mean: 0.9786 ± 0.0017
+      mean@25: 0.9702 ± 0.0047
+      mean@50: 0.9733 ± 0.0036
+    dof_power:
+      mean: 0.9568 ± 0.0031
+      mean@25: 0.9065 ± 0.0017
+      mean@50: 0.9315 ± 0.0003
+    friction_margin:
+      mean: 0.8876 ± 0.0150
+      mean@25: 0.8190 ± 0.0055
+      mean@50: 0.8367 ± 0.0075
+    lin_vel_err:
+      mean: 0.9295 ± 0.0246
+      mean@25: 0.8616 ± 0.0413
+      mean@50: 0.8918 ± 0.0339
+    orientation_stability:
+      mean: 0.9790 ± 0.0185
+      mean@25: 0.9539 ± 0.0456
+      mean@50: 0.9656 ± 0.0321
+    torque_smoothness:
+      mean: 0.9526 ± 0.0080
+      mean@25: 0.9227 ± 0.0299
+      mean@50: 0.9359 ± 0.0153
+    zmp_margin:
+      mean: 0.9781 ± 0.0031
+      mean@25: 0.9414 ± 0.0145
+      mean@50: 0.9601 ± 0.0066
+stairs_fd_10_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: true
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.3800 ± 0.0071
+      mean@25: 0.0083 ± 0.0007
+      mean@50: 0.1012 ± 0.0069
+    terrain_quality_score:
+      mean: 0.8822 ± 0.0013
+      mean@25: 0.8116 ± 0.0001
+      mean@50: 0.8292 ± 0.0013
+    ang_vel_err:
+      mean: 0.2790 ± 0.0069
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0350 ± 0.0027
+    dof_limits:
+      mean: 0.8913 ± 0.0017
+      mean@25: 0.8458 ± 0.0019
+      mean@50: 0.8620 ± 0.0020
+    dof_power:
+      mean: 0.7828 ± 0.0037
+      mean@25: 0.5208 ± 0.0101
+      mean@50: 0.6492 ± 0.0047
+    friction_margin:
+      mean: 0.4701 ± 0.0084
+      mean@25: 0.0938 ± 0.0151
+      mean@50: 0.2218 ± 0.0145
+    lin_vel_err:
+      mean: 0.6495 ± 0.0086
+      mean@25: 0.2867 ± 0.0235
+      mean@50: 0.4492 ± 0.0175
+    orientation_stability:
+      mean: 0.8841 ± 0.0093
+      mean@25: 0.7576 ± 0.0128
+      mean@50: 0.8098 ± 0.0134
+    torque_smoothness:
+      mean: 0.7608 ± 0.0015
+      mean@25: 0.6139 ± 0.0068
+      mean@50: 0.6756 ± 0.0024
+    zmp_margin:
+      mean: 0.8858 ± 0.0031
+      mean@25: 0.7109 ± 0.0055
+      mean@50: 0.7970 ± 0.0047
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8630 ± 0.0069
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8166 ± 0.0027
+    dof_limits:
+      mean: 0.9793 ± 0.0017
+      mean@25: 0.9707 ± 0.0019
+      mean@50: 0.9738 ± 0.0020
+    dof_power:
+      mean: 0.9587 ± 0.0037
+      mean@25: 0.9090 ± 0.0101
+      mean@50: 0.9333 ± 0.0047
+    friction_margin:
+      mean: 0.8993 ± 0.0084
+      mean@25: 0.8278 ± 0.0151
+      mean@50: 0.8521 ± 0.0145
+    lin_vel_err:
+      mean: 0.9334 ± 0.0086
+      mean@25: 0.8645 ± 0.0235
+      mean@50: 0.8954 ± 0.0175
+    orientation_stability:
+      mean: 0.9780 ± 0.0093
+      mean@25: 0.9539 ± 0.0128
+      mean@50: 0.9639 ± 0.0134
+    torque_smoothness:
+      mean: 0.9546 ± 0.0015
+      mean@25: 0.9266 ± 0.0068
+      mean@50: 0.9384 ± 0.0024
+    zmp_margin:
+      mean: 0.9783 ± 0.0031
+      mean@25: 0.9451 ± 0.0055
+      mean@50: 0.9614 ± 0.0047
+stairs_fd_10_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.3842 ± 0.0153
+      mean@25: 0.0082 ± 0.0003
+      mean@50: 0.0986 ± 0.0158
+    terrain_quality_score:
+      mean: 0.8830 ± 0.0029
+      mean@25: 0.8115 ± 0.0000
+      mean@50: 0.8287 ± 0.0030
+    ang_vel_err:
+      mean: 0.2787 ± 0.0158
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0317 ± 0.0086
+    dof_limits:
+      mean: 0.8884 ± 0.0025
+      mean@25: 0.8430 ± 0.0031
+      mean@50: 0.8583 ± 0.0036
+    dof_power:
+      mean: 0.7822 ± 0.0100
+      mean@25: 0.5165 ± 0.0156
+      mean@50: 0.6480 ± 0.0143
+    friction_margin:
+      mean: 0.5259 ± 0.0022
+      mean@25: 0.1454 ± 0.0067
+      mean@50: 0.2881 ± 0.0027
+    lin_vel_err:
+      mean: 0.6440 ± 0.0057
+      mean@25: 0.2636 ± 0.0132
+      mean@50: 0.4379 ± 0.0101
+    orientation_stability:
+      mean: 0.8820 ± 0.0005
+      mean@25: 0.7499 ± 0.0021
+      mean@50: 0.8082 ± 0.0020
+    torque_smoothness:
+      mean: 0.7598 ± 0.0063
+      mean@25: 0.6053 ± 0.0081
+      mean@50: 0.6719 ± 0.0079
+    zmp_margin:
+      mean: 0.8887 ± 0.0042
+      mean@25: 0.7232 ± 0.0079
+      mean@50: 0.8031 ± 0.0068
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8630 ± 0.0158
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8160 ± 0.0086
+    dof_limits:
+      mean: 0.9788 ± 0.0025
+      mean@25: 0.9702 ± 0.0031
+      mean@50: 0.9731 ± 0.0036
+    dof_power:
+      mean: 0.9586 ± 0.0100
+      mean@25: 0.9081 ± 0.0156
+      mean@50: 0.9331 ± 0.0143
+    friction_margin:
+      mean: 0.9099 ± 0.0022
+      mean@25: 0.8376 ± 0.0067
+      mean@50: 0.8647 ± 0.0027
+    lin_vel_err:
+      mean: 0.9324 ± 0.0057
+      mean@25: 0.8601 ± 0.0132
+      mean@50: 0.8932 ± 0.0101
+    orientation_stability:
+      mean: 0.9776 ± 0.0005
+      mean@25: 0.9525 ± 0.0021
+      mean@50: 0.9636 ± 0.0020
+    torque_smoothness:
+      mean: 0.9544 ± 0.0063
+      mean@25: 0.9250 ± 0.0081
+      mean@50: 0.9377 ± 0.0079
+    zmp_margin:
+      mean: 0.9789 ± 0.0042
+      mean@25: 0.9474 ± 0.0079
+      mean@50: 0.9626 ± 0.0068
+stairs_fd_10_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4094 ± 0.0107
+      mean@25: 0.0091 ± 0.0002
+      mean@50: 0.1183 ± 0.0178
+    terrain_quality_score:
+      mean: 0.8878 ± 0.0020
+      mean@25: 0.8118 ± 0.0000
+      mean@50: 0.8325 ± 0.0034
+    ang_vel_err:
+      mean: 0.2973 ± 0.0089
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0397 ± 0.0093
+    dof_limits:
+      mean: 0.8886 ± 0.0041
+      mean@25: 0.8431 ± 0.0032
+      mean@50: 0.8585 ± 0.0042
+    dof_power:
+      mean: 0.7950 ± 0.0060
+      mean@25: 0.5475 ± 0.0131
+      mean@50: 0.6683 ± 0.0100
+    friction_margin:
+      mean: 0.5621 ± 0.0016
+      mean@25: 0.2028 ± 0.0014
+      mean@50: 0.3471 ± 0.0032
+    lin_vel_err:
+      mean: 0.6601 ± 0.0025
+      mean@25: 0.3007 ± 0.0032
+      mean@50: 0.4659 ± 0.0045
+    orientation_stability:
+      mean: 0.8839 ± 0.0043
+      mean@25: 0.7635 ± 0.0061
+      mean@50: 0.8140 ± 0.0058
+    torque_smoothness:
+      mean: 0.7682 ± 0.0041
+      mean@25: 0.6241 ± 0.0100
+      mean@50: 0.6846 ± 0.0058
+    zmp_margin:
+      mean: 0.8896 ± 0.0021
+      mean@25: 0.7269 ± 0.0089
+      mean@50: 0.8068 ± 0.0048
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8665 ± 0.0089
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8175 ± 0.0093
+    dof_limits:
+      mean: 0.9788 ± 0.0041
+      mean@25: 0.9702 ± 0.0032
+      mean@50: 0.9731 ± 0.0042
+    dof_power:
+      mean: 0.9611 ± 0.0060
+      mean@25: 0.9140 ± 0.0131
+      mean@50: 0.9370 ± 0.0100
+    friction_margin:
+      mean: 0.9168 ± 0.0016
+      mean@25: 0.8485 ± 0.0014
+      mean@50: 0.8759 ± 0.0032
+    lin_vel_err:
+      mean: 0.9354 ± 0.0025
+      mean@25: 0.8671 ± 0.0032
+      mean@50: 0.8985 ± 0.0045
+    orientation_stability:
+      mean: 0.9779 ± 0.0043
+      mean@25: 0.9551 ± 0.0061
+      mean@50: 0.9647 ± 0.0058
+    torque_smoothness:
+      mean: 0.9560 ± 0.0041
+      mean@25: 0.9286 ± 0.0100
+      mean@50: 0.9401 ± 0.0058
+    zmp_margin:
+      mean: 0.9790 ± 0.0021
+      mean@25: 0.9481 ± 0.0089
+      mean@50: 0.9633 ± 0.0048
+stairs_fd_10_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4164 ± 0.0057
+      mean@25: 0.0090 ± 0.0000
+      mean@50: 0.1260 ± 0.0099
+    terrain_quality_score:
+      mean: 0.8891 ± 0.0011
+      mean@25: 0.8117 ± 0.0000
+      mean@50: 0.8340 ± 0.0019
+    ang_vel_err:
+      mean: 0.2957 ± 0.0046
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0450 ± 0.0048
+    dof_limits:
+      mean: 0.8919 ± 0.0014
+      mean@25: 0.8477 ± 0.0010
+      mean@50: 0.8632 ± 0.0011
+    dof_power:
+      mean: 0.7897 ± 0.0062
+      mean@25: 0.5476 ± 0.0169
+      mean@50: 0.6638 ± 0.0107
+    friction_margin:
+      mean: 0.5960 ± 0.0115
+      mean@25: 0.2300 ± 0.0207
+      mean@50: 0.3866 ± 0.0169
+    lin_vel_err:
+      mean: 0.6619 ± 0.0046
+      mean@25: 0.3093 ± 0.0227
+      mean@50: 0.4713 ± 0.0152
+    orientation_stability:
+      mean: 0.8878 ± 0.0047
+      mean@25: 0.7715 ± 0.0034
+      mean@50: 0.8205 ± 0.0037
+    torque_smoothness:
+      mean: 0.7611 ± 0.0057
+      mean@25: 0.6158 ± 0.0093
+      mean@50: 0.6775 ± 0.0085
+    zmp_margin:
+      mean: 0.8872 ± 0.0004
+      mean@25: 0.7163 ± 0.0039
+      mean@50: 0.8013 ± 0.0010
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8662 ± 0.0046
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8185 ± 0.0048
+    dof_limits:
+      mean: 0.9795 ± 0.0014
+      mean@25: 0.9711 ± 0.0010
+      mean@50: 0.9740 ± 0.0011
+    dof_power:
+      mean: 0.9600 ± 0.0062
+      mean@25: 0.9141 ± 0.0169
+      mean@50: 0.9361 ± 0.0107
+    friction_margin:
+      mean: 0.9232 ± 0.0115
+      mean@25: 0.8537 ± 0.0207
+      mean@50: 0.8835 ± 0.0169
+    lin_vel_err:
+      mean: 0.9358 ± 0.0046
+      mean@25: 0.8688 ± 0.0227
+      mean@50: 0.8995 ± 0.0152
+    orientation_stability:
+      mean: 0.9787 ± 0.0047
+      mean@25: 0.9566 ± 0.0034
+      mean@50: 0.9659 ± 0.0037
+    torque_smoothness:
+      mean: 0.9546 ± 0.0057
+      mean@25: 0.9270 ± 0.0093
+      mean@50: 0.9387 ± 0.0085
+    zmp_margin:
+      mean: 0.9786 ± 0.0004
+      mean@25: 0.9461 ± 0.0039
+      mean@50: 0.9623 ± 0.0010
+stairs_fd_10_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: true
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4194 ± 0.0087
+      mean@25: 0.0092 ± 0.0003
+      mean@50: 0.1277 ± 0.0108
+    terrain_quality_score:
+      mean: 0.8897 ± 0.0017
+      mean@25: 0.8118 ± 0.0000
+      mean@50: 0.8343 ± 0.0021
+    ang_vel_err:
+      mean: 0.2965 ± 0.0063
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0473 ± 0.0054
+    dof_limits:
+      mean: 0.8913 ± 0.0021
+      mean@25: 0.8447 ± 0.0025
+      mean@50: 0.8604 ± 0.0024
+    dof_power:
+      mean: 0.7914 ± 0.0115
+      mean@25: 0.5454 ± 0.0215
+      mean@50: 0.6653 ± 0.0170
+    friction_margin:
+      mean: 0.6197 ± 0.0043
+      mean@25: 0.2588 ± 0.0148
+      mean@50: 0.4210 ± 0.0107
+    lin_vel_err:
+      mean: 0.6604 ± 0.0012
+      mean@25: 0.3023 ± 0.0050
+      mean@50: 0.4710 ± 0.0035
+    orientation_stability:
+      mean: 0.8889 ± 0.0036
+      mean@25: 0.7669 ± 0.0088
+      mean@50: 0.8200 ± 0.0040
+    torque_smoothness:
+      mean: 0.7682 ± 0.0089
+      mean@25: 0.6267 ± 0.0131
+      mean@50: 0.6863 ± 0.0106
+    zmp_margin:
+      mean: 0.8844 ± 0.0024
+      mean@25: 0.7136 ± 0.0059
+      mean@50: 0.7978 ± 0.0027
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8663 ± 0.0063
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8190 ± 0.0054
+    dof_limits:
+      mean: 0.9794 ± 0.0021
+      mean@25: 0.9705 ± 0.0025
+      mean@50: 0.9735 ± 0.0024
+    dof_power:
+      mean: 0.9604 ± 0.0115
+      mean@25: 0.9136 ± 0.0215
+      mean@50: 0.9364 ± 0.0170
+    friction_margin:
+      mean: 0.9277 ± 0.0043
+      mean@25: 0.8592 ± 0.0148
+      mean@50: 0.8900 ± 0.0107
+    lin_vel_err:
+      mean: 0.9355 ± 0.0012
+      mean@25: 0.8674 ± 0.0050
+      mean@50: 0.8995 ± 0.0035
+    orientation_stability:
+      mean: 0.9789 ± 0.0036
+      mean@25: 0.9557 ± 0.0088
+      mean@50: 0.9658 ± 0.0040
+    torque_smoothness:
+      mean: 0.9560 ± 0.0089
+      mean@25: 0.9291 ± 0.0131
+      mean@50: 0.9404 ± 0.0106
+    zmp_margin:
+      mean: 0.9780 ± 0.0024
+      mean@25: 0.9456 ± 0.0059
+      mean@50: 0.9616 ± 0.0027
+stairs_fd_10_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: false
+    Seed_1_BaseMass_0_Friction_0.9: true
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4113 ± 0.0057
+      mean@25: 0.0095 ± 0.0003
+      mean@50: 0.1204 ± 0.0213
+    terrain_quality_score:
+      mean: 0.8881 ± 0.0011
+      mean@25: 0.8118 ± 0.0001
+      mean@50: 0.8329 ± 0.0041
+    ang_vel_err:
+      mean: 0.2879 ± 0.0103
+      mean@25: 0.0000 ± 0.0000
+      mean@50: 0.0405 ± 0.0130
+    dof_limits:
+      mean: 0.8899 ± 0.0012
+      mean@25: 0.8445 ± 0.0017
+      mean@50: 0.8604 ± 0.0019
+    dof_power:
+      mean: 0.7884 ± 0.0085
+      mean@25: 0.5349 ± 0.0212
+      mean@50: 0.6602 ± 0.0144
+    friction_margin:
+      mean: 0.6567 ± 0.0056
+      mean@25: 0.3194 ± 0.0157
+      mean@50: 0.4735 ± 0.0125
+    lin_vel_err:
+      mean: 0.6560 ± 0.0091
+      mean@25: 0.3006 ± 0.0105
+      mean@50: 0.4647 ± 0.0110
+    orientation_stability:
+      mean: 0.8892 ± 0.0021
+      mean@25: 0.7694 ± 0.0033
+      mean@50: 0.8211 ± 0.0030
+    torque_smoothness:
+      mean: 0.7624 ± 0.0068
+      mean@25: 0.6170 ± 0.0089
+      mean@50: 0.6785 ± 0.0082
+    zmp_margin:
+      mean: 0.8855 ± 0.0056
+      mean@25: 0.7176 ± 0.0191
+      mean@50: 0.7996 ± 0.0110
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8647 ± 0.0103
+      mean@25: 0.8100 ± 0.0000
+      mean@50: 0.8177 ± 0.0130
+    dof_limits:
+      mean: 0.9791 ± 0.0012
+      mean@25: 0.9704 ± 0.0017
+      mean@50: 0.9735 ± 0.0019
+    dof_power:
+      mean: 0.9598 ± 0.0085
+      mean@25: 0.9116 ± 0.0212
+      mean@50: 0.9354 ± 0.0144
+    friction_margin:
+      mean: 0.9348 ± 0.0056
+      mean@25: 0.8707 ± 0.0157
+      mean@50: 0.9000 ± 0.0125
+    lin_vel_err:
+      mean: 0.9346 ± 0.0091
+      mean@25: 0.8671 ± 0.0105
+      mean@50: 0.8983 ± 0.0110
+    orientation_stability:
+      mean: 0.9789 ± 0.0021
+      mean@25: 0.9562 ± 0.0033
+      mean@50: 0.9660 ± 0.0030
+    torque_smoothness:
+      mean: 0.9548 ± 0.0068
+      mean@25: 0.9272 ± 0.0089
+      mean@50: 0.9389 ± 0.0082
+    zmp_margin:
+      mean: 0.9783 ± 0.0056
+      mean@25: 0.9464 ± 0.0191
+      mean@50: 0.9619 ± 0.0110
+stairs_fd_10_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: true
+  terrain_name: stairs_fd
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4209 ± 0.0154
+      mean@25: 0.0107 ± 0.0013
+      mean@50: 0.1257 ± 0.0238
+    terrain_quality_score:
+      mean: 0.8900 ± 0.0029
+      mean@25: 0.8120 ± 0.0003
+      mean@50: 0.8339 ± 0.0045
+    ang_vel_err:
+      mean: 0.2975 ± 0.0105
+      mean@25: 0.0001 ± 0.0001
+      mean@50: 0.0428 ± 0.0130
+    dof_limits:
+      mean: 0.8905 ± 0.0033
+      mean@25: 0.8454 ± 0.0043
+      mean@50: 0.8612 ± 0.0042
+    dof_power:
+      mean: 0.7920 ± 0.0053
+      mean@25: 0.5479 ± 0.0111
+      mean@50: 0.6668 ± 0.0083
+    friction_margin:
+      mean: 0.6724 ± 0.0036
+      mean@25: 0.3385 ± 0.0127
+      mean@50: 0.4948 ± 0.0063
+    lin_vel_err:
+      mean: 0.6646 ± 0.0036
+      mean@25: 0.3202 ± 0.0037
+      mean@50: 0.4813 ± 0.0012
+    orientation_stability:
+      mean: 0.8881 ± 0.0087
+      mean@25: 0.7731 ± 0.0111
+      mean@50: 0.8221 ± 0.0124
+    torque_smoothness:
+      mean: 0.7635 ± 0.0029
+      mean@25: 0.6189 ± 0.0076
+      mean@50: 0.6806 ± 0.0050
+    zmp_margin:
+      mean: 0.8827 ± 0.0007
+      mean@25: 0.7164 ± 0.0006
+      mean@50: 0.7959 ± 0.0010
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8665 ± 0.0105
+      mean@25: 0.8100 ± 0.0001
+      mean@50: 0.8181 ± 0.0130
+    dof_limits:
+      mean: 0.9792 ± 0.0033
+      mean@25: 0.9706 ± 0.0043
+      mean@50: 0.9736 ± 0.0042
+    dof_power:
+      mean: 0.9605 ± 0.0053
+      mean@25: 0.9141 ± 0.0111
+      mean@50: 0.9367 ± 0.0083
+    friction_margin:
+      mean: 0.9377 ± 0.0036
+      mean@25: 0.8743 ± 0.0127
+      mean@50: 0.9040 ± 0.0063
+    lin_vel_err:
+      mean: 0.9363 ± 0.0036
+      mean@25: 0.8708 ± 0.0037
+      mean@50: 0.9014 ± 0.0012
+    orientation_stability:
+      mean: 0.9787 ± 0.0087
+      mean@25: 0.9569 ± 0.0111
+      mean@50: 0.9662 ± 0.0124
+    torque_smoothness:
+      mean: 0.9551 ± 0.0029
+      mean@25: 0.9276 ± 0.0076
+      mean@50: 0.9393 ± 0.0050
+    zmp_margin:
+      mean: 0.9777 ± 0.0007
+      mean@25: 0.9461 ± 0.0006
+      mean@50: 0.9612 ± 0.0010
+wave_4_baseMass0_friction0.2:
+  success:
+    Seed_0_BaseMass_0_Friction_0.2: true
+    Seed_1_BaseMass_0_Friction_0.2: true
+    Seed_2_BaseMass_0_Friction_0.2: true
+  terrain_name: wave
+  terrain_level: 4
+  summary:
+    quality_score:
+      mean: 0.4272 ± 0.0054
+      mean@25: 0.0411 ± 0.0092
+      mean@50: 0.1909 ± 0.0089
+    terrain_quality_score:
+      mean: 0.3512 ± 0.0010
+      mean@25: 0.2778 ± 0.0018
+      mean@50: 0.3063 ± 0.0017
+    ang_vel_err:
+      mean: 0.3680 ± 0.0069
+      mean@25: 0.0157 ± 0.0017
+      mean@50: 0.1173 ± 0.0035
+    dof_limits:
+      mean: 0.9483 ± 0.0024
+      mean@25: 0.9049 ± 0.0030
+      mean@50: 0.9236 ± 0.0022
+    dof_power:
+      mean: 0.7687 ± 0.0036
+      mean@25: 0.5311 ± 0.0039
+      mean@50: 0.6443 ± 0.0037
+    friction_margin:
+      mean: 0.3234 ± 0.0034
+      mean@25: 0.0146 ± 0.0008
+      mean@50: 0.0488 ± 0.0004
+    lin_vel_err:
+      mean: 0.6506 ± 0.0101
+      mean@25: 0.3433 ± 0.0141
+      mean@50: 0.4826 ± 0.0142
+    orientation_stability:
+      mean: 0.9458 ± 0.0016
+      mean@25: 0.8815 ± 0.0032
+      mean@50: 0.9114 ± 0.0023
+    torque_smoothness:
+      mean: 0.7254 ± 0.0027
+      mean@25: 0.5720 ± 0.0050
+      mean@50: 0.6345 ± 0.0046
+    zmp_margin:
+      mean: 0.8393 ± 0.0051
+      mean@25: 0.5662 ± 0.0137
+      mean@50: 0.7085 ± 0.0089
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.3399 ± 0.0069
+      mean@25: 0.2730 ± 0.0017
+      mean@50: 0.2923 ± 0.0035
+    dof_limits:
+      mean: 0.4502 ± 0.0024
+      mean@25: 0.4419 ± 0.0030
+      mean@50: 0.4455 ± 0.0022
+    dof_power:
+      mean: 0.4160 ± 0.0036
+      mean@25: 0.3709 ± 0.0039
+      mean@50: 0.3924 ± 0.0037
+    friction_margin:
+      mean: 0.3315 ± 0.0034
+      mean@25: 0.2728 ± 0.0008
+      mean@50: 0.2793 ± 0.0004
+    lin_vel_err:
+      mean: 0.3936 ± 0.0101
+      mean@25: 0.3352 ± 0.0141
+      mean@50: 0.3617 ± 0.0142
+    orientation_stability:
+      mean: 0.4497 ± 0.0016
+      mean@25: 0.4375 ± 0.0032
+      mean@50: 0.4432 ± 0.0023
+    torque_smoothness:
+      mean: 0.4078 ± 0.0027
+      mean@25: 0.3787 ± 0.0050
+      mean@50: 0.3906 ± 0.0046
+    zmp_margin:
+      mean: 0.4295 ± 0.0051
+      mean@25: 0.3776 ± 0.0137
+      mean@50: 0.4046 ± 0.0089
+wave_5_baseMass0_friction0.3:
+  success:
+    Seed_0_BaseMass_0_Friction_0.3: true
+    Seed_1_BaseMass_0_Friction_0.3: true
+    Seed_2_BaseMass_0_Friction_0.3: true
+  terrain_name: wave
+  terrain_level: 5
+  summary:
+    quality_score:
+      mean: 0.4598 ± 0.0035
+      mean@25: 0.0770 ± 0.0172
+      mean@50: 0.2339 ± 0.0039
+    terrain_quality_score:
+      mean: 0.4474 ± 0.0007
+      mean@25: 0.3746 ± 0.0033
+      mean@50: 0.4045 ± 0.0007
+    ang_vel_err:
+      mean: 0.3955 ± 0.0058
+      mean@25: 0.0358 ± 0.0120
+      mean@50: 0.1550 ± 0.0082
+    dof_limits:
+      mean: 0.9478 ± 0.0010
+      mean@25: 0.9041 ± 0.0010
+      mean@50: 0.9229 ± 0.0009
+    dof_power:
+      mean: 0.7803 ± 0.0042
+      mean@25: 0.5601 ± 0.0123
+      mean@50: 0.6642 ± 0.0080
+    friction_margin:
+      mean: 0.3212 ± 0.0055
+      mean@25: 0.0128 ± 0.0007
+      mean@50: 0.0572 ± 0.0032
+    lin_vel_err:
+      mean: 0.6868 ± 0.0038
+      mean@25: 0.3875 ± 0.0011
+      mean@50: 0.5270 ± 0.0052
+    orientation_stability:
+      mean: 0.9455 ± 0.0021
+      mean@25: 0.8812 ± 0.0037
+      mean@50: 0.9110 ± 0.0032
+    torque_smoothness:
+      mean: 0.7350 ± 0.0013
+      mean@25: 0.5846 ± 0.0043
+      mean@50: 0.6473 ± 0.0032
+    zmp_margin:
+      mean: 0.8463 ± 0.0025
+      mean@25: 0.5833 ± 0.0134
+      mean@50: 0.7195 ± 0.0053
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.4352 ± 0.0058
+      mean@25: 0.3668 ± 0.0120
+      mean@50: 0.3894 ± 0.0082
+    dof_limits:
+      mean: 0.5401 ± 0.0010
+      mean@25: 0.5318 ± 0.0010
+      mean@50: 0.5354 ± 0.0009
+    dof_power:
+      mean: 0.5083 ± 0.0042
+      mean@25: 0.4664 ± 0.0123
+      mean@50: 0.4862 ± 0.0080
+    friction_margin:
+      mean: 0.4210 ± 0.0055
+      mean@25: 0.3624 ± 0.0007
+      mean@50: 0.3709 ± 0.0032
+    lin_vel_err:
+      mean: 0.4905 ± 0.0038
+      mean@25: 0.4336 ± 0.0011
+      mean@50: 0.4601 ± 0.0052
+    orientation_stability:
+      mean: 0.5396 ± 0.0021
+      mean@25: 0.5274 ± 0.0037
+      mean@50: 0.5331 ± 0.0032
+    torque_smoothness:
+      mean: 0.4996 ± 0.0013
+      mean@25: 0.4711 ± 0.0043
+      mean@50: 0.4830 ± 0.0032
+    zmp_margin:
+      mean: 0.5208 ± 0.0025
+      mean@25: 0.4708 ± 0.0134
+      mean@50: 0.4967 ± 0.0053
+wave_6_baseMass0_friction0.4:
+  success:
+    Seed_0_BaseMass_0_Friction_0.4: true
+    Seed_1_BaseMass_0_Friction_0.4: true
+    Seed_2_BaseMass_0_Friction_0.4: true
+  terrain_name: wave
+  terrain_level: 6
+  summary:
+    quality_score:
+      mean: 0.4758 ± 0.0083
+      mean@25: 0.0888 ± 0.0057
+      mean@50: 0.2554 ± 0.0100
+    terrain_quality_score:
+      mean: 0.5404 ± 0.0016
+      mean@25: 0.4669 ± 0.0011
+      mean@50: 0.4985 ± 0.0019
+    ang_vel_err:
+      mean: 0.3927 ± 0.0064
+      mean@25: 0.0329 ± 0.0044
+      mean@50: 0.1538 ± 0.0069
+    dof_limits:
+      mean: 0.9448 ± 0.0013
+      mean@25: 0.9022 ± 0.0013
+      mean@50: 0.9195 ± 0.0013
+    dof_power:
+      mean: 0.7826 ± 0.0045
+      mean@25: 0.5659 ± 0.0055
+      mean@50: 0.6674 ± 0.0056
+    friction_margin:
+      mean: 0.3469 ± 0.0063
+      mean@25: 0.0184 ± 0.0016
+      mean@50: 0.0765 ± 0.0051
+    lin_vel_err:
+      mean: 0.7024 ± 0.0125
+      mean@25: 0.4188 ± 0.0204
+      mean@50: 0.5541 ± 0.0182
+    orientation_stability:
+      mean: 0.9424 ± 0.0009
+      mean@25: 0.8747 ± 0.0004
+      mean@50: 0.9058 ± 0.0012
+    torque_smoothness:
+      mean: 0.7378 ± 0.0024
+      mean@25: 0.5868 ± 0.0045
+      mean@50: 0.6487 ± 0.0022
+    zmp_margin:
+      mean: 0.8529 ± 0.0045
+      mean@25: 0.5957 ± 0.0087
+      mean@50: 0.7298 ± 0.0075
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.5246 ± 0.0064
+      mean@25: 0.4563 ± 0.0044
+      mean@50: 0.4792 ± 0.0069
+    dof_limits:
+      mean: 0.6295 ± 0.0013
+      mean@25: 0.6214 ± 0.0013
+      mean@50: 0.6247 ± 0.0013
+    dof_power:
+      mean: 0.5987 ± 0.0045
+      mean@25: 0.5575 ± 0.0055
+      mean@50: 0.5768 ± 0.0056
+    friction_margin:
+      mean: 0.5159 ± 0.0063
+      mean@25: 0.4535 ± 0.0016
+      mean@50: 0.4645 ± 0.0051
+    lin_vel_err:
+      mean: 0.5835 ± 0.0125
+      mean@25: 0.5296 ± 0.0204
+      mean@50: 0.5553 ± 0.0182
+    orientation_stability:
+      mean: 0.6291 ± 0.0009
+      mean@25: 0.6162 ± 0.0004
+      mean@50: 0.6221 ± 0.0012
+    torque_smoothness:
+      mean: 0.5902 ± 0.0024
+      mean@25: 0.5615 ± 0.0045
+      mean@50: 0.5733 ± 0.0022
+    zmp_margin:
+      mean: 0.6120 ± 0.0045
+      mean@25: 0.5632 ± 0.0087
+      mean@50: 0.5887 ± 0.0075
+wave_7_baseMass0_friction0.5:
+  success:
+    Seed_0_BaseMass_0_Friction_0.5: true
+    Seed_1_BaseMass_0_Friction_0.5: true
+    Seed_2_BaseMass_0_Friction_0.5: true
+  terrain_name: wave
+  terrain_level: 7
+  summary:
+    quality_score:
+      mean: 0.4948 ± 0.0045
+      mean@25: 0.1088 ± 0.0032
+      mean@50: 0.2764 ± 0.0101
+    terrain_quality_score:
+      mean: 0.6340 ± 0.0009
+      mean@25: 0.5607 ± 0.0006
+      mean@50: 0.5925 ± 0.0019
+    ang_vel_err:
+      mean: 0.4170 ± 0.0035
+      mean@25: 0.0526 ± 0.0029
+      mean@50: 0.1807 ± 0.0037
+    dof_limits:
+      mean: 0.9470 ± 0.0002
+      mean@25: 0.9010 ± 0.0002
+      mean@50: 0.9198 ± 0.0005
+    dof_power:
+      mean: 0.7882 ± 0.0017
+      mean@25: 0.5717 ± 0.0084
+      mean@50: 0.6730 ± 0.0032
+    friction_margin:
+      mean: 0.3537 ± 0.0062
+      mean@25: 0.0249 ± 0.0018
+      mean@50: 0.0893 ± 0.0047
+    lin_vel_err:
+      mean: 0.7215 ± 0.0065
+      mean@25: 0.4512 ± 0.0088
+      mean@50: 0.5808 ± 0.0077
+    orientation_stability:
+      mean: 0.9386 ± 0.0004
+      mean@25: 0.8684 ± 0.0017
+      mean@50: 0.9002 ± 0.0007
+    torque_smoothness:
+      mean: 0.7478 ± 0.0024
+      mean@25: 0.5976 ± 0.0054
+      mean@50: 0.6603 ± 0.0043
+    zmp_margin:
+      mean: 0.8563 ± 0.0052
+      mean@25: 0.6044 ± 0.0144
+      mean@50: 0.7381 ± 0.0092
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.6192 ± 0.0035
+      mean@25: 0.5500 ± 0.0029
+      mean@50: 0.5743 ± 0.0037
+    dof_limits:
+      mean: 0.7199 ± 0.0002
+      mean@25: 0.7112 ± 0.0002
+      mean@50: 0.7148 ± 0.0005
+    dof_power:
+      mean: 0.6898 ± 0.0017
+      mean@25: 0.6486 ± 0.0084
+      mean@50: 0.6679 ± 0.0032
+    friction_margin:
+      mean: 0.6072 ± 0.0062
+      mean@25: 0.5447 ± 0.0018
+      mean@50: 0.5570 ± 0.0047
+    lin_vel_err:
+      mean: 0.6771 ± 0.0065
+      mean@25: 0.6257 ± 0.0088
+      mean@50: 0.6504 ± 0.0077
+    orientation_stability:
+      mean: 0.7183 ± 0.0004
+      mean@25: 0.7050 ± 0.0017
+      mean@50: 0.7110 ± 0.0007
+    torque_smoothness:
+      mean: 0.6821 ± 0.0024
+      mean@25: 0.6535 ± 0.0054
+      mean@50: 0.6655 ± 0.0043
+    zmp_margin:
+      mean: 0.7027 ± 0.0052
+      mean@25: 0.6548 ± 0.0144
+      mean@50: 0.6802 ± 0.0092
+wave_8_baseMass0_friction0.6:
+  success:
+    Seed_0_BaseMass_0_Friction_0.6: true
+    Seed_1_BaseMass_0_Friction_0.6: true
+    Seed_2_BaseMass_0_Friction_0.6: true
+  terrain_name: wave
+  terrain_level: 8
+  summary:
+    quality_score:
+      mean: 0.4858 ± 0.0091
+      mean@25: 0.1009 ± 0.0130
+      mean@50: 0.2584 ± 0.0161
+    terrain_quality_score:
+      mean: 0.7223 ± 0.0017
+      mean@25: 0.6492 ± 0.0025
+      mean@50: 0.6791 ± 0.0030
+    ang_vel_err:
+      mean: 0.3966 ± 0.0043
+      mean@25: 0.0423 ± 0.0120
+      mean@50: 0.1554 ± 0.0102
+    dof_limits:
+      mean: 0.9412 ± 0.0024
+      mean@25: 0.8928 ± 0.0039
+      mean@50: 0.9118 ± 0.0040
+    dof_power:
+      mean: 0.7850 ± 0.0071
+      mean@25: 0.5572 ± 0.0183
+      mean@50: 0.6665 ± 0.0115
+    friction_margin:
+      mean: 0.3871 ± 0.0065
+      mean@25: 0.0382 ± 0.0066
+      mean@50: 0.1153 ± 0.0063
+    lin_vel_err:
+      mean: 0.7119 ± 0.0045
+      mean@25: 0.4302 ± 0.0087
+      mean@50: 0.5656 ± 0.0067
+    orientation_stability:
+      mean: 0.9339 ± 0.0029
+      mean@25: 0.8574 ± 0.0036
+      mean@50: 0.8922 ± 0.0042
+    torque_smoothness:
+      mean: 0.7467 ± 0.0036
+      mean@25: 0.5941 ± 0.0069
+      mean@50: 0.6574 ± 0.0050
+    zmp_margin:
+      mean: 0.8631 ± 0.0049
+      mean@25: 0.6227 ± 0.0134
+      mean@50: 0.7496 ± 0.0080
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7053 ± 0.0043
+      mean@25: 0.6380 ± 0.0120
+      mean@50: 0.6595 ± 0.0102
+    dof_limits:
+      mean: 0.8088 ± 0.0024
+      mean@25: 0.7996 ± 0.0039
+      mean@50: 0.8032 ± 0.0040
+    dof_power:
+      mean: 0.7792 ± 0.0071
+      mean@25: 0.7359 ± 0.0183
+      mean@50: 0.7566 ± 0.0115
+    friction_margin:
+      mean: 0.7035 ± 0.0065
+      mean@25: 0.6373 ± 0.0066
+      mean@50: 0.6519 ± 0.0063
+    lin_vel_err:
+      mean: 0.7653 ± 0.0045
+      mean@25: 0.7117 ± 0.0087
+      mean@50: 0.7375 ± 0.0067
+    orientation_stability:
+      mean: 0.8074 ± 0.0029
+      mean@25: 0.7929 ± 0.0036
+      mean@50: 0.7995 ± 0.0042
+    torque_smoothness:
+      mean: 0.7719 ± 0.0036
+      mean@25: 0.7429 ± 0.0069
+      mean@50: 0.7549 ± 0.0050
+    zmp_margin:
+      mean: 0.7940 ± 0.0049
+      mean@25: 0.7483 ± 0.0134
+      mean@50: 0.7724 ± 0.0080
+wave_9_baseMass0_friction0.7:
+  success:
+    Seed_0_BaseMass_0_Friction_0.7: true
+    Seed_1_BaseMass_0_Friction_0.7: true
+    Seed_2_BaseMass_0_Friction_0.7: true
+  terrain_name: wave
+  terrain_level: 9
+  summary:
+    quality_score:
+      mean: 0.4845 ± 0.0052
+      mean@25: 0.0990 ± 0.0048
+      mean@50: 0.2570 ± 0.0068
+    terrain_quality_score:
+      mean: 0.8120 ± 0.0010
+      mean@25: 0.7388 ± 0.0009
+      mean@50: 0.7688 ± 0.0013
+    ang_vel_err:
+      mean: 0.3927 ± 0.0040
+      mean@25: 0.0402 ± 0.0040
+      mean@50: 0.1560 ± 0.0050
+    dof_limits:
+      mean: 0.9385 ± 0.0010
+      mean@25: 0.8889 ± 0.0006
+      mean@50: 0.9084 ± 0.0013
+    dof_power:
+      mean: 0.7779 ± 0.0058
+      mean@25: 0.5399 ± 0.0150
+      mean@50: 0.6536 ± 0.0104
+    friction_margin:
+      mean: 0.3929 ± 0.0068
+      mean@25: 0.0516 ± 0.0060
+      mean@50: 0.1325 ± 0.0105
+    lin_vel_err:
+      mean: 0.7067 ± 0.0097
+      mean@25: 0.4213 ± 0.0206
+      mean@50: 0.5568 ± 0.0158
+    orientation_stability:
+      mean: 0.9306 ± 0.0007
+      mean@25: 0.8502 ± 0.0022
+      mean@50: 0.8865 ± 0.0017
+    torque_smoothness:
+      mean: 0.7464 ± 0.0020
+      mean@25: 0.5968 ± 0.0057
+      mean@50: 0.6596 ± 0.0033
+    zmp_margin:
+      mean: 0.8703 ± 0.0048
+      mean@25: 0.6459 ± 0.0111
+      mean@50: 0.7637 ± 0.0079
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.7946 ± 0.0040
+      mean@25: 0.7276 ± 0.0040
+      mean@50: 0.7496 ± 0.0050
+    dof_limits:
+      mean: 0.8983 ± 0.0010
+      mean@25: 0.8889 ± 0.0006
+      mean@50: 0.8926 ± 0.0013
+    dof_power:
+      mean: 0.8678 ± 0.0058
+      mean@25: 0.8226 ± 0.0150
+      mean@50: 0.8442 ± 0.0104
+    friction_margin:
+      mean: 0.7947 ± 0.0068
+      mean@25: 0.7298 ± 0.0060
+      mean@50: 0.7452 ± 0.0105
+    lin_vel_err:
+      mean: 0.8543 ± 0.0097
+      mean@25: 0.8001 ± 0.0206
+      mean@50: 0.8258 ± 0.0158
+    orientation_stability:
+      mean: 0.8968 ± 0.0007
+      mean@25: 0.8815 ± 0.0022
+      mean@50: 0.8884 ± 0.0017
+    torque_smoothness:
+      mean: 0.8618 ± 0.0020
+      mean@25: 0.8334 ± 0.0057
+      mean@50: 0.8453 ± 0.0033
+    zmp_margin:
+      mean: 0.8854 ± 0.0048
+      mean@25: 0.8427 ± 0.0111
+      mean@50: 0.8651 ± 0.0079
+wave_10_baseMass0_friction0.8:
+  success:
+    Seed_0_BaseMass_0_Friction_0.8: true
+    Seed_1_BaseMass_0_Friction_0.8: true
+    Seed_2_BaseMass_0_Friction_0.8: true
+  terrain_name: wave
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.4810 ± 0.0034
+      mean@25: 0.0879 ± 0.0073
+      mean@50: 0.2491 ± 0.0031
+    terrain_quality_score:
+      mean: 0.9014 ± 0.0006
+      mean@25: 0.8267 ± 0.0014
+      mean@50: 0.8573 ± 0.0006
+    ang_vel_err:
+      mean: 0.3832 ± 0.0066
+      mean@25: 0.0347 ± 0.0007
+      mean@50: 0.1438 ± 0.0021
+    dof_limits:
+      mean: 0.9389 ± 0.0005
+      mean@25: 0.8865 ± 0.0019
+      mean@50: 0.9077 ± 0.0009
+    dof_power:
+      mean: 0.7824 ± 0.0021
+      mean@25: 0.5498 ± 0.0083
+      mean@50: 0.6615 ± 0.0031
+    friction_margin:
+      mean: 0.4048 ± 0.0046
+      mean@25: 0.0601 ± 0.0062
+      mean@50: 0.1523 ± 0.0027
+    lin_vel_err:
+      mean: 0.7029 ± 0.0008
+      mean@25: 0.4070 ± 0.0112
+      mean@50: 0.5466 ± 0.0058
+    orientation_stability:
+      mean: 0.9205 ± 0.0025
+      mean@25: 0.8255 ± 0.0087
+      mean@50: 0.8691 ± 0.0050
+    torque_smoothness:
+      mean: 0.7503 ± 0.0004
+      mean@25: 0.6017 ± 0.0031
+      mean@50: 0.6632 ± 0.0016
+    zmp_margin:
+      mean: 0.8663 ± 0.0016
+      mean@25: 0.6428 ± 0.0005
+      mean@50: 0.7589 ± 0.0015
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8828 ± 0.0066
+      mean@25: 0.8166 ± 0.0007
+      mean@50: 0.8373 ± 0.0021
+    dof_limits:
+      mean: 0.9884 ± 0.0005
+      mean@25: 0.9784 ± 0.0019
+      mean@50: 0.9825 ± 0.0009
+    dof_power:
+      mean: 0.9587 ± 0.0021
+      mean@25: 0.9145 ± 0.0083
+      mean@50: 0.9357 ± 0.0031
+    friction_margin:
+      mean: 0.8869 ± 0.0046
+      mean@25: 0.8214 ± 0.0062
+      mean@50: 0.8389 ± 0.0027
+    lin_vel_err:
+      mean: 0.9436 ± 0.0008
+      mean@25: 0.8873 ± 0.0112
+      mean@50: 0.9139 ± 0.0058
+    orientation_stability:
+      mean: 0.9849 ± 0.0025
+      mean@25: 0.9668 ± 0.0087
+      mean@50: 0.9751 ± 0.0050
+    torque_smoothness:
+      mean: 0.9526 ± 0.0004
+      mean@25: 0.9243 ± 0.0031
+      mean@50: 0.9360 ± 0.0016
+    zmp_margin:
+      mean: 0.9746 ± 0.0016
+      mean@25: 0.9321 ± 0.0005
+      mean@50: 0.9542 ± 0.0015
+wave_10_baseMass0_friction0.9:
+  success:
+    Seed_0_BaseMass_0_Friction_0.9: true
+    Seed_1_BaseMass_0_Friction_0.9: true
+    Seed_2_BaseMass_0_Friction_0.9: true
+  terrain_name: wave
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5037 ± 0.0040
+      mean@25: 0.1051 ± 0.0132
+      mean@50: 0.2724 ± 0.0042
+    terrain_quality_score:
+      mean: 0.9057 ± 0.0008
+      mean@25: 0.8300 ± 0.0025
+      mean@50: 0.8618 ± 0.0008
+    ang_vel_err:
+      mean: 0.3953 ± 0.0054
+      mean@25: 0.0345 ± 0.0091
+      mean@50: 0.1478 ± 0.0064
+    dof_limits:
+      mean: 0.9382 ± 0.0009
+      mean@25: 0.8891 ± 0.0019
+      mean@50: 0.9076 ± 0.0017
+    dof_power:
+      mean: 0.7932 ± 0.0024
+      mean@25: 0.5742 ± 0.0125
+      mean@50: 0.6783 ± 0.0063
+    friction_margin:
+      mean: 0.4265 ± 0.0134
+      mean@25: 0.0879 ± 0.0091
+      mean@50: 0.1851 ± 0.0100
+    lin_vel_err:
+      mean: 0.7235 ± 0.0041
+      mean@25: 0.4420 ± 0.0045
+      mean@50: 0.5798 ± 0.0037
+    orientation_stability:
+      mean: 0.9247 ± 0.0028
+      mean@25: 0.8389 ± 0.0052
+      mean@50: 0.8774 ± 0.0047
+    torque_smoothness:
+      mean: 0.7532 ± 0.0016
+      mean@25: 0.6118 ± 0.0040
+      mean@50: 0.6697 ± 0.0029
+    zmp_margin:
+      mean: 0.8755 ± 0.0006
+      mean@25: 0.6689 ± 0.0032
+      mean@50: 0.7755 ± 0.0007
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8851 ± 0.0054
+      mean@25: 0.8166 ± 0.0091
+      mean@50: 0.8381 ± 0.0064
+    dof_limits:
+      mean: 0.9883 ± 0.0009
+      mean@25: 0.9789 ± 0.0019
+      mean@50: 0.9824 ± 0.0017
+    dof_power:
+      mean: 0.9607 ± 0.0024
+      mean@25: 0.9191 ± 0.0125
+      mean@50: 0.9389 ± 0.0063
+    friction_margin:
+      mean: 0.8910 ± 0.0134
+      mean@25: 0.8267 ± 0.0091
+      mean@50: 0.8452 ± 0.0100
+    lin_vel_err:
+      mean: 0.9475 ± 0.0041
+      mean@25: 0.8940 ± 0.0045
+      mean@50: 0.9202 ± 0.0037
+    orientation_stability:
+      mean: 0.9857 ± 0.0028
+      mean@25: 0.9694 ± 0.0052
+      mean@50: 0.9767 ± 0.0047
+    torque_smoothness:
+      mean: 0.9531 ± 0.0016
+      mean@25: 0.9262 ± 0.0040
+      mean@50: 0.9372 ± 0.0029
+    zmp_margin:
+      mean: 0.9764 ± 0.0006
+      mean@25: 0.9371 ± 0.0032
+      mean@50: 0.9574 ± 0.0007
+wave_10_baseMass0_friction1.0:
+  success:
+    Seed_0_BaseMass_0_Friction_1.0: true
+    Seed_1_BaseMass_0_Friction_1.0: true
+    Seed_2_BaseMass_0_Friction_1.0: true
+  terrain_name: wave
+  terrain_level: 10
+  summary:
+    quality_score:
+      mean: 0.5052 ± 0.0090
+      mean@25: 0.1009 ± 0.0062
+      mean@50: 0.2658 ± 0.0108
+    terrain_quality_score:
+      mean: 0.9060 ± 0.0017
+      mean@25: 0.8292 ± 0.0012
+      mean@50: 0.8605 ± 0.0020
+    ang_vel_err:
+      mean: 0.3922 ± 0.0104
+      mean@25: 0.0319 ± 0.0034
+      mean@50: 0.1470 ± 0.0088
+    dof_limits:
+      mean: 0.9407 ± 0.0005
+      mean@25: 0.8911 ± 0.0009
+      mean@50: 0.9106 ± 0.0011
+    dof_power:
+      mean: 0.7966 ± 0.0085
+      mean@25: 0.5823 ± 0.0167
+      mean@50: 0.6844 ± 0.0127
+    friction_margin:
+      mean: 0.4671 ± 0.0109
+      mean@25: 0.1123 ± 0.0115
+      mean@50: 0.2226 ± 0.0129
+    lin_vel_err:
+      mean: 0.7337 ± 0.0070
+      mean@25: 0.4595 ± 0.0156
+      mean@50: 0.5940 ± 0.0113
+    orientation_stability:
+      mean: 0.9266 ± 0.0012
+      mean@25: 0.8408 ± 0.0013
+      mean@50: 0.8793 ± 0.0019
+    torque_smoothness:
+      mean: 0.7557 ± 0.0044
+      mean@25: 0.6130 ± 0.0069
+      mean@50: 0.6720 ± 0.0063
+    zmp_margin:
+      mean: 0.8786 ± 0.0015
+      mean@25: 0.6795 ± 0.0054
+      mean@50: 0.7829 ± 0.0029
+  terrain_weighted_summary:
+    ang_vel_err:
+      mean: 0.8845 ± 0.0104
+      mean@25: 0.8161 ± 0.0034
+      mean@50: 0.8379 ± 0.0088
+    dof_limits:
+      mean: 0.9887 ± 0.0005
+      mean@25: 0.9793 ± 0.0009
+      mean@50: 0.9830 ± 0.0011
+    dof_power:
+      mean: 0.9614 ± 0.0085
+      mean@25: 0.9206 ± 0.0167
+      mean@50: 0.9400 ± 0.0127
+    friction_margin:
+      mean: 0.8988 ± 0.0109
+      mean@25: 0.8313 ± 0.0115
+      mean@50: 0.8523 ± 0.0129
+    lin_vel_err:
+      mean: 0.9494 ± 0.0070
+      mean@25: 0.8973 ± 0.0156
+      mean@50: 0.9229 ± 0.0113
+    orientation_stability:
+      mean: 0.9861 ± 0.0012
+      mean@25: 0.9698 ± 0.0013
+      mean@50: 0.9771 ± 0.0019
+    torque_smoothness:
+      mean: 0.9536 ± 0.0044
+      mean@25: 0.9265 ± 0.0069
+      mean@50: 0.9377 ± 0.0063
+    zmp_margin:
+      mean: 0.9769 ± 0.0015
+      mean@25: 0.9391 ± 0.0054
+      mean@50: 0.9587 ± 0.0029

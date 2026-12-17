@@ -2,6 +2,25 @@
 
 Go2 四足机器人 MoE-CTS 复现。主线使用 Isaac Lab 3.0、Newton MJWarp 和 4096 个并行环境，保留原版 Isaac Gym 代码作为对照。
 
+## reproduction-1
+
+本分支收录 100K 训练结果、四套自训模型和 Go2 EDU 部署代码。100K 对应零起始编号的 `model_99999.pt`。
+
+| 模型包 | RoboGauge Score | 固定地形达标（含追加初态） |
+|---|---:|---:|
+| [31K](models/31K/) | 0.6458 | 45/51 |
+| [75K](models/75K/) | 0.6622 | 37/51 |
+| [82.5K](models/82.5K/) | 0.6507 | 35/51 |
+| [100K](models/100K/) | 0.6511 | 38/51 |
+
+[ONNX 与部署配置](models/README.md) · [评测报告](figures/eval_100000/README.md) · [RoboGauge 对比](figures/RoboGauge/eval_100000/comparison.png)
+
+[SDK2 双进程仿真](code/go2_dds_sim/README.md) · [Go2 EDU 部署副本](real/README.md) · [双平台手册](docs/GO2_EDU_SIM2REAL.md) · [SONIC 流程参考](docs/GO2_REAL_SONIC.md)
+
+双进程仿真运行独立控制器。实机控制器和硬件保护仍待现场验证。历史评测脚本部分依赖原训练日志及作者参考模型。
+
+![100K 收敛曲线](figures/eval_100000/01_convergence.png)
+
 ## 启动训练
 
 按 [Go2 RL Lab 环境](go2_rl_lab/README.zh-CN.md) 安装依赖，在仓库根目录执行。脚本默认使用同级的 `go2-rl-lab-env` 或当前环境，可用 `GO2_ENV` 指定虚拟环境目录。GPU 编号按实际分配调整。

@@ -16,13 +16,20 @@ out = Path(__file__).resolve().parent
 run = out.parent/'go2_rl_lab/logs/rsl_rl/rss_lab3_moe/2026-12-12_17-51-41_scratch_4096_s0'
 parser = argparse.ArgumentParser()
 parser.add_argument('--out',type=Path,default=out)
-out = parser.parse_args().out
+parser.add_argument('--resume-dir',type=Path)
+args = parser.parse_args()
+out = args.out
 with (out/'trials.csv').open() as f:
     checkpoints=sorted({int(r['step']) for r in csv.DictReader(f) if r['step']!='ref'})
 steps=[str(i) for i in checkpoints]+['ref']
 names=[f'{i/1000:g}k' for i in checkpoints]+['作者 82.5k']
 log = EventAccumulator(str(run),size_guidance={'scalars':0}).Reload()
 events = {k:log.Scalars(k) for k in log.Tags()['scalars'] if not k.endswith('/time')}
+if args.resume_dir:
+    continued = EventAccumulator(str(args.resume_dir),size_guidance={'scalars':0}).Reload()
+    for key, history in events.items():
+        new = continued.Scalars(key)
+        events[key] = [e for e in history if e.step < new[0].step] + new
 ev = events['Train/mean_reward']
 step = np.array([e.step for e in ev])
 for key, values in events.items():

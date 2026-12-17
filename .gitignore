@@ -18,3 +18,11 @@ runs/
 tests/
 exported/
 /anonymous.pdf
+build/
+*.bin
+*.tar.gz
+*.tar.xz
+!/models/*K/model_*.pt
+!/models/*K/exported/
+!/real/models/*K/exported/
+!/figures/RoboGauge/**/go2_*.pt
